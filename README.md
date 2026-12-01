@@ -24,12 +24,12 @@ Polish cities and counties are read from Statistics Poland in detail. Around 900
 
 ## 📡 Data Sources
 
-| Source | What it gives | Access | Terms |
-| ------ | ------------- | ------ | ----- |
+| Source                          | What it gives                                                       | Access                    | Terms                           |
+| ------------------------------- | ------------------------------------------------------------------- | ------------------------- | ------------------------------- |
 | GUS BDL API (Statistics Poland) | Pay, population, age, housing, transport per Polish city and county | Public, optional free key | Open data, attribution required |
-| Eurostat Urban Audit | European cities: population, labour market, environment | Public, no key | Free reuse with attribution |
-| NBP housing price database | Flat prices per m² in Polish cities, quarterly | Public download | Attribution required |
-| GIOŚ and EEA air quality | Yearly air quality per city | Public | Attribution required |
+| Eurostat Urban Audit            | European cities: population, labour market, environment             | Public, no key            | Free reuse with attribution     |
+| NBP housing price database      | Flat prices per m² in Polish cities, quarterly                      | Public download           | Attribution required            |
+| GIOŚ and EEA air quality        | Yearly air quality per city                                         | Public                    | Attribution required            |
 
 Data refresh: **monthly**. Every screen names its source and the time of the last update. The terms of each source are checked again before launch.
 
@@ -43,13 +43,13 @@ A monthly job gathers the indicators, aligns them to one city list and one year,
 
 ## 🛠️ Technology Stack
 
-| Area | Choice |
-| ---- | ------ |
+| Area      | Choice                                                             |
+| --------- | ------------------------------------------------------------------ |
 | Framework | React Router 7 (framework mode, prerendered), React 19, TypeScript |
-| Styling | Tailwind CSS 4 |
-| Charts | Apache ECharts |
-| Data jobs | Node 24 scripts, scheduled GitHub Actions |
-| Hosting | GitHub Pages |
+| Styling   | Tailwind CSS 4                                                     |
+| Charts    | Apache ECharts                                                     |
+| Data jobs | Node 24 scripts, scheduled GitHub Actions                          |
+| Hosting   | GitHub Pages                                                       |
 
 ## 🎨 Design
 
