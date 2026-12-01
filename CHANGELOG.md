@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.0 (2026-12-01)
+
+- The ranking: weights for pay, flat prices, air, age, sunshine, size, jobs and commute, a podium with skylines, the full list, and a result that lives in the URL.
+- City cards with the source and year of every number, a head-to-head comparison for up to three cities, and pay converted to square metres.
+- Poland (cities with county rights) and Europe (Eurostat Urban Audit cities), in Polish and English.
+- Data jobs for GUS BDL, Eurostat, NBP and GIOŚ with a monthly refresh; a source that is not connected is labelled instead of guessed; a snapshot older than three refresh periods is labelled stale.
+- Home hero with the best-fitting city from the latest snapshot, a mobile menu, a back-to-top button, light and dark themes.
+- Accessibility (WCAG 2.2 AA, axe on every main page in both themes), SEO (hreflang, sitemap, Open Graph, structured data, `llms.txt`) and a strict Content-Security-Policy.
+- GitHub Sponsors in the footer and on the support page.
+
 ## 0.1.0 (2026-11-30)
 
 - The plan: features, data sources with their terms, architecture, technology stack, design direction and roadmap.

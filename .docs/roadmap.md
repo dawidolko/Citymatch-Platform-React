@@ -1,17 +1,12 @@
 # Roadmap
 
-## v0.2.0: data
+## Done in v1.0.0
 
-One job per source in `scripts/fetch/`, its snapshot in `data/`, a schedule, and a check that fails when a source changes its shape.
+Data jobs and snapshots, the screens in Polish and English, the accessibility and SEO pass, tests (unit, axe, theme, flows, overflow), the Pages deployment at citymatch.dawidolko.pl.
 
-## v0.3.0: screens
+## Next
 
-The main screens from the README in Polish and English, on the data from v0.2.0.
-
-## v0.4.0: quality
-
-Accessibility (keyboard, contrast, screen reader), tests of the data jobs and of the main flows, SEO and sharing previews.
-
-## v1.0.0: launch
-
-Deployment at citymatch.dawidolko.pl, the terms of every source checked again, screenshots and the banner in the README.
+- Poland ranking on GUS data once the monthly job gets past the anonymous rate limit (or `GUS_BDL_API_KEY` is set).
+- GIOŚ air quality for Polish cities, same condition.
+- Patronite link once the owner gives the URL (`PATRONITE_URL` in `src/lib/site.ts`).
+- Check the terms of every source again each year.
