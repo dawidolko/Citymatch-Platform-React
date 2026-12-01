@@ -16,7 +16,7 @@
   },
   "scripts": {
     "dev": "react-router dev",
-    "build": "react-router build && node scripts/postbuild.mjs",
+    "build": "node scripts/build-cities.mjs && react-router build && node scripts/postbuild.mjs",
     "serve": "npx --yes serve@14.2.4 build/client -l 3000",
     "typecheck": "react-router typegen && tsc --noEmit",
     "lint": "eslint .",
