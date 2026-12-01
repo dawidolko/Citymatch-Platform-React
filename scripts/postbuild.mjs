@@ -2,12 +2,22 @@
  * Finishes the static export in build/client after React Router prerendered it.
  *
  * Copies the prerendered /404/ page to 404.html for GitHub Pages, writes
- * sitemap.xml with an hreflang pair for every page, and fails the build when a
+ * sitemap.xml with an hreflang pair for every page, adds the Content-Security-
+ * Policy and Referrer-Policy meta tags (GitHub Pages sends no headers) with a
+ * hash for each inline script, and fails the build when a
  * file the live site cannot work without is missing (CNAME, .nojekyll, the two
  * home pages, the European city list).
  */
 
-import { copyFileSync, existsSync, readdirSync, statSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import {
+  copyFileSync,
+  existsSync,
+  readdirSync,
+  readFileSync,
+  statSync,
+  writeFileSync,
+} from 'node:fs';
 import { join, relative, sep } from 'node:path';
 
 const OUT = 'build/client';
@@ -46,7 +56,42 @@ const counterpart = (path) => {
   return null;
 };
 
+const htmlFiles = (dir) =>
+  readdirSync(dir).flatMap((name) => {
+    const path = join(dir, name);
+    if (statSync(path).isDirectory()) return name === 'a11y' ? [] : htmlFiles(path);
+    return name.endsWith('.html') ? [path] : [];
+  });
+
+const policyFor = (html) => {
+  const hashes = [
+    ...html.matchAll(
+      /<script(?![^>]*\ssrc=)(?![^>]*type="application\/ld\+json")[^>]*>([\s\S]*?)<\/script>/g,
+    ),
+  ].map((match) => `'sha256-${createHash('sha256').update(match[1]).digest('base64')}'`);
+  return [
+    "default-src 'self'",
+    `script-src 'self' ${[...new Set(hashes)].join(' ')}`.trim(),
+    "style-src 'self' 'unsafe-inline'",
+    "img-src 'self' data:",
+    "font-src 'self'",
+    "connect-src 'self'",
+    "object-src 'none'",
+    "base-uri 'self'",
+    "form-action 'self'",
+  ].join('; ');
+};
+
+const secure = (file) => {
+  const html = readFileSync(file, 'utf8');
+  const tags = `<meta http-equiv="Content-Security-Policy" content="${policyFor(html)}"/><meta name="referrer" content="strict-origin-when-cross-origin"/>`;
+  writeFileSync(file, html.replace(/(<meta name="viewport"[^>]*>)/, `$1${tags}`));
+};
+
 const required = [
+  'favicon.ico',
+  'favicon.svg',
+  'og-default.png',
   'CNAME',
   '.nojekyll',
   'index.html',
@@ -60,6 +105,7 @@ if (missing.length) {
   process.exit(1);
 }
 
+for (const file of htmlFiles(OUT)) secure(file);
 copyFileSync(join(OUT, '404', 'index.html'), join(OUT, '404.html'));
 
 const today = new Date().toISOString().slice(0, 10);
