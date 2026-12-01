@@ -13,3 +13,7 @@ out/
 !.env.example
 .DS_Store
 *.log
+.react-router/
+public/data/
+test-results/
+playwright-report/

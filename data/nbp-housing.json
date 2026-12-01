@@ -1,0 +1,3514 @@
+{
+ "source": "Narodowy Bank Polski, Baza cen nieruchomości mieszkaniowych (BaRN)",
+ "sourceUrl": "https://nbp.pl/statystyka-i-sprawozdawczosc/rynek-nieruchomosci/",
+ "fileUrl": "https://static.nbp.pl/dane/rynek-nieruchomosci/ceny_mieszkan.xlsx",
+ "licence": "NBP public data, attribution required",
+ "unit": "PLN per m², VAT included, quarterly mean",
+ "fetchedAt": "2026-12-01T17:25:59.509Z",
+ "publishedAt": "2026-11-10T13:00:49.000Z",
+ "latestQuarter": "2026-Q3",
+ "cities": {
+  "Białystok": {
+   "primary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 9846
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 9941
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 10628
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 10787
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 11021
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 11023
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 11779
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 11931
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 12260
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 12179
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 12006
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 12110
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 9384
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 9775
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 10129
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 10444
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 10236
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 10291
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 10457
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 10061
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 10582
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 10650
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 10926
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 10991
+     }
+    ]
+   },
+   "secondary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 9343
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 10184
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 10492
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 10277
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 10374
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 10382
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 10245
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 10234
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 10202
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 10202
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 10387
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 10365
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 7910
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 8365
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 8800
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 9098
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 9172
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 9578
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 9420
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 9548
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 9372
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 9165
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 9403
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 9683
+     }
+    ]
+   }
+  },
+  "Bydgoszcz": {
+   "primary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 9701
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 9941
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 10016
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 10286
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 10609
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 10587
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 10858
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 10901
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 11640
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 11600
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 11680
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 11826
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 9122
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 9009
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 8940
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 9011
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 9590
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 9389
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 9755
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 10229
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 10428
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 11406
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 10775
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 10884
+     }
+    ]
+   },
+   "secondary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 7819
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 8047
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 8254
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 8264
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 8186
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 8453
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 8442
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 8605
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 8926
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 9114
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 9238
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 9406
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 7424
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 7663
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 7664
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 7829
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 7882
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 7802
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 7804
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 7567
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 7957
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 8033
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 8342
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 8410
+     }
+    ]
+   }
+  },
+  "Gdańsk": {
+   "primary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 13063
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 14019
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 14247
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 14353
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 14055
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 15276
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 15885
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 16180
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 16084
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 16431
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 17116
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 17323
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 12355
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 12685
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 12945
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 12602
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 13149
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 13900
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 14083
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 14199
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 14387
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 14659
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 14482
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 15435
+     }
+    ]
+   },
+   "secondary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 13678
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 14254
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 14776
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 15006
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 15053
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 15517
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 15622
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 15958
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 15868
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 16261
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 16384
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 16565
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 11565
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 12040
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 12660
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 12859
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 13166
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 13057
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 13416
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 13475
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 13531
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 13944
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 14007
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 13944
+     }
+    ]
+   }
+  },
+  "Gdynia": {
+   "primary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 12766
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 11561
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 12006
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 12846
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 13528
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 13942
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 14060
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 14251
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 14287
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 14095
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 14298
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 14235
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 11109
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 12763
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 12436
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 13374
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 12414
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 12907
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 13000
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 13510
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 13571
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 13325
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 12887
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 13195
+     }
+    ]
+   },
+   "secondary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 11842
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 12440
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 12998
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 13176
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 13513
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 13523
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 13917
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 14183
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 14046
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 14338
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 14583
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 14436
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 10251
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 10558
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 11413
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 11669
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 11985
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 11840
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 11807
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 11827
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 11698
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 12247
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 12483
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 12180
+     }
+    ]
+   }
+  },
+  "Katowice": {
+   "primary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 11267
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 11342
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 11922
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 12144
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 12326
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 12476
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 12559
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 12467
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 12598
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 12628
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 12700
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 12643
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 10348
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 10675
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 11508
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 11844
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 11931
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 12000
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 11742
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 11946
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 11854
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 12031
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 11840
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 11565
+     }
+    ]
+   },
+   "secondary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 7835
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 8037
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 8547
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 8912
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 8858
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 8901
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 9067
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 8856
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 8844
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 8754
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 8997
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 8939
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 7203
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 7571
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 7679
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 7841
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 8093
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 8063
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 8154
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 8224
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 8203
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 8070
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 8125
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 8183
+     }
+    ]
+   }
+  },
+  "Kielce": {
+   "primary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 8719
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 9034
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 9722
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 10060
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 10725
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 10649
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 10632
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 10645
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 10692
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 10617
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 10648
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 10649
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 8208
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 8578
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 9446
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 9476
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 10288
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 10074
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 9661
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 9753
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 10114
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 10539
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 10402
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 10261
+     }
+    ]
+   },
+   "secondary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 7566
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 8213
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 8294
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 8485
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 8529
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 8842
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 8746
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 8581
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 8562
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 8642
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 8709
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 8604
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 6984
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 7351
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 7959
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 7934
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 8128
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 8100
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 8014
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 8247
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 8086
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 8125
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 8193
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 8082
+     }
+    ]
+   }
+  },
+  "Kraków": {
+   "primary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 14555
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 15585
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 16757
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 16606
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 16583
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 16927
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 16749
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 16839
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 16847
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 16849
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 16915
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 17141
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 13466
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 14688
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 15434
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 16032
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 15467
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 15653
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 15701
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 15634
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 15592
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 15389
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 15898
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 15258
+     }
+    ]
+   },
+   "secondary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 15147
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 16417
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 16816
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 16630
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 16552
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 16428
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 16567
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 16615
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 16446
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 16566
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 16838
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 16376
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 12612
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 13689
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 14745
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 15155
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 15228
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 15112
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 14958
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 14863
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 15064
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 15072
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 15015
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 15282
+     }
+    ]
+   }
+  },
+  "Lublin": {
+   "primary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 10703
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 10880
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 11260
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 11041
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 11161
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 11277
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 11301
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 11539
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 11493
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 11893
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 11815
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 12168
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 10085
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 9853
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 10722
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 10932
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 10997
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 11000
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 10978
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 10830
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 11177
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 11010
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 10886
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 11352
+     }
+    ]
+   },
+   "secondary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 9433
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 9852
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 10268
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 10386
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 10312
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 10532
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 10723
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 10444
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 10621
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 10527
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 10373
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 10414
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 8528
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 9020
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 9624
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 9806
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 9770
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 9975
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 10014
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 10116
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 9980
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 10018
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 10230
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 9920
+     }
+    ]
+   }
+  },
+  "Łódź": {
+   "primary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 10197
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 10708
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 11247
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 11465
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 11532
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 11521
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 11749
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 10960
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 11194
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 11563
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 11837
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 11715
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 9202
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 9755
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 10320
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 9953
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 9996
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 9781
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 10051
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 9837
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 9708
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 9758
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 9945
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 9980
+     }
+    ]
+   },
+   "secondary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 8166
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 8555
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 8989
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 8790
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 8655
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 8869
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 8975
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 8941
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 8677
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 8984
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 8983
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 8934
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 6984
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 7558
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 7805
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 8015
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 7837
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 8044
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 8155
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 8243
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 8011
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 8030
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 8141
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 8183
+     }
+    ]
+   }
+  },
+  "Olsztyn": {
+   "primary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 8951
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 9792
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 9882
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 10045
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 10989
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 10635
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 10437
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 10417
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 10485
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 10545
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 10708
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 10810
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 8620
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 8838
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 9165
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 9250
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 9532
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 9628
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 10043
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 10246
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 10382
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 10500
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 10671
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 10661
+     }
+    ]
+   },
+   "secondary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 8415
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 8766
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 9086
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 8962
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 9072
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 9041
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 9087
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 9245
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 9394
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 9898
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 9958
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 10104
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 7458
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 7732
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 8193
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 8472
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 8436
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 8487
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 8492
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 8758
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 8725
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 8784
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 8967
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 9252
+     }
+    ]
+   }
+  },
+  "Opole": {
+   "primary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 10301
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 10063
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 11295
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 11349
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 11482
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 11694
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 11503
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 11397
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 11649
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 12047
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 12026
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 12033
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 9488
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 10234
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 10428
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 10584
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 10352
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 11210
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 11037
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 11647
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 10773
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 10733
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 11625
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 11473
+     }
+    ]
+   },
+   "secondary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 8272
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 8671
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 8967
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 9148
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 9000
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 9431
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 9231
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 9521
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 9489
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 9938
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 10382
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 10201
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 7342
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 7916
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 8542
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 8601
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 8680
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 8824
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 8747
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 8981
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 8972
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 9036
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 9176
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 9379
+     }
+    ]
+   }
+  },
+  "Poznań": {
+   "primary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 12435
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 12812
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 12794
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 12956
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 12953
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 13132
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 13227
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 13203
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 13593
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 13781
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 13886
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 14103
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 11067
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 11714
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 12441
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 11850
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 12776
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 12372
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 12462
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 12514
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 12417
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 12611
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 12846
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 13000
+     }
+    ]
+   },
+   "secondary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 11409
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 11719
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 11979
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 11999
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 11769
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 11831
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 11858
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 11927
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 12153
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 12378
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 12497
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 12540
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 9572
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 10028
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 10357
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 10691
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 10798
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 10857
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 10880
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 10941
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 11049
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 11086
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 11281
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 11446
+     }
+    ]
+   }
+  },
+  "Rzeszów": {
+   "primary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 9891
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 10264
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 10498
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 10615
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 10426
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 10714
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 10670
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 10543
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 10555
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 10772
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 11214
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 11361
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 9426
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 9631
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 9514
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 9413
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 10763
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 10009
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 10759
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 10583
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 10028
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 10378
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 10329
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 10483
+     }
+    ]
+   },
+   "secondary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 9802
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 10282
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 10728
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 10761
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 10804
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 10937
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 11009
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 10972
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 10932
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 11170
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 11172
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 11194
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 8943
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 9343
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 9934
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 10373
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 10548
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 10659
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 10720
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 10783
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 10494
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 10881
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 10974
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 11187
+     }
+    ]
+   }
+  },
+  "Szczecin": {
+   "primary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 12396
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 12218
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 12479
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 12993
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 13075
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 13054
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 13040
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 13207
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 13281
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 13147
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 13724
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 13691
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 10548
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 11858
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 12252
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 11658
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 11921
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 12115
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 11649
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 11629
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 11668
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 11498
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 11427
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 12002
+     }
+    ]
+   },
+   "secondary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 8853
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 9261
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 9563
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 9482
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 9606
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 9659
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 9639
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 9956
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 9933
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 9961
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 9815
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 9702
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 8267
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 8725
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 9000
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 9282
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 9201
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 9184
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 9205
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 9331
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 9341
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 9363
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 9363
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 9546
+     }
+    ]
+   }
+  },
+  "Warszawa": {
+   "primary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 15559
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 16190
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 16512
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 16821
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 16787
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 16948
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 17293
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 17355
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 17743
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 18056
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 18488
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 18839
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 14927
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 15880
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 15996
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 16323
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 16548
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 16437
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 16387
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 16291
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 16591
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 16471
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 16781
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 16755
+     }
+    ]
+   },
+   "secondary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 16660
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 17586
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 18675
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 18709
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 18675
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 18493
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 18393
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 19094
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 18894
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 18916
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 19060
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 19212
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 14149
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 15233
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 16279
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 16849
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 16972
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 16682
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 16507
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 16444
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 16774
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 16647
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 16776
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 17089
+     }
+    ]
+   }
+  },
+  "Wrocław": {
+   "primary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 13353
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 13531
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 13992
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 15275
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 15046
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 15072
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 15574
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 15452
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 15511
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 15444
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 15575
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 16198
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 12498
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 12838
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 13537
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 14725
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 14142
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 14257
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 15020
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 14529
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 14062
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 13903
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 14312
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 14052
+     }
+    ]
+   },
+   "secondary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 12809
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 13226
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 13678
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 13790
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 13708
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 13753
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 13561
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 13599
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 13552
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 13547
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 13529
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 13733
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 11387
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 11800
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 12504
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 12807
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 12914
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 12675
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 12625
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 12553
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 12546
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 12632
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 12590
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 12778
+     }
+    ]
+   }
+  },
+  "Zielona Góra": {
+   "primary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 7853
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 8165
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 8570
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 9130
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 9385
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 9497
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 9525
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 9502
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 9619
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 9581
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 9654
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 9772
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 7655
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 7730
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 8299
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 8460
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 8735
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 9506
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 9536
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 9376
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 8985
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 9504
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 9458
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 9455
+     }
+    ]
+   },
+   "secondary": {
+    "offer": [
+     {
+      "quarter": "2023-Q4",
+      "value": 7573
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 8198
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 8458
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 8418
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 8604
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 8791
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 8790
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 8741
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 8839
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 9071
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 9183
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 9101
+     }
+    ],
+    "transaction": [
+     {
+      "quarter": "2023-Q4",
+      "value": 7029
+     },
+     {
+      "quarter": "2024-Q1",
+      "value": 7215
+     },
+     {
+      "quarter": "2024-Q2",
+      "value": 7614
+     },
+     {
+      "quarter": "2024-Q3",
+      "value": 8030
+     },
+     {
+      "quarter": "2024-Q4",
+      "value": 8134
+     },
+     {
+      "quarter": "2025-Q1",
+      "value": 7888
+     },
+     {
+      "quarter": "2025-Q2",
+      "value": 8075
+     },
+     {
+      "quarter": "2025-Q3",
+      "value": 8642
+     },
+     {
+      "quarter": "2025-Q4",
+      "value": 8787
+     },
+     {
+      "quarter": "2026-Q1",
+      "value": 8554
+     },
+     {
+      "quarter": "2026-Q2",
+      "value": 8633
+     },
+     {
+      "quarter": "2026-Q3",
+      "value": 8723
+     }
+    ]
+   }
+  }
+ }
+}
