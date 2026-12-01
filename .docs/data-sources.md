@@ -2,12 +2,12 @@
 
 Checked on 2026-11-30. Each source is checked again before v1.0.0: the endpoint, the rate limits, the terms and the attribution text.
 
-| Source | What it gives | Access | Terms |
-| ------ | ------------- | ------ | ----- |
+| Source                          | What it gives                                                       | Access                    | Terms                           |
+| ------------------------------- | ------------------------------------------------------------------- | ------------------------- | ------------------------------- |
 | GUS BDL API (Statistics Poland) | Pay, population, age, housing, transport per Polish city and county | Public, optional free key | Open data, attribution required |
-| Eurostat Urban Audit | European cities: population, labour market, environment | Public, no key | Free reuse with attribution |
-| NBP housing price database | Flat prices per m² in Polish cities, quarterly | Public download | Attribution required |
-| GIOŚ and EEA air quality | Yearly air quality per city | Public | Attribution required |
+| Eurostat Urban Audit            | European cities: population, labour market, environment             | Public, no key            | Free reuse with attribution     |
+| NBP housing price database      | Flat prices per m² in Polish cities, quarterly                      | Public download           | Attribution required            |
+| GIOŚ and EEA air quality        | Yearly air quality per city                                         | Public                    | Attribution required            |
 
 Refresh: monthly.
 
