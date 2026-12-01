@@ -1,0 +1,89 @@
+# =============================================================================
+# Builds the prerendered site and publishes it to GitHub Pages.
+#
+# The quality gates (secrets scan, typecheck, lint, formatting, unit tests,
+# build, then the browser tests against the built site) run first; the publish
+# job depends on them, so a failing build never reaches production. The fetch
+# workflow starts this one after it commits fresh snapshots.
+# =============================================================================
+
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    name: Verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Scan for committed credentials
+        run: npm run check:secrets
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Check formatting
+        run: npm run format:check
+
+      - name: Unit tests
+        run: npm run test:unit
+
+      - name: Build
+        run: npm run build
+
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Serve the build
+        run: |
+          npx --yes serve@14.2.4 build/client -l 3000 &
+          npx --yes wait-on@8 http://localhost:3000/ --timeout 60000
+
+      - name: Browser tests
+        run: npm run test:browser
+        env:
+          TEST_BASE_URL: http://localhost:3000
+
+      - name: Upload the site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: build/client
+
+  deploy:
+    name: Publish
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
