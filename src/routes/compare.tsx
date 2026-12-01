@@ -1,0 +1,221 @@
+/*
+ * Head to head: two or three cities side by side, criterion by criterion.
+ *
+ * Polish cities are compared on the Polish measures. As soon as a European
+ * city joins, every city is shown on the Eurostat Urban Audit measures,
+ * Polish ones included, so the numbers in one row always mean the same thing.
+ * The chosen cities live in the address (?c=krakow,leipzig-de).
+ */
+
+import { useEffect, useMemo, useState } from 'react';
+import { Link } from 'react-router';
+import { SourceNote } from '../components/SourceNote';
+import { pastelClass } from '../components/WeightPanel';
+import { criteriaFor } from '../lib/criteria';
+import { compactPl, loadCities } from '../lib/data.server';
+import { countryName } from '../lib/format';
+import { translator } from '../lib/i18n';
+import { seo } from '../lib/seo';
+import { cityPath, langFromPath, PAGES } from '../lib/site';
+import type { CityValues, CompactCity, Scope } from '../lib/types';
+import { useEurope } from '../lib/use-europe';
+import { useLang } from '../lib/use-lang';
+import { valueText } from '../lib/values';
+import type { Route } from './+types/compare';
+
+export const loader = () => ({ pl: loadCities().pl.map(compactPl) });
+
+export const meta: Route.MetaFunction = ({ location }) => {
+  const lang = langFromPath(location.pathname);
+  const t = translator(lang);
+  return seo({
+    lang,
+    title: t('compare.meta.title'),
+    description: t('compare.meta.description'),
+    paths: PAGES.compare,
+  });
+};
+
+const SLOTS = 3;
+
+const EMPTY_VALUES: CityValues = {
+  pay: null,
+  housing: null,
+  air: null,
+  age: null,
+  climate: null,
+  size: null,
+  jobs: null,
+  commute: null,
+};
+
+export default function Compare({ loaderData }: Route.ComponentProps) {
+  const { lang, t } = useLang();
+  const europe = useEurope(true);
+  const [chosen, setChosen] = useState<string[]>(['', '', '']);
+
+  useEffect(() => {
+    const list =
+      new URLSearchParams(window.location.search).get('c')?.split(',').filter(Boolean) ?? [];
+    if (list.length) setChosen([...list, '', '', ''].slice(0, SLOTS));
+  }, []);
+
+  const choose = (index: number, slug: string) => {
+    const next = chosen.map((value, i) => (i === index ? slug : value));
+    setChosen(next);
+    const c = next.filter(Boolean).join(',');
+    window.history.replaceState(
+      window.history.state,
+      '',
+      c ? `${window.location.pathname}?c=${c}` : window.location.pathname,
+    );
+  };
+
+  const euList = useMemo(() => (europe.cities ?? []).filter((c) => !c.plSlug), [europe.cities]);
+  const euGroups = useMemo(() => {
+    const map = new Map<string, CompactCity[]>();
+    for (const city of euList) map.set(city.country, [...(map.get(city.country) ?? []), city]);
+    return [...map.entries()]
+      .map(([code, list]) => ({ code, name: countryName(lang, code), list }))
+      .sort((a, b) => a.name.localeCompare(b.name, lang));
+  }, [euList, lang]);
+
+  const plBySlug = new Map(loaderData.pl.map((c) => [c.slug, c]));
+  const euBySlug = new Map((europe.cities ?? []).map((c) => [c.slug, c]));
+  const euByPl = new Map((europe.cities ?? []).filter((c) => c.plSlug).map((c) => [c.plSlug!, c]));
+  const picked = chosen.filter(Boolean);
+  const scope: Scope = picked.some((slug) => !plBySlug.has(slug)) ? 'eu' : 'pl';
+  const columns = picked
+    .map((slug) => {
+      const pl = plBySlug.get(slug);
+      if (scope === 'pl') return pl ? { link: slug, city: pl } : null;
+      const eu = pl ? euByPl.get(slug) : euBySlug.get(slug);
+      if (eu) return { link: slug, city: eu };
+      return pl ? { link: slug, city: { ...pl, values: EMPTY_VALUES } } : null;
+    })
+    .filter((c): c is { link: string; city: CompactCity } => c !== null);
+
+  return (
+    <>
+      <h1 className="text-4xl font-extrabold sm:text-5xl">{t('compare.title')}</h1>
+      <p className="mt-3 max-w-2xl text-lg text-ink-soft">{t('compare.lead')}</p>
+
+      <form className="mt-6 grid gap-3 sm:grid-cols-3" onSubmit={(event) => event.preventDefault()}>
+        {Array.from({ length: SLOTS }, (_, index) => (
+          <div key={index}>
+            <label htmlFor={`city-${index}`} className="font-semibold">
+              {t('compare.slot', { number: index + 1 })}
+            </label>
+            <select
+              id={`city-${index}`}
+              className="mt-1 w-full"
+              value={chosen[index]}
+              onChange={(event) => choose(index, event.target.value)}
+            >
+              <option value="">{t('compare.none')}</option>
+              <optgroup label={countryName(lang, 'PL')}>
+                {loaderData.pl.map((city) => (
+                  <option key={city.slug} value={city.slug}>
+                    {city.name}
+                  </option>
+                ))}
+              </optgroup>
+              {euGroups.map((group) => (
+                <optgroup key={group.code} label={group.name}>
+                  {group.list.map((city) => (
+                    <option key={city.slug} value={city.slug}>
+                      {city.name}
+                    </option>
+                  ))}
+                </optgroup>
+              ))}
+            </select>
+          </div>
+        ))}
+      </form>
+      {europe.status === 'loading' ? <p className="mt-2 text-sm">{t('scope.loading')}</p> : null}
+
+      {columns.length < 2 ? (
+        <p className="card mt-8 bg-p-climate p-4">{t('compare.pick')}</p>
+      ) : (
+        <section aria-labelledby="table-title" className="mt-8">
+          <h2 id="table-title" className="text-2xl font-extrabold">
+            {t(scope === 'pl' ? 'compare.scalePl' : 'compare.scaleEu')}
+          </h2>
+          <div className="card mt-3 overflow-x-auto">
+            <table className="w-full min-w-[36rem] text-left">
+              <caption className="sr-only">{t('compare.caption')}</caption>
+              <thead>
+                <tr className="border-b-[1.5px] border-line">
+                  <th scope="col" className="p-3">
+                    {t('compare.criterion')}
+                  </th>
+                  {columns.map(({ link, city }) => (
+                    <th key={link} scope="col" className="p-3">
+                      <Link
+                        to={cityPath(lang, link)}
+                        className="font-display text-lg font-bold underline"
+                      >
+                        {city.name}
+                      </Link>
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {criteriaFor(scope).map((criterion) => {
+                  const values = columns.map(({ city }) => city.values[criterion.key]?.[0] ?? null);
+                  const present = values.filter((v): v is number => v !== null);
+                  const best =
+                    criterion.direction === 'preference' || present.length < 2
+                      ? null
+                      : criterion.direction === 'higher'
+                        ? Math.max(...present)
+                        : Math.min(...present);
+                  return (
+                    <tr key={criterion.key} className="border-b border-rule align-top">
+                      <th scope="row" className="p-3">
+                        <span
+                          className={`inline-block rounded-full border border-line px-2 font-display ${pastelClass(criterion.key)}`}
+                        >
+                          {t(`criterion.${criterion.key}.name`)}
+                        </span>
+                        <span className="mt-1 block text-sm font-normal text-ink-soft">
+                          {t(`criterion.${criterion.key}.${scope}.measure`)}
+                        </span>
+                      </th>
+                      {columns.map(({ link, city }) => {
+                        const value = city.values[criterion.key];
+                        const isBest = value !== null && best !== null && value[0] === best;
+                        return (
+                          <td key={link} className="tabular p-3">
+                            {value ? (
+                              <>
+                                <span className="text-lg font-bold">
+                                  {valueText(t, lang, scope, criterion.key, value[0])}
+                                </span>
+                                <span className="block text-xs text-ink-soft">{value[1]}</span>
+                                {isBest ? (
+                                  <span className="mt-1 inline-block rounded-full bg-accent px-2 text-sm font-bold text-accent-ink">
+                                    {t('compare.best')}
+                                  </span>
+                                ) : null}
+                              </>
+                            ) : (
+                              t('city.noDataShort')
+                            )}
+                          </td>
+                        );
+                      })}
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )}
+      <SourceNote keys={scope === 'pl' ? ['gus', 'gios', 'eurostat'] : ['eurostat']} />
+    </>
+  );
+}

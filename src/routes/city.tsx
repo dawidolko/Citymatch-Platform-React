@@ -1,0 +1,379 @@
+/*
+ * City card: the key numbers of one city, each with its source and year.
+ *
+ * A Polish city shows the GUS, GIOŚ and NBP numbers and, when Eurostat's
+ * Urban Audit covers it, its climate and median age. A European city shows its
+ * Urban Audit numbers. Prices over time are drawn with ECharts next to a table
+ * holding the same values.
+ */
+
+import { data, Link } from 'react-router';
+import { Chart } from '../components/Chart';
+import { Skyline } from '../components/Skyline';
+import { SourceNote } from '../components/SourceNote';
+import { StatCard } from '../components/StatCard';
+import { pastelClass } from '../components/WeightPanel';
+import { criteriaFor } from '../lib/criteria';
+import { findCity } from '../lib/data.server';
+import { countryName, formatNumber, formatQuarter } from '../lib/format';
+import { translator } from '../lib/i18n';
+import { absolute, seo } from '../lib/seo';
+import { cityPath, langFromPath, PAGES } from '../lib/site';
+import type { EuCity, PlCity, Scope, Value } from '../lib/types';
+import { useLang } from '../lib/use-lang';
+import { squareMetres, valueText } from '../lib/values';
+import type { Route } from './+types/city';
+
+export const loader = ({ params }: Route.LoaderArgs) => {
+  const found = findCity(params.slug);
+  if (!found) throw data(null, { status: 404 });
+  return found;
+};
+
+export const meta: Route.MetaFunction = ({ location, loaderData }) => {
+  const lang = langFromPath(location.pathname);
+  const t = translator(lang);
+  if (!loaderData) return [{ title: t('error.notFound.title') }];
+  const { city, kind } = loaderData;
+  const slug = city.slug;
+  const country =
+    kind === 'pl' ? countryName(lang, 'PL') : countryName(lang, (city as EuCity).country);
+  return seo({
+    lang,
+    title: t('city.meta.title', { city: city.name }),
+    description: t(kind === 'pl' ? 'city.meta.descriptionPl' : 'city.meta.descriptionEu', {
+      city: city.name,
+      country,
+    }),
+    paths: { pl: cityPath('pl', slug), en: cityPath('en', slug) },
+    jsonLd: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Place',
+        name: city.name,
+        address: {
+          '@type': 'PostalAddress',
+          addressCountry: kind === 'pl' ? 'PL' : (city as EuCity).country,
+        },
+        url: absolute(cityPath(lang, slug)),
+      },
+    ],
+  });
+};
+
+const SOURCE: Record<string, string> = {
+  gus: 'GUS BDL',
+  eurostat: 'Eurostat',
+  gios: 'GIOŚ',
+  nbp: 'NBP',
+};
+
+function Criteria({ scope, city }: { scope: Scope; city: PlCity | EuCity }) {
+  const { lang, t } = useLang();
+  return (
+    <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      {criteriaFor(scope).map((criterion) => {
+        const value = city.values[criterion.key];
+        return (
+          <StatCard
+            key={criterion.key}
+            title={t(`criterion.${criterion.key}.name`)}
+            measure={t(`criterion.${criterion.key}.${scope}.measure`)}
+            value={value ? valueText(t, lang, scope, criterion.key, value[0]) : null}
+            source={SOURCE[criterion.source[scope] ?? ''] ?? ''}
+            period={value ? value[1] : null}
+            pastel={pastelClass(criterion.key)}
+          />
+        );
+      })}
+    </div>
+  );
+}
+
+const fmt = (lang: 'pl' | 'en', value: Value | null, decimals = 0) =>
+  value ? formatNumber(lang, value[0], decimals) : null;
+
+function PolishExtras({ city }: { city: PlCity }) {
+  const { lang, t } = useLang();
+  const d = city.details;
+  const wage = city.values.pay;
+  const price = city.values.housing;
+  const commonYear = d.wageHistory
+    .map((w) => w[1])
+    .filter((year) => d.priceHistory.some((p) => p[1] === year))
+    .at(-1);
+  const wageThen = d.wageHistory.find((w) => w[1] === commonYear);
+  const priceThen = d.priceHistory.find((p) => p[1] === commonYear);
+  return (
+    <>
+      <section aria-labelledby="more-title" className="mt-10">
+        <h2 id="more-title" className="text-2xl font-extrabold">
+          {t('city.more')}
+        </h2>
+        <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {wageThen && priceThen ? (
+            <StatCard
+              title={t('sqm.short')}
+              measure={t('sqm.measure')}
+              value={t('sqm.value', {
+                value: formatNumber(lang, squareMetres(wageThen[0], priceThen[0]), 1),
+              })}
+              source="GUS BDL"
+              period={commonYear ?? null}
+              pastel="bg-p-housing"
+            />
+          ) : null}
+          <StatCard
+            title={t('extra.density.name')}
+            measure={t('extra.density.measure')}
+            value={fmt(lang, d.density)}
+            source="GUS BDL"
+            period={d.density?.[1] ?? null}
+          />
+          <StatCard
+            title={t('extra.dwellings.name')}
+            measure={t('extra.dwellings.measure')}
+            value={fmt(lang, d.dwellings, 1)}
+            source="GUS BDL"
+            period={d.dwellings?.[1] ?? null}
+          />
+          <StatCard
+            title={t('extra.pm10.name')}
+            measure={t('extra.pm10.measure')}
+            value={d.pm10 ? `${fmt(lang, d.pm10, 1)} µg/m³` : null}
+            source="GIOŚ"
+            period={d.pm10?.[1] ?? null}
+            pastel="bg-p-air"
+          />
+          <StatCard
+            title={t('extra.no2.name')}
+            measure={t('extra.no2.measure')}
+            value={d.no2 ? `${fmt(lang, d.no2, 1)} µg/m³` : null}
+            source="GIOŚ"
+            period={d.no2?.[1] ?? null}
+            pastel="bg-p-air"
+          />
+          <StatCard
+            title={t('extra.medianAge.name')}
+            measure={t('extra.medianAge.measure')}
+            value={
+              d.medianAge ? t('extra.years', { value: fmt(lang, d.medianAge, 1) ?? '' }) : null
+            }
+            source="Eurostat"
+            period={d.medianAge?.[1] ?? null}
+            pastel="bg-p-age"
+          />
+          <StatCard
+            title={t('extra.summer.name')}
+            measure={t('extra.summer.measure')}
+            value={d.warmest ? `${fmt(lang, d.warmest, 1)} °C` : null}
+            source="Eurostat"
+            period={d.warmest?.[1] ?? null}
+            pastel="bg-p-climate"
+          />
+          <StatCard
+            title={t('extra.winter.name')}
+            measure={t('extra.winter.measure')}
+            value={d.coldest ? `${fmt(lang, d.coldest, 1)} °C` : null}
+            source="Eurostat"
+            period={d.coldest?.[1] ?? null}
+            pastel="bg-p-climate"
+          />
+        </div>
+        {!wage || !price ? <p className="mt-3 text-sm text-ink-soft">{t('sqm.missing')}</p> : null}
+      </section>
+      {d.nbp ? <NbpSection city={city} /> : null}
+    </>
+  );
+}
+
+function NbpSection({ city }: { city: PlCity }) {
+  const { lang, t } = useLang();
+  const nbp = city.details.nbp!;
+  const rows: [string, [number, string] | null][] = [
+    [t('nbp.secondaryTransaction'), nbp.secondaryTransaction],
+    [t('nbp.secondaryOffer'), nbp.secondaryOffer],
+    [t('nbp.primaryTransaction'), nbp.primaryTransaction],
+    [t('nbp.primaryOffer'), nbp.primaryOffer],
+  ];
+  const quarters = nbp.history.map((h) => formatQuarter(lang, h[1]));
+  return (
+    <section aria-labelledby="nbp-title" className="mt-10">
+      <h2 id="nbp-title" className="text-2xl font-extrabold">
+        {t('nbp.title')}
+      </h2>
+      <p className="mt-1 max-w-prose text-ink-soft">{t('nbp.lead')}</p>
+      <div className="mt-4 grid gap-6 lg:grid-cols-2">
+        <div className="card overflow-x-auto p-4">
+          <table className="w-full text-left">
+            <caption className="text-left font-semibold">
+              {t('nbp.tableCaption', { city: city.name })}
+            </caption>
+            <thead>
+              <tr className="border-b border-rule">
+                <th scope="col" className="py-2 pr-3">
+                  {t('nbp.market')}
+                </th>
+                <th scope="col" className="py-2 pr-3 text-right">
+                  {t('nbp.price')}
+                </th>
+                <th scope="col" className="py-2 text-right">
+                  {t('nbp.quarter')}
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              {rows.map(([label, value]) => (
+                <tr key={label} className="border-b border-rule">
+                  <th scope="row" className="py-2 pr-3 font-normal">
+                    {label}
+                  </th>
+                  <td className="tabular py-2 pr-3 text-right font-bold">
+                    {value
+                      ? t('nbp.perSqm', { value: formatNumber(lang, value[0]) })
+                      : t('city.noData')}
+                  </td>
+                  <td className="tabular py-2 text-right">
+                    {value ? formatQuarter(lang, value[1]) : ''}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <div className="card p-4">
+          <h3 className="font-display text-lg font-bold">{t('nbp.chartTitle')}</h3>
+          <Chart
+            kind="line"
+            categories={quarters}
+            series={[{ name: t('nbp.secondaryTransaction'), values: nbp.history.map((h) => h[0]) }]}
+            label={t('nbp.chartLabel', {
+              city: city.name,
+              from: quarters[0] ?? '',
+              to: quarters.at(-1) ?? '',
+              first: formatNumber(lang, nbp.history[0]?.[0] ?? 0),
+              last: formatNumber(lang, nbp.history.at(-1)?.[0] ?? 0),
+            })}
+            height={260}
+          />
+          <details className="mt-2">
+            <summary className="cursor-pointer font-semibold">{t('chart.table')}</summary>
+            <table className="mt-2 w-full text-left text-sm">
+              <thead>
+                <tr>
+                  <th scope="col">{t('nbp.quarter')}</th>
+                  <th scope="col" className="text-right">
+                    {t('nbp.price')}
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                {nbp.history.map((h) => (
+                  <tr key={h[1]}>
+                    <th scope="row" className="font-normal">
+                      {formatQuarter(lang, h[1])}
+                    </th>
+                    <td className="tabular text-right">
+                      {t('nbp.perSqm', { value: formatNumber(lang, h[0]) })}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </details>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function EuropeanExtras({ city }: { city: EuCity }) {
+  const { lang, t } = useLang();
+  const d = city.details;
+  return (
+    <section aria-labelledby="more-title" className="mt-10">
+      <h2 id="more-title" className="text-2xl font-extrabold">
+        {t('city.more')}
+      </h2>
+      <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <StatCard
+          title={t('extra.no2.name')}
+          measure={t('extra.no2.measure')}
+          value={d.no2 ? `${fmt(lang, d.no2, 1)} µg/m³` : null}
+          source="Eurostat"
+          period={d.no2?.[1] ?? null}
+          pastel="bg-p-air"
+        />
+        <StatCard
+          title={t('extra.summer.name')}
+          measure={t('extra.summer.measure')}
+          value={d.warmest ? `${fmt(lang, d.warmest, 1)} °C` : null}
+          source="Eurostat"
+          period={d.warmest?.[1] ?? null}
+          pastel="bg-p-climate"
+        />
+        <StatCard
+          title={t('extra.winter.name')}
+          measure={t('extra.winter.measure')}
+          value={d.coldest ? `${fmt(lang, d.coldest, 1)} °C` : null}
+          source="Eurostat"
+          period={d.coldest?.[1] ?? null}
+          pastel="bg-p-climate"
+        />
+      </div>
+    </section>
+  );
+}
+
+export default function City({ loaderData }: Route.ComponentProps) {
+  const { lang, t } = useLang();
+  const { kind, city, eu } = loaderData;
+  const country = kind === 'pl' ? 'PL' : (city as EuCity).country;
+  return (
+    <article>
+      <div className="grid items-end gap-4 md:grid-cols-[1fr_20rem]">
+        <div>
+          <p className="font-semibold text-ink-soft">{countryName(lang, country)}</p>
+          <h1 className="text-5xl font-extrabold sm:text-6xl">{city.name}</h1>
+          <p className="mt-3 max-w-prose text-lg text-ink-soft">
+            {kind === 'pl' ? t('city.leadPl') : t('city.leadEu')}
+          </p>
+          <div className="mt-4 flex flex-wrap gap-3">
+            <Link className="btn btn-primary" to={`${PAGES.compare[lang]}?c=${city.slug}`}>
+              {t('city.compare')}
+            </Link>
+            <Link className="btn" to={PAGES.home[lang]}>
+              {t('city.backToRanking')}
+            </Link>
+          </div>
+        </div>
+        <Skyline slug={city.slug} className="h-40 w-full" animate />
+      </div>
+
+      <section aria-labelledby="key-title" className="mt-10">
+        <h2 id="key-title" className="text-2xl font-extrabold">
+          {t(kind === 'pl' ? 'city.keyPl' : 'city.keyEu')}
+        </h2>
+        <Criteria scope={kind} city={city} />
+      </section>
+
+      {kind === 'pl' ? (
+        <PolishExtras city={city as PlCity} />
+      ) : (
+        <EuropeanExtras city={city as EuCity} />
+      )}
+
+      {kind === 'pl' && eu ? (
+        <section aria-labelledby="eu-title" className="mt-10">
+          <h2 id="eu-title" className="text-2xl font-extrabold">
+            {t('city.europeView')}
+          </h2>
+          <p className="mt-1 max-w-prose text-ink-soft">{t('city.europeViewLead')}</p>
+          <Criteria scope="eu" city={eu} />
+        </section>
+      ) : null}
+
+      <SourceNote keys={kind === 'pl' ? ['gus', 'gios', 'nbp', 'eurostat'] : ['eurostat']} />
+    </article>
+  );
+}

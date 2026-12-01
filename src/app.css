@@ -1,0 +1,252 @@
+/*
+ * Citymatch design tokens and base styles.
+ *
+ * The look is a bright planning board: pastel cards, each criterion with its
+ * own pastel so a colour always means the same thing, and ink outlines in the
+ * same stroke as the line-art skylines instead of drop shadows. Contrast of
+ * the text pairs (WCAG 2.2 AA needs 4.5:1, 3:1 for large text and UI parts):
+ *   light: ink #172230 on paper #f6f8fb 15.6:1, on white 16.4:1, on the
+ *          palest pastel (butter #fbf0be) 14.6:1; ink-soft #46546a on white
+ *          7.6:1; accent #0b6b66 on white 6.4:1, white on accent 6.4:1.
+ *   dark:  ink #eaf0f5 on paper #142029 14.9:1; ink-soft #b5c2ce on surface
+ *          #1b2a35 8.6:1; accent #5fd3c6 on surface 9.2:1, paper on accent 9.9:1.
+ * Dark values apply when the reader's system asks for them and no explicit
+ * light choice was made, or when the theme toggle chose dark.
+ */
+
+@import 'tailwindcss';
+@import '@fontsource-variable/bricolage-grotesque';
+@import '@fontsource-variable/atkinson-hyperlegible-next';
+
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+:root {
+  color-scheme: light;
+  --paper: #f6f8fb;
+  --surface: #ffffff;
+  --ink: #172230;
+  --ink-soft: #46546a;
+  --line: #172230;
+  --rule: #c9d2dd;
+  --accent: #0b6b66;
+  --accent-ink: #ffffff;
+  --focus: #b3261e;
+  --bar: #0b6b66;
+  --bar-track: #e3e8ee;
+  --p-pay: #d3f0e0;
+  --p-housing: #ffdcc8;
+  --p-air: #d3e8f8;
+  --p-age: #e6def7;
+  --p-climate: #fbf0be;
+  --p-size: #f8d7e1;
+  --p-jobs: #dde9cc;
+  --p-commute: #cfefeb;
+  --gold: #f7d774;
+  --silver: #dfe4ea;
+  --bronze: #f4c3a1;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+    --paper: #142029;
+    --surface: #1b2a35;
+    --ink: #eaf0f5;
+    --ink-soft: #b5c2ce;
+    --line: #d7e1ea;
+    --rule: #3a4f60;
+    --accent: #5fd3c6;
+    --accent-ink: #0d1b22;
+    --focus: #ffb4a9;
+    --bar: #5fd3c6;
+    --bar-track: #2a3c4a;
+    --p-pay: #1e3d31;
+    --p-housing: #45291d;
+    --p-air: #1c3447;
+    --p-age: #2f2843;
+    --p-climate: #3b3418;
+    --p-size: #44222e;
+    --p-jobs: #2c3820;
+    --p-commute: #17393a;
+    --gold: #6b5717;
+    --silver: #3d4a56;
+    --bronze: #6a3f24;
+  }
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --paper: #142029;
+  --surface: #1b2a35;
+  --ink: #eaf0f5;
+  --ink-soft: #b5c2ce;
+  --line: #d7e1ea;
+  --rule: #3a4f60;
+  --accent: #5fd3c6;
+  --accent-ink: #0d1b22;
+  --focus: #ffb4a9;
+  --bar: #5fd3c6;
+  --bar-track: #2a3c4a;
+  --p-pay: #1e3d31;
+  --p-housing: #45291d;
+  --p-air: #1c3447;
+  --p-age: #2f2843;
+  --p-climate: #3b3418;
+  --p-size: #44222e;
+  --p-jobs: #2c3820;
+  --p-commute: #17393a;
+  --gold: #6b5717;
+  --silver: #3d4a56;
+  --bronze: #6a3f24;
+}
+
+@theme {
+  --font-display: 'Bricolage Grotesque Variable', 'Segoe UI', system-ui, sans-serif;
+  --font-sans: 'Atkinson Hyperlegible Next Variable', 'Segoe UI', system-ui, sans-serif;
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-line: var(--line);
+  --color-rule: var(--rule);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-p-pay: var(--p-pay);
+  --color-p-housing: var(--p-housing);
+  --color-p-air: var(--p-air);
+  --color-p-age: var(--p-age);
+  --color-p-climate: var(--p-climate);
+  --color-p-size: var(--p-size);
+  --color-p-jobs: var(--p-jobs);
+  --color-p-commute: var(--p-commute);
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 1rem;
+  line-height: 1.55;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.18em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.card {
+  border: 1.5px solid var(--line);
+  border-radius: 18px;
+  background: var(--surface);
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 60;
+  padding: 0.6rem 1rem;
+  border-radius: 10px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 700;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0.55rem 1.1rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--line);
+  font-weight: 700;
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-color: var(--accent);
+}
+
+input[type='range'].weight {
+  accent-color: var(--accent);
+  width: 100%;
+  min-height: 32px;
+}
+
+select,
+input[type='search'],
+input[type='text'] {
+  min-height: 44px;
+  border: 1.5px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--ink);
+  padding: 0.4rem 0.75rem;
+}
+
+.skyline-draw path,
+.skyline-draw rect {
+  stroke-dasharray: 600;
+  stroke-dashoffset: 600;
+  animation: draw 1.1s ease-out forwards;
+}
+
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skyline-draw path,
+  .skyline-draw rect {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+
+  * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .card {
+    border-color: CanvasText;
+  }
+}

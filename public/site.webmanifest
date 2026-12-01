@@ -1,0 +1,17 @@
+{
+  "name": "Citymatch: znajdź miasto, które pasuje do twojego życia",
+  "short_name": "Citymatch",
+  "description": "Ranking polskich i europejskich miast według tego, co dla ciebie ważne: pensje, ceny mieszkań, powietrze, wiek, słońce i wielkość.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f6f8fb",
+  "theme_color": "#0b6b66",
+  "lang": "pl-PL",
+  "categories": ["lifestyle", "utilities", "education"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

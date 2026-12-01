@@ -1,0 +1,62 @@
+/*
+ * Support: why the site is free and how to help keep it running. GitHub
+ * Sponsors always shows; Patronite shows only once PATRONITE_URL is set.
+ */
+
+import { translator } from '../lib/i18n';
+import { seo } from '../lib/seo';
+import { GITHUB_SPONSORS_URL, langFromPath, PAGES, PATRONITE_URL, REPO_URL } from '../lib/site';
+import { useLang } from '../lib/use-lang';
+import type { Route } from './+types/support';
+
+export const meta: Route.MetaFunction = ({ location }) => {
+  const lang = langFromPath(location.pathname);
+  const t = translator(lang);
+  return seo({
+    lang,
+    title: t('support.meta.title'),
+    description: t('support.meta.description'),
+    paths: PAGES.support,
+  });
+};
+
+export default function Support() {
+  const { t } = useLang();
+  return (
+    <div className="max-w-3xl">
+      <h1 className="text-4xl font-extrabold sm:text-5xl">{t('support.title')}</h1>
+      <p className="mt-3 text-lg text-ink-soft">{t('support.lead')}</p>
+      <div className="mt-8 grid gap-4 sm:grid-cols-2">
+        <section aria-labelledby="sponsors-title" className="card bg-p-pay p-5">
+          <h2 id="sponsors-title" className="text-xl font-extrabold">
+            GitHub Sponsors
+          </h2>
+          <p className="mt-2">{t('support.sponsors')}</p>
+          <a className="btn btn-primary mt-4" href={GITHUB_SPONSORS_URL}>
+            {t('support.sponsorsCta')}
+          </a>
+        </section>
+        {PATRONITE_URL ? (
+          <section aria-labelledby="patronite-title" className="card bg-p-housing p-5">
+            <h2 id="patronite-title" className="text-xl font-extrabold">
+              Patronite
+            </h2>
+            <p className="mt-2">{t('support.patronite')}</p>
+            <a className="btn btn-primary mt-4" href={PATRONITE_URL}>
+              {t('support.patroniteCta')}
+            </a>
+          </section>
+        ) : null}
+        <section aria-labelledby="other-title" className="card bg-p-air p-5">
+          <h2 id="other-title" className="text-xl font-extrabold">
+            {t('support.otherTitle')}
+          </h2>
+          <p className="mt-2">{t('support.other')}</p>
+          <a className="btn mt-4" href={`${REPO_URL}/issues`}>
+            {t('support.issues')}
+          </a>
+        </section>
+      </div>
+    </div>
+  );
+}
