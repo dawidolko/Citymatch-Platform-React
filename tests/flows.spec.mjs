@@ -63,6 +63,12 @@ for (const scheme of ['light', 'dark']) {
       await p.goto(BASE + path, { waitUntil: 'networkidle' });
       const result = await p.evaluate(() => {
         const wide = document.documentElement.scrollWidth > window.innerWidth;
+        const culprits = wide
+          ? [...document.querySelectorAll('body *')]
+              .filter((el) => el.getBoundingClientRect().right > window.innerWidth + 1)
+              .slice(0, 4)
+              .map((el) => `${el.tagName.toLowerCase()}.${String(el.className).slice(0, 40)}`)
+          : [];
         const outside = [];
         for (const el of document.querySelectorAll('body *')) {
           const style = getComputedStyle(el);
@@ -75,9 +81,9 @@ for (const scheme of ['light', 'dark']) {
             outside.push(`${el.tagName.toLowerCase()}.${String(el.className).slice(0, 40)}`);
           }
         }
-        return { wide, outside };
+        return { wide, outside, culprits };
       });
-      check(!result.wide, `${scheme} ${width}px ${path}: horizontal scroll`);
+      check(!result.wide, `${scheme} ${width}px ${path}: horizontal scroll ${result.culprits}`);
       check(
         result.outside.length === 0,
         `${scheme} ${width}px ${path}: outside ${result.outside.slice(0, 3)}`,
