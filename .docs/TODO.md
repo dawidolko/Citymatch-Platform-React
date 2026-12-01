@@ -24,7 +24,7 @@ v1.0.0 is built, tested and published on GitHub Pages. Open items are the untick
 
 ### 1. Application
 
-- [ ] **Data jobs** for GUS BDL (done, but the GUS and GIOŚ snapshots wait for a run that gets past their rate limits)  (`GUS_BDL_API_KEY` optional), Eurostat Urban Audit, NBP housing prices and air quality, each number with its year.
+- [ ] **Data jobs** for GUS BDL (done, but the GUS and GIOŚ snapshots wait for a run that gets past their rate limits) (`GUS_BDL_API_KEY` optional), Eurostat Urban Audit, NBP housing prices and air quality, each number with its year.
 - [x] **Screens:** weight sliders with a live ranking in the URL, city cards with sources, head-to-head comparison, salary to square metres.
 
 ### 2. Quality

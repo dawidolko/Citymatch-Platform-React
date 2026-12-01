@@ -10,9 +10,9 @@ export const counterpartPath = (pathname: string, search: string, target: Lang):
   for (const paths of Object.values(PAGES)) {
     if (paths.pl === path || paths.en === path) return `${paths[target]}${search}`;
   }
-  const plCity = /^\/miasto\/([^/]+)\/$/.exec(path);
+  const plCity = /^\/city\/([^/]+)\/$/.exec(path);
   const enCity = /^\/en\/city\/([^/]+)\/$/.exec(path);
   const slug = plCity?.[1] ?? enCity?.[1];
-  if (slug) return target === 'pl' ? `/miasto/${slug}/` : `/en/city/${slug}/`;
+  if (slug) return target === 'pl' ? `/city/${slug}/` : `/en/city/${slug}/`;
   return PAGES.home[target];
 };

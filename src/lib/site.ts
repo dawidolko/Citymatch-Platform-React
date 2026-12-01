@@ -18,16 +18,16 @@ export type PageKey = 'home' | 'cities' | 'compare' | 'sqm' | 'data' | 'support'
 
 export const PAGES: Record<PageKey, Record<Lang, string>> = {
   home: { pl: '/', en: '/en/' },
-  cities: { pl: '/miasta/', en: '/en/cities/' },
-  compare: { pl: '/porownaj/', en: '/en/compare/' },
-  sqm: { pl: '/metry/', en: '/en/square-metres/' },
-  data: { pl: '/dane/', en: '/en/data/' },
-  support: { pl: '/wsparcie/', en: '/en/support/' },
-  accessibility: { pl: '/dostepnosc/', en: '/en/accessibility/' },
+  cities: { pl: '/cities/', en: '/en/cities/' },
+  compare: { pl: '/compare/', en: '/en/compare/' },
+  sqm: { pl: '/square-metres/', en: '/en/square-metres/' },
+  data: { pl: '/data/', en: '/en/data/' },
+  support: { pl: '/support/', en: '/en/support/' },
+  accessibility: { pl: '/accessibility/', en: '/en/accessibility/' },
 };
 
 export const cityPath = (lang: Lang, slug: string) =>
-  lang === 'pl' ? `/miasto/${slug}/` : `/en/city/${slug}/`;
+  lang === 'pl' ? `/city/${slug}/` : `/en/city/${slug}/`;
 
 export const langFromPath = (pathname: string): Lang =>
   pathname === '/en' || pathname.startsWith('/en/') ? 'en' : 'pl';

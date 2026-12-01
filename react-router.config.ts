@@ -21,7 +21,7 @@ const cityPaths = (): string[] => {
     ...data.pl.map((c) => c.slug),
     ...data.eu.filter((c) => !c.plSlug).map((c) => c.slug),
   ];
-  return slugs.flatMap((slug) => [`/miasto/${slug}`, `/en/city/${slug}`]);
+  return slugs.flatMap((slug) => [`/city/${slug}`, `/en/city/${slug}`]);
 };
 
 export default {
@@ -30,12 +30,12 @@ export default {
   async prerender() {
     return [
       '/',
-      '/miasta',
-      '/porownaj',
-      '/metry',
-      '/dane',
-      '/wsparcie',
-      '/dostepnosc',
+      '/cities',
+      '/compare',
+      '/square-metres',
+      '/data',
+      '/support',
+      '/accessibility',
       '/en',
       '/en/cities',
       '/en/compare',

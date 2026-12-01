@@ -5,13 +5,13 @@
 ## Tools
 
 - [City ranking](https://citymatch.dawidolko.pl/): set weights and rank cities in Poland or Europe; the weights live in the URL
-- [Compare cities](https://citymatch.dawidolko.pl/porownaj/): two or three cities side by side
-- [Pay to square metres](https://citymatch.dawidolko.pl/metry/): how many square metres of a flat a year of average gross pay buys in each Polish city
+- [Compare cities](https://citymatch.dawidolko.pl/compare/): two or three cities side by side
+- [Pay to square metres](https://citymatch.dawidolko.pl/square-metres/): how many square metres of a flat a year of average gross pay buys in each Polish city
 
 ## Reference
 
-- [All cities](https://citymatch.dawidolko.pl/miasta/): every city card, Polish and European
-- [Data and method](https://citymatch.dawidolko.pl/dane/): the sources, the exact measures, their years and how the ranking is computed
+- [All cities](https://citymatch.dawidolko.pl/cities/): every city card, Polish and European
+- [Data and method](https://citymatch.dawidolko.pl/data/): the sources, the exact measures, their years and how the ranking is computed
 
 ## Languages
 

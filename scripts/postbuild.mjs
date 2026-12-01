@@ -10,9 +10,11 @@
  */
 
 import { createHash } from 'node:crypto';
+import { NEW_CITY_PREFIX, OLD_CITY_PREFIX, STATIC_REDIRECTS } from './redirects.mjs';
 import {
   copyFileSync,
   existsSync,
+  mkdirSync,
   readdirSync,
   readFileSync,
   statSync,
@@ -38,21 +40,21 @@ const toUrlPath = (file) => {
 const counterpart = (path) => {
   const pairs = [
     ['/', '/en/'],
-    ['/miasta/', '/en/cities/'],
-    ['/porownaj/', '/en/compare/'],
-    ['/metry/', '/en/square-metres/'],
-    ['/dane/', '/en/data/'],
-    ['/wsparcie/', '/en/support/'],
-    ['/dostepnosc/', '/en/accessibility/'],
+    ['/cities/', '/en/cities/'],
+    ['/compare/', '/en/compare/'],
+    ['/square-metres/', '/en/square-metres/'],
+    ['/data/', '/en/data/'],
+    ['/support/', '/en/support/'],
+    ['/accessibility/', '/en/accessibility/'],
   ];
   for (const [pl, en] of pairs) {
     if (path === pl) return { pl, en };
     if (path === en) return { pl, en };
   }
-  const plCity = /^\/miasto\/([^/]+)\/$/.exec(path);
+  const plCity = /^\/city\/([^/]+)\/$/.exec(path);
   if (plCity) return { pl: path, en: `/en/city/${plCity[1]}/` };
   const enCity = /^\/en\/city\/([^/]+)\/$/.exec(path);
-  if (enCity) return { pl: `/miasto/${enCity[1]}/`, en: path };
+  if (enCity) return { pl: `/city/${enCity[1]}/`, en: path };
   return null;
 };
 
@@ -130,4 +132,20 @@ writeFileSync(
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${entries.join('\n')}\n</urlset>\n`,
 );
 
+const redirectTable = { ...STATIC_REDIRECTS };
+for (const file of pagesIn(join(OUT, NEW_CITY_PREFIX.slice(1, -1)))) {
+  const slug = toUrlPath(file).split('/').filter(Boolean).at(-1);
+  redirectTable[`${OLD_CITY_PREFIX}${slug}/`] = `${NEW_CITY_PREFIX}${slug}/`;
+}
+
+const redirectPage = (target) =>
+  `<!DOCTYPE html><html lang="pl"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Citymatch</title><meta http-equiv="refresh" content="0; url=${target}"/><link rel="canonical" href="${SITE}${target}"/><meta name="robots" content="noindex"/></head><body><p><a href="${target}">${SITE}${target}</a></p></body></html>\n`;
+
+for (const [from, to] of Object.entries(redirectTable)) {
+  const dir = join(OUT, from);
+  mkdirSync(dir, { recursive: true });
+  writeFileSync(join(dir, 'index.html'), redirectPage(to));
+}
+
+console.log(`[postbuild] ${Object.keys(redirectTable).length} redirect pages written`);
 console.log(`[postbuild] ${entries.length} pages in the sitemap, 404.html written`);
