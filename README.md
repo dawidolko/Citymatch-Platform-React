@@ -1,100 +1,126 @@
+<p align="center">
+  <a href="https://citymatch.dawidolko.pl"><img src="docs/readme/banner.webp" alt="Citymatch: find the city that fits your life. Rank Polish and European cities on what matters to you" width="100%"></a>
+</p>
+
 # Citymatch
 
-> 🏙️ **Find the city that fits your life**
+> **Find the city that fits your life**
 
-Citymatch helps with a big decision: where to live. You set what matters to you (pay, the price of a flat, clean air, a young population, sunshine, commuting) and it ranks cities by how well they fit. Polish cities come from Statistics Poland and the National Bank of Poland; European cities from Eurostat's Urban Audit, so Wrocław can be compared with Leipzig or Porto on the same scale.
+Citymatch helps with a big decision: where to live. You set what matters to you (pay, the price of a flat, clean air, a young population, sunshine, work) and it ranks cities by how well they fit. Polish cities come from Statistics Poland, the National Bank of Poland and the air monitoring service; European cities from Eurostat's Urban Audit, so Wrocław can be compared with Leipzig or Porto on one scale.
 
-![Status](https://img.shields.io/badge/status-planning-orange) ![Version](https://img.shields.io/badge/version-0.1.0-blue) ![React Router 7](https://img.shields.io/badge/React_Router_7-2f3b52) ![Tailwind CSS 4](https://img.shields.io/badge/Tailwind_CSS_4-2f3b52) ![License](https://img.shields.io/badge/License-MIT-green)
+There is no backend and no tracking. The site is prerendered to files and served by GitHub Pages; the ranking runs in the browser, and a monthly workflow refreshes the data.
 
-**Status:** planning. This release (v0.1.0) holds the plan, the structure and the data sources; the application is built in the next releases. Planned address: [citymatch.dawidolko.pl](https://citymatch.dawidolko.pl).
+[![Deploy](https://github.com/dawidolko/Citymatch-Platform-React/actions/workflows/deploy.yml/badge.svg)](https://github.com/dawidolko/Citymatch-Platform-React/actions/workflows/deploy.yml)
+![React Router 7](https://img.shields.io/badge/React_Router-7-CA4245?logo=reactrouter&logoColor=white)
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)
+![WCAG](https://img.shields.io/badge/WCAG_2.2-AA-16A34A)
+![License](https://img.shields.io/badge/License-MIT-green)
+
+**[Live site](https://citymatch.dawidolko.pl)** · [Screenshots](#-screenshots) · [Getting started](#-getting-started)
 
 ---
 
-## 🎯 Planned Features
+## Features
 
-- **Your weights**: sliders for pay, housing, air, age, climate and size, and a ranking that updates as you move them
-- **City cards**: the key numbers of a city, each one with its source and year
+- **Your weights**: sliders for pay, housing, air, age, climate, size, jobs and commute, and a ranking that updates as you move them
+- **Podium and full list**: the three best-fitting cities with a line-art skyline each, then every city with its strengths and how much of your weights its data covers
+- **City cards**: the key numbers of a city, each with its source and year
 - **Head to head**: two or three cities side by side
-- **Salary to square metres**: how many square metres of a flat a year of average pay buys in each city
-- **Shareable result**: your weights live in the URL
+- **Salary to square metres**: how many square metres of a flat a year of average pay buys
+- **Shareable result**: your weights and scope live in the URL
+- **Poland and Europe**: the Polish cities with county rights, and about 885 European cities from the Urban Audit
+- **Bilingual**: Polish at `/`, English at `/en/`, with `hreflang` pairs
+- **Honest data**: every number shows its source and year, and a snapshot older than three refresh periods is labelled stale
 
-## 🌍 Poland First, Then Everywhere
+## Screenshots
 
-Polish cities and counties are read from Statistics Poland in detail. Around 900 European cities come from Eurostat's Urban Audit, and the ranking treats both on the same scale.
+| Home, desktop                                             | Home, dark                                            | Home, phone                                            |
+| --------------------------------------------------------- | ----------------------------------------------------- | ------------------------------------------------------ |
+| ![Home, desktop](docs/screenshots/home-desktop-light.png) | ![Home, dark](docs/screenshots/home-desktop-dark.png) | ![Home, phone](docs/screenshots/home-mobile-light.png) |
 
-## 📡 Data Sources
+| City card                                             | Pay to square metres                                                      | Compare                                                |
+| ----------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------ |
+| ![City card](docs/screenshots/city-desktop-light.png) | ![Pay to square metres](docs/screenshots/square-metres-desktop-light.png) | ![Compare](docs/screenshots/compare-desktop-light.png) |
 
-| Source                          | What it gives                                                       | Access                    | Terms                           |
-| ------------------------------- | ------------------------------------------------------------------- | ------------------------- | ------------------------------- |
-| GUS BDL API (Statistics Poland) | Pay, population, age, housing, transport per Polish city and county | Public, optional free key | Open data, attribution required |
-| Eurostat Urban Audit            | European cities: population, labour market, environment             | Public, no key            | Free reuse with attribution     |
-| NBP housing price database      | Flat prices per m² in Polish cities, quarterly                      | Public download           | Attribution required            |
-| GIOŚ and EEA air quality        | Yearly air quality per city                                         | Public                    | Attribution required            |
+## Data sources
 
-Data refresh: **monthly**. Every screen names its source and the time of the last update. The terms of each source are checked again before launch.
+| Source                                                                                 | What it gives                                                   | Access                                 | State                                                                          |
+| -------------------------------------------------------------------------------------- | --------------------------------------------------------------- | -------------------------------------- | ------------------------------------------------------------------------------ |
+| [GUS BDL](https://bdl.stat.gov.pl/) (Statistics Poland)                                | Pay, population, age, unemployment, flat prices per Polish city | Public, optional key `GUS_BDL_API_KEY` | Connected when the monthly job succeeds; the anonymous rate limit can delay it |
+| [Eurostat Urban Audit](https://ec.europa.eu/eurostat/web/cities/database)              | European cities: population, income, climate, air, transport    | Public, no key                         | Connected                                                                      |
+| [NBP housing prices](https://nbp.pl/statystyka-i-sprawozdawczosc/rynek-nieruchomosci/) | Flat prices per m² in Polish cities, quarterly                  | Public download                        | Connected                                                                      |
+| [GIOŚ](https://powietrze.gios.gov.pl/)                                                 | Yearly air quality per Polish city                              | Public, rate limited                   | Connected when the monthly job succeeds                                        |
 
-The jobs read these keys from the environment (GitHub Actions secrets). Their names are in `.env.example`; no value is ever committed.
+A source that is not connected yet is hidden or labelled "not connected yet" in the app; numbers are never invented. Terms and attribution are in [`.docs/data-sources.md`](.docs/data-sources.md). Jobs send the User-Agent `Citymatch/1.0 (+https://github.com/dawidolko/Citymatch-Platform-React)`.
 
-- `GUS_BDL_API_KEY`
+## Technology stack
 
-## 🏗️ Architecture
+| Area      | Choice                                                                       |
+| --------- | ---------------------------------------------------------------------------- |
+| Framework | React Router 7 (framework mode, prerendered), React 19, TypeScript           |
+| Styling   | Tailwind CSS 4, Bricolage Grotesque and Atkinson Hyperlegible Next (bundled) |
+| Charts    | Apache ECharts                                                               |
+| Data jobs | Node 24 scripts in `scripts/fetch/`, scheduled GitHub Actions                |
+| Tests     | Vitest, Playwright with axe                                                  |
+| Hosting   | GitHub Pages behind quality gates                                            |
 
-A monthly job gathers the indicators, aligns them to one city list and one year, and writes snapshots into `data/`. The site is prerendered; the ranking runs in the browser.
+## Accessibility
 
-## 🛠️ Technology Stack
+Built for WCAG 2.2 level AA: landmarks, one `h1`, a skip link, visible focus, keyboard use for every control, a table next to every chart, `prefers-reduced-motion`, a mobile menu that traps focus and closes on Escape, and light and dark themes. An axe suite runs on every main page in both themes. The shared accessibility panel in `public/a11y/` offers text size, spacing and contrast options; it does not make a site compliant, and neither do automated tests. See the [accessibility statement](https://citymatch.dawidolko.pl/en/accessibility/).
 
-| Area      | Choice                                                             |
-| --------- | ------------------------------------------------------------------ |
-| Framework | React Router 7 (framework mode, prerendered), React 19, TypeScript |
-| Styling   | Tailwind CSS 4                                                     |
-| Charts    | Apache ECharts                                                     |
-| Data jobs | Node 24 scripts, scheduled GitHub Actions                          |
-| Hosting   | GitHub Pages                                                       |
+## Security
 
-## 🎨 Design
+No secrets in the repository (`npm run check:secrets`), a strict Content-Security-Policy and referrer policy set by meta tags with a hash for each inline script, no third-party scripts, external links with `rel="noopener noreferrer"`, and data jobs that fail on a changed source shape instead of publishing it.
 
-A bright product dashboard: soft pastel cards, a podium for the top three cities and city skylines drawn in line art.
+## Getting started
 
-## 📁 Project Structure
+```bash
+nvm use 24
+npm ci
+npm run dev          # development server
+npm run verify       # secrets scan, typecheck, lint, format, unit tests, build
+npm run build && npm run serve    # then, in another terminal:
+npm run test:browser # theme, flows, overflow and axe, against http://localhost:3000
+npm run fetch:all    # refresh data/ from the sources
+```
+
+Keys are read from the environment only; the names are in `.env.example`.
+
+## Project structure
 
 ```
 Citymatch-Platform-React/
-├── .docs/                 Architecture, data sources and roadmap notes
-├── .github/FUNDING.yml    GitHub Sponsors button
-├── data/                  Snapshots written by the fetch jobs (JSON), committed
-├── docs/readme/           Banner and screenshots for this README
+├── .docs/                 Architecture, data sources, roadmap and the TODO list
+├── .github/workflows/     deploy.yml (Pages) and fetch-data.yml (monthly data)
+├── .tools/scripts/        check-secrets, brand images, screenshots
+├── data/                  Snapshots written by the fetch jobs, committed
+├── docs/                  README banner and screenshots
 ├── lang/                  pl.json and en.json, every visible string
-├── public/                Static files served as they are
-├── scripts/fetch/         One job per data source, run on a schedule
-├── src/                   The application
-├── .env.example           Names of the keys the jobs need (values never in git)
-├── AGENTS.md              Rules for coding agents working in this repository
-├── CHANGELOG.md
-├── CNAME                  citymatch.dawidolko.pl
-└── LICENSE
+├── public/                Icons, Open Graph image, robots.txt, llms.txt, a11y panel
+├── scripts/               fetch/ (one job per source), build-cities, postbuild
+├── src/                   routes, components and lib
+└── tests/                 unit/ and the Playwright specs
 ```
 
-## 🗺️ Roadmap
+## Deployment
 
-- [x] **v0.1.0**: plan, data sources, structure
-- [ ] **v0.2.0**: data jobs and the first snapshots in `data/`
-- [ ] **v0.3.0**: the main screens in Polish and English
-- [ ] **v0.4.0**: accessibility pass, tests, SEO
-- [ ] **v1.0.0**: public launch at [citymatch.dawidolko.pl](https://citymatch.dawidolko.pl)
+Every push to `main` runs the quality gates (secrets, typecheck, lint, format, unit tests, build, browser tests) and publishes `build/client` to GitHub Pages at [citymatch.dawidolko.pl](https://citymatch.dawidolko.pl). The monthly fetch workflow commits fresh snapshots and starts the deploy.
 
-## 🔗 Related Projects
+## Support
+
+Citymatch is free, without ads and without tracking. If you want to help keep it running, you can support the work through [GitHub Sponsors](https://github.com/sponsors/dawidolko).
+
+## Related projects
 
 - **[Airwise](https://airwise.dawidolko.pl)**: air quality where you are
 - **[Ratepulse](https://ratepulse.dawidolko.pl)**: currencies and gold
 
-## 💖 Support
+## License
 
-Citymatch will be free, without ads and without tracking. If you want to help keep it running, you can support the work through [GitHub Sponsors](https://github.com/sponsors/dawidolko).
+MIT, see [LICENSE](LICENSE). The data belongs to its sources and is used under their terms.
 
-## 📄 License
-
-MIT, see [LICENSE](LICENSE). The data belongs to its sources and is used under their terms listed above.
-
-## 👨‍💻 Author
+## Author
 
 **Dawid Olko**: [dawidolko.pl](https://dawidolko.pl) · [GitHub](https://github.com/dawidolko)

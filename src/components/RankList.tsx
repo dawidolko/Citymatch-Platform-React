@@ -35,12 +35,12 @@ export function RankList({ ranked, scope }: { ranked: RankedCity<CompactCity>[];
           return (
             <li
               key={entry.city.slug}
-              className="card grid grid-cols-[2.5rem_1fr] gap-x-3 gap-y-1 p-3 sm:grid-cols-[3rem_1fr_14rem]"
+              className="card grid grid-cols-[2.5rem_minmax(0,1fr)] gap-x-3 gap-y-1 p-3 sm:grid-cols-[3rem_minmax(0,1fr)_14rem]"
             >
               <span className="tabular row-span-2 self-center text-center font-display text-2xl font-extrabold">
                 {index + 1}
               </span>
-              <div>
+              <div className="min-w-0 break-words">
                 <Link
                   to={cityPath(lang, slug)}
                   className="font-display text-lg font-bold underline"

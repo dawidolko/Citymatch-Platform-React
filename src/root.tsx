@@ -14,6 +14,10 @@ import {
   useLocation,
   type LinksFunction,
 } from 'react-router';
+import bricolageLatin from '@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-wght-normal.woff2?url';
+import bricolageExt from '@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-ext-wght-normal.woff2?url';
+import atkinsonLatin from '@fontsource-variable/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-wght-normal.woff2?url';
+import atkinsonExt from '@fontsource-variable/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-ext-wght-normal.woff2?url';
 import './app.css';
 import { Footer } from './components/Footer';
 import { Header } from './components/Header';
@@ -24,7 +28,19 @@ import type { Route } from './+types/root';
 
 const THEME_SCRIPT = `(function(){try{var t=localStorage.getItem('citymatch-theme');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();`;
 
+const preloadFont = (href: string) => ({
+  rel: 'preload',
+  href,
+  as: 'font',
+  type: 'font/woff2',
+  crossOrigin: 'anonymous' as const,
+});
+
 export const links: LinksFunction = () => [
+  preloadFont(bricolageLatin),
+  preloadFont(bricolageExt),
+  preloadFont(atkinsonLatin),
+  preloadFont(atkinsonExt),
   { rel: 'icon', href: '/favicon.ico', sizes: '48x48' },
   { rel: 'icon', href: '/favicon.svg', type: 'image/svg+xml' },
   { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' },
