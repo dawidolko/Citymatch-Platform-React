@@ -107,7 +107,7 @@ export const weightsToParams = (
   sizePreference: SizePreference,
 ): URLSearchParams => {
   const params = new URLSearchParams();
-  if (scope === 'eu') params.set('scope', 'eu');
+  params.set('scope', scope);
   for (const [key, value] of Object.entries(weights)) params.set(key, String(value));
   params.set('prefer', sizePreference);
   return params;

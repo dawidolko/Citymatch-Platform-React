@@ -32,7 +32,7 @@ export default function Support() {
             GitHub Sponsors
           </h2>
           <p className="mt-2">{t('support.sponsors')}</p>
-          <a className="btn btn-primary mt-4" href={GITHUB_SPONSORS_URL}>
+          <a className="btn btn-primary mt-4" href={GITHUB_SPONSORS_URL} rel="noopener noreferrer">
             {t('support.sponsorsCta')}
           </a>
         </section>
@@ -42,7 +42,7 @@ export default function Support() {
               Patronite
             </h2>
             <p className="mt-2">{t('support.patronite')}</p>
-            <a className="btn btn-primary mt-4" href={PATRONITE_URL}>
+            <a className="btn btn-primary mt-4" href={PATRONITE_URL} rel="noopener noreferrer">
               {t('support.patroniteCta')}
             </a>
           </section>
@@ -52,7 +52,7 @@ export default function Support() {
             {t('support.otherTitle')}
           </h2>
           <p className="mt-2">{t('support.other')}</p>
-          <a className="btn mt-4" href={`${REPO_URL}/issues`}>
+          <a className="btn mt-4" href={`${REPO_URL}/issues`} rel="noopener noreferrer">
             {t('support.issues')}
           </a>
         </section>

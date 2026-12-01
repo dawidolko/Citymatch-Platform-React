@@ -5,7 +5,7 @@
  */
 
 import { useMemo, useState } from 'react';
-import { compactPl, loadCities } from '../lib/data.server';
+import { compactPl, heroSummary, loadCities } from '../lib/data.server';
 import { rankCities } from '../lib/ranking';
 import { seo, websiteJsonLd } from '../lib/seo';
 import { langFromPath, PAGES } from '../lib/site';
@@ -14,6 +14,8 @@ import { useEurope } from '../lib/use-europe';
 import { useLang } from '../lib/use-lang';
 import { useRankingState } from '../lib/use-ranking-state';
 import type { Scope } from '../lib/types';
+import { Freshness } from '../components/Freshness';
+import { Hero } from '../components/Hero';
 import { Podium } from '../components/Podium';
 import { RankList } from '../components/RankList';
 import { SourceNote } from '../components/SourceNote';
@@ -22,7 +24,7 @@ import type { Route } from './+types/home';
 
 export const loader = () => {
   const data = loadCities();
-  return { pl: data.pl.map(compactPl) };
+  return { pl: data.pl.map(compactPl), hero: heroSummary() };
 };
 
 export const meta: Route.MetaFunction = ({ location }) => {
@@ -39,7 +41,7 @@ export const meta: Route.MetaFunction = ({ location }) => {
 
 export default function Home({ loaderData }: Route.ComponentProps) {
   const { t } = useLang();
-  const { state, update, setWeight, reset } = useRankingState();
+  const { state, update, setWeight, reset } = useRankingState(loaderData.hero.scope);
   const europe = useEurope(state.scope === 'eu');
   const [copied, setCopied] = useState<'idle' | 'done' | 'failed'>('idle');
 
@@ -61,11 +63,10 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 
   return (
     <>
-      <div className="grid gap-4 md:grid-cols-[1fr_auto] md:items-end">
-        <div>
-          <h1 className="text-4xl font-extrabold sm:text-5xl">{t('home.title')}</h1>
-          <p className="mt-3 max-w-2xl text-lg text-ink-soft">{t('home.lead')}</p>
-        </div>
+      <Hero summary={loaderData.hero} />
+
+      <div id="weights" className="mt-8 flex scroll-mt-4 flex-wrap items-end justify-between gap-4">
+        <h2 className="text-2xl font-extrabold">{t('ranking.heading')}</h2>
         <fieldset className="card flex gap-1 rounded-full p-1">
           <legend className="sr-only">{t('scope.legend')}</legend>
           {scopes.map((scope) => (
@@ -90,7 +91,7 @@ export default function Home({ loaderData }: Route.ComponentProps) {
       </div>
       <p className="mt-3 max-w-3xl text-sm text-ink-soft">{t(`scope.${state.scope}.note`)}</p>
 
-      <div className="mt-6 grid gap-6 lg:grid-cols-[22rem_1fr] lg:items-start">
+      <div className="mt-6 grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[22rem_minmax(0,1fr)] lg:items-start">
         <div className="lg:sticky lg:top-4">
           <WeightPanel
             scope={state.scope}
@@ -127,6 +128,7 @@ export default function Home({ loaderData }: Route.ComponentProps) {
           ) : null}
           <Podium ranked={ranked} />
           <RankList ranked={ranked} scope={state.scope} />
+          <Freshness iso={loaderData.hero.asOf} />
           <SourceNote keys={state.scope === 'pl' ? ['gus', 'gios', 'eurostat'] : ['eurostat']} />
         </div>
       </div>

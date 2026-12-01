@@ -4,15 +4,25 @@
  * set in PATRONITE_URL), the accessibility statement and the author.
  */
 
-import { Link, useRouteLoaderData } from 'react-router';
+import { Link, useLocation, useRouteLoaderData } from 'react-router';
 import { formatDate } from '../lib/format';
-import { AUTHOR_URL, GITHUB_SPONSORS_URL, PAGES, PATRONITE_URL, REPO_URL } from '../lib/site';
+import {
+  AUTHOR_URL,
+  GITHUB_SPONSORS_URL,
+  PAGES,
+  PATRONITE_URL,
+  REPO_URL,
+  type Lang,
+} from '../lib/site';
 import type { SourceMeta } from '../lib/types';
 import { useLang } from '../lib/use-lang';
+import { counterpartPath } from '../lib/paths';
 import { LogoMark } from './Logo';
 
 export function Footer() {
   const { lang, t } = useLang();
+  const { pathname, search } = useLocation();
+  const other: Lang = lang === 'pl' ? 'en' : 'pl';
   const root = useRouteLoaderData('root') as
     { sources: SourceMeta; generatedAt: string } | undefined;
   return (
@@ -33,18 +43,27 @@ export function Footer() {
           <h2 className="font-display text-base font-bold">{t('footer.sources')}</h2>
           <ul className="mt-2 space-y-1 text-sm">
             <li>
-              <a href="https://bdl.stat.gov.pl/">{t('source.gus')}</a>
+              <a href="https://bdl.stat.gov.pl/" rel="noopener noreferrer">
+                {t('source.gus')}
+              </a>
             </li>
             <li>
-              <a href="https://ec.europa.eu/eurostat/web/cities/database">{t('source.eurostat')}</a>
+              <a href="https://ec.europa.eu/eurostat/web/cities/database" rel="noopener noreferrer">
+                {t('source.eurostat')}
+              </a>
             </li>
             <li>
-              <a href="https://nbp.pl/statystyka-i-sprawozdawczosc/rynek-nieruchomosci/">
+              <a
+                href="https://nbp.pl/statystyka-i-sprawozdawczosc/rynek-nieruchomosci/"
+                rel="noopener noreferrer"
+              >
                 {t('source.nbp')}
               </a>
             </li>
             <li>
-              <a href="https://powietrze.gios.gov.pl/">{t('source.gios')}</a>
+              <a href="https://powietrze.gios.gov.pl/" rel="noopener noreferrer">
+                {t('source.gios')}
+              </a>
             </li>
           </ul>
           <p className="mt-2 text-sm">
@@ -56,11 +75,15 @@ export function Footer() {
           <p className="mt-2 text-sm text-ink-soft">{t('footer.supportText')}</p>
           <ul className="mt-2 space-y-1 text-sm">
             <li>
-              <a href={GITHUB_SPONSORS_URL}>GitHub Sponsors</a>
+              <a href={GITHUB_SPONSORS_URL} rel="noopener noreferrer">
+                GitHub Sponsors
+              </a>
             </li>
             {PATRONITE_URL ? (
               <li>
-                <a href={PATRONITE_URL}>Patronite</a>
+                <a href={PATRONITE_URL} rel="noopener noreferrer">
+                  Patronite
+                </a>
               </li>
             ) : null}
             <li>
@@ -70,12 +93,44 @@ export function Footer() {
               <Link to={PAGES.accessibility[lang]}>{t('nav.accessibility')}</Link>
             </li>
             <li>
-              <a href={REPO_URL}>{t('footer.code')}</a>
+              <a href={REPO_URL} rel="noopener noreferrer">
+                {t('footer.code')}
+              </a>
             </li>
           </ul>
           <p className="mt-4 text-sm text-ink-soft">
-            {t('footer.author')} <a href={AUTHOR_URL}>Dawid Olko</a>
+            {t('footer.author')}{' '}
+            <a href={AUTHOR_URL} rel="noopener noreferrer">
+              Dawid Olko
+            </a>
           </p>
+        </div>
+      </div>
+      <div className="border-t-[1.5px] border-rule">
+        <div className="mx-auto flex w-full max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-4 sm:px-6">
+          <p className="text-sm text-ink-soft">
+            {t('footer.language')}:{' '}
+            <a href={counterpartPath(pathname, search, other)} hrefLang={other} lang={other}>
+              {t('nav.otherLanguage')}
+            </a>
+          </p>
+          <button
+            type="button"
+            className="btn"
+            onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+          >
+            <svg viewBox="0 0 24 24" className="h-4 w-4" aria-hidden="true" focusable="false">
+              <path
+                d="M12 19V5M5 12l7-7 7 7"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
+            </svg>
+            {t('footer.top')}
+          </button>
         </div>
       </div>
     </footer>

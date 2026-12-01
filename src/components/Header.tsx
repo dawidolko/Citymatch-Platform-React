@@ -5,22 +5,12 @@
  */
 
 import { Link, NavLink, useLocation } from 'react-router';
+import { counterpartPath } from '../lib/paths';
 import { NAV, PAGES, type Lang } from '../lib/site';
 import { useLang } from '../lib/use-lang';
 import { LogoMark } from './Logo';
+import { MobileMenu } from './MobileMenu';
 import { ThemeToggle } from './ThemeToggle';
-
-export const counterpartPath = (pathname: string, search: string, target: Lang): string => {
-  const path = pathname.endsWith('/') ? pathname : `${pathname}/`;
-  for (const paths of Object.values(PAGES)) {
-    if (paths.pl === path || paths.en === path) return `${paths[target]}${search}`;
-  }
-  const plCity = /^\/miasto\/([^/]+)\/$/.exec(path);
-  const enCity = /^\/en\/city\/([^/]+)\/$/.exec(path);
-  const slug = plCity?.[1] ?? enCity?.[1];
-  if (slug) return target === 'pl' ? `/miasto/${slug}/` : `/en/city/${slug}/`;
-  return PAGES.home[target];
-};
 
 export function Header() {
   const { lang, t } = useLang();
@@ -28,12 +18,12 @@ export function Header() {
   const other: Lang = lang === 'pl' ? 'en' : 'pl';
   return (
     <header className="border-b-[1.5px] border-line bg-surface">
-      <div className="mx-auto flex w-full max-w-6xl flex-wrap items-center gap-x-6 gap-y-3 px-4 py-3 sm:px-6">
+      <div className="mx-auto flex w-full max-w-6xl items-center gap-x-4 gap-y-3 px-4 py-3 sm:px-6">
         <Link to={PAGES.home[lang]} className="flex items-center gap-2 no-underline">
           <LogoMark />
           <span className="font-display text-xl font-extrabold">Citymatch</span>
         </Link>
-        <nav aria-label={t('nav.label')} className="order-3 w-full md:order-2 md:w-auto md:flex-1">
+        <nav aria-label={t('nav.label')} className="hidden md:order-2 md:block md:flex-1">
           <ul className="flex flex-wrap gap-1">
             {NAV.map((key) => (
               <li key={key}>
@@ -52,9 +42,9 @@ export function Header() {
             ))}
           </ul>
         </nav>
-        <div className="order-2 ml-auto flex items-center gap-2 md:order-3">
+        <div className="ml-auto flex items-center gap-2 md:order-3">
           <a
-            className="btn px-3"
+            className="btn hidden px-3 sm:inline-flex"
             href={counterpartPath(pathname, search, other)}
             hrefLang={other}
             lang={other}
@@ -62,6 +52,7 @@ export function Header() {
             {t('nav.otherLanguage')}
           </a>
           <ThemeToggle />
+          <MobileMenu />
         </div>
       </div>
     </header>

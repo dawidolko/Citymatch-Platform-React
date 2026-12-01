@@ -8,7 +8,9 @@
 
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import type { CitiesFile, CompactCity, EuCity, PlCity } from './types';
+import { DEFAULT_WEIGHTS } from './criteria';
+import { rankCities } from './ranking';
+import type { CitiesFile, CompactCity, EuCity, PlCity, Scope } from './types';
 
 let cache: CitiesFile | null = null;
 
@@ -42,4 +44,43 @@ export const findCity = (slug: string) => {
     return { kind: 'pl' as const, city: pl, eu: data.eu.find((e) => e.plSlug === slug) ?? null };
   const eu = data.eu.find((c) => c.slug === slug && !c.plSlug);
   return eu ? { kind: 'eu' as const, city: eu, eu } : null;
+};
+
+export type HeroSummary = {
+  scope: Scope;
+  count: number;
+  asOf: string | null;
+  top: { slug: string; plSlug: string | null; name: string; score: number } | null;
+};
+
+export const heroSummary = (): HeroSummary => {
+  const data = loadCities();
+  const scope: Scope = data.pl.length > 0 ? 'pl' : 'eu';
+  const cities = scope === 'pl' ? data.pl.map(compactPl) : data.eu.map(compactEu);
+  const ranked = rankCities(cities, scope, DEFAULT_WEIGHTS, 'big').filter((r) => r.enoughData);
+  const first = ranked[0];
+  const stamps =
+    scope === 'pl'
+      ? [data.sources.gus?.fetchedAt]
+      : Object.values(data.sources.eurostat?.tables ?? {}).map((table) => table.updated);
+  const asOf =
+    stamps
+      .filter((stamp): stamp is string => Boolean(stamp))
+      .sort()
+      .at(-1) ??
+    (scope === 'pl' ? data.sources.gus?.fetchedAt : data.sources.eurostat?.fetchedAt) ??
+    null;
+  return {
+    scope,
+    count: ranked.length,
+    asOf,
+    top: first
+      ? {
+          slug: first.city.slug,
+          plSlug: first.city.plSlug ?? null,
+          name: first.city.name,
+          score: first.score,
+        }
+      : null,
+  };
 };

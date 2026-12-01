@@ -14,28 +14,29 @@ import type { CriterionKey, Scope } from './types';
 
 export type RankingState = { scope: Scope; weights: Weights; sizePreference: SizePreference };
 
-export const DEFAULT_STATE: RankingState = {
-  scope: 'pl',
+export const defaultState = (scope: Scope): RankingState => ({
+  scope,
   weights: DEFAULT_WEIGHTS,
   sizePreference: 'big',
-};
+});
 
-export const stateFromSearch = (search: string): RankingState => {
+export const stateFromSearch = (search: string, fallback: Scope = 'pl'): RankingState => {
   const params = new URLSearchParams(search);
+  const asked = params.get('scope');
   return {
-    scope: params.get('scope') === 'eu' ? 'eu' : 'pl',
+    scope: asked === 'eu' || asked === 'pl' ? asked : fallback,
     weights: parseWeights(params, DEFAULT_WEIGHTS),
     sizePreference: params.get('prefer') === 'small' ? 'small' : 'big',
   };
 };
 
-export const useRankingState = () => {
-  const [state, setState] = useState<RankingState>(DEFAULT_STATE);
+export const useRankingState = (fallback: Scope = 'pl') => {
+  const [state, setState] = useState<RankingState>(() => defaultState(fallback));
   const [touched, setTouched] = useState(false);
 
   useEffect(() => {
-    if (window.location.search) setState(stateFromSearch(window.location.search));
-  }, []);
+    if (window.location.search) setState(stateFromSearch(window.location.search, fallback));
+  }, [fallback]);
 
   useEffect(() => {
     if (!touched) return;

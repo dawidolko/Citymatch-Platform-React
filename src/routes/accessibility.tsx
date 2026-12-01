@@ -44,7 +44,7 @@ export default function Accessibility() {
       <h2 className="mt-8 text-2xl font-extrabold">{t('a11y.reportTitle')}</h2>
       <p className="mt-2">
         {t('a11y.report')}{' '}
-        <a className="underline" href={`${REPO_URL}/issues`}>
+        <a className="underline" href={`${REPO_URL}/issues`} rel="noopener noreferrer">
           {t('a11y.reportLink')}
         </a>
       </p>
