@@ -5,7 +5,7 @@
  */
 
 import { SourceNote } from '../components/SourceNote';
-import { loadCities } from '../lib/data.server';
+import { loadCities, loadCredits } from '../lib/data.server';
 import { formatDate, formatQuarter } from '../lib/format';
 import { translator } from '../lib/i18n';
 import { absolute, seo } from '../lib/seo';
@@ -16,6 +16,7 @@ import type { Route } from './+types/data';
 export const loader = () => {
   const { sources, generatedAt, pl, eu } = loadCities();
   return {
+    credits: loadCredits(),
     sources,
     generatedAt,
     counts: {
@@ -69,7 +70,7 @@ export const meta: Route.MetaFunction = ({ location }) => {
 
 export default function Data({ loaderData }: Route.ComponentProps) {
   const { lang, t } = useLang();
-  const { sources, counts } = loaderData;
+  const { sources, counts, credits } = loaderData;
   const status = {
     gus: sources.gus
       ? t('data.fetched', { date: formatDate(lang, sources.gus.fetchedAt) })
@@ -135,6 +136,29 @@ export default function Data({ loaderData }: Route.ComponentProps) {
           <li>{t('method.limit1')}</li>
           <li>{t('method.limit2')}</li>
           <li>{t('method.limit3')}</li>
+        </ul>
+      </section>
+      <section aria-labelledby="credits-title" className="mt-10 max-w-3xl">
+        <h2 id="credits-title" className="text-2xl font-extrabold">
+          {t('credits.title')}
+        </h2>
+        <ul className="mt-3 list-disc space-y-2 pl-6">
+          {credits.map((credit) => (
+            <li key={credit.file}>
+              {t('credits.text', {
+                title: credit.title,
+                author: credit.author,
+                licence: credit.licence,
+              })}{' '}
+              <a className="underline" href={credit.source} rel="noopener noreferrer">
+                {t('credits.link')}
+              </a>
+              {' · '}
+              <a className="underline" href={credit.licenceUrl} rel="noopener noreferrer">
+                {credit.licence}
+              </a>
+            </li>
+          ))}
         </ul>
       </section>
       <SourceNote keys={['gus', 'eurostat', 'nbp', 'gios']} />

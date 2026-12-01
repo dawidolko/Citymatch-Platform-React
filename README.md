@@ -32,6 +32,8 @@ There is no backend and no tracking. The site is prerendered to files and served
 - **Shareable result**: your weights and scope live in the URL
 - **Poland and Europe**: the Polish cities with county rights, and about 885 European cities from the Urban Audit
 - **Bilingual**: Polish at `/`, English at `/en/`, with `hreflang` pairs
+- **Live hero**: a skyline photograph with four tiles computed from the latest snapshot (best fit with a gauge, cities ranked, data date, sources connected)
+- **Home sections**: how it works, the state of each data source, who it is for, a FAQ and a closing call to action
 - **Honest data**: every number shows its source and year, and a snapshot older than three refresh periods is labelled stale
 
 ## Screenshots
@@ -54,6 +56,10 @@ There is no backend and no tracking. The site is prerendered to files and served
 | [GIOŚ](https://powietrze.gios.gov.pl/)                                                 | Yearly air quality per Polish city                              | Public, rate limited                   | Connected when the monthly job succeeds                                        |
 
 A source that is not connected yet is hidden or labelled "not connected yet" in the app; numbers are never invented. Terms and attribution are in [`.docs/data-sources.md`](.docs/data-sources.md). Jobs send the User-Agent `Citymatch/1.0 (+https://github.com/dawidolko/Citymatch-Platform-React)`.
+
+## Image credits
+
+The home page photograph is "A Warsaw skyline at dusk" by Simon Jowett, released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) ([source](https://commons.wikimedia.org/wiki/File:A_Warsaw_skyline_at_dusk_3345h5u5.jpg)). It is resized to AVIF, WebP and JPEG in three widths; the record is in `public/credits.json` and the live Data page lists it.
 
 ## Technology stack
 

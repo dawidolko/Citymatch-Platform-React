@@ -1,0 +1,11 @@
+[
+  {
+    "file": "img/hero-1600.jpg",
+    "title": "A Warsaw skyline at dusk",
+    "author": "Simon Jowett",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Warsaw_skyline_at_dusk_3345h5u5.jpg",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Cropped to 16:9 and resized; AVIF, WebP and JPEG copies."
+  }
+]

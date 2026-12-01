@@ -299,3 +299,18 @@ input[type='text'] {
     transform: translateY(1px);
   }
 }
+
+.hero-scrim {
+  background: rgb(8 16 24 / 0.64);
+}
+
+@media (min-width: 1024px) {
+  .hero-scrim {
+    background: linear-gradient(
+      90deg,
+      rgb(8 16 24 / 0.82) 0%,
+      rgb(8 16 24 / 0.58) 50%,
+      rgb(8 16 24 / 0.08) 100%
+    );
+  }
+}

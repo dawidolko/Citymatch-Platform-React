@@ -49,6 +49,9 @@ export const findCity = (slug: string) => {
 export type HeroSummary = {
   scope: Scope;
   count: number;
+  countries: number;
+  topScores: number[];
+  sourcesOk: number;
   asOf: string | null;
   top: { slug: string; plSlug: string | null; name: string; score: number } | null;
 };
@@ -73,6 +76,9 @@ export const heroSummary = (): HeroSummary => {
   return {
     scope,
     count: ranked.length,
+    countries: new Set(cities.map((city) => city.country)).size,
+    topScores: ranked.slice(0, 5).map((r) => Math.round(r.score)),
+    sourcesOk: Object.values(data.sources).filter(Boolean).length,
     asOf,
     top: first
       ? {
@@ -84,3 +90,16 @@ export const heroSummary = (): HeroSummary => {
       : null,
   };
 };
+
+export type ImageCredit = {
+  file: string;
+  title: string;
+  author: string;
+  source: string;
+  licence: string;
+  licenceUrl: string;
+  changes: string;
+};
+
+export const loadCredits = (): ImageCredit[] =>
+  JSON.parse(readFileSync(join(process.cwd(), 'public', 'credits.json'), 'utf8')) as ImageCredit[];

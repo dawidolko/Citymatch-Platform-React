@@ -56,6 +56,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
   const { pathname } = useLocation();
   const lang = langFromPath(pathname);
   const t = translator(lang);
+  const isHome = pathname === '/' || pathname === '/en' || pathname === '/en/';
   return (
     <html lang={lang} suppressHydrationWarning>
       <head>
@@ -71,7 +72,11 @@ export function Layout({ children }: { children: React.ReactNode }) {
           {t('nav.skip')}
         </a>
         <Header />
-        <main id="main" tabIndex={-1} className="mx-auto w-full max-w-6xl px-4 pb-16 pt-6 sm:px-6">
+        <main
+          id="main"
+          tabIndex={-1}
+          className={isHome ? 'w-full' : 'mx-auto w-full max-w-6xl px-4 pb-16 pt-6 sm:px-6'}
+        >
           {children}
         </main>
         <Footer />

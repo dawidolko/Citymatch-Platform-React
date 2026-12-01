@@ -20,8 +20,11 @@ const check = (ok, message) => {
 const context = await browser.newContext({ viewport: { width: 1280, height: 900 } });
 let page = await context.newPage();
 await page.goto(BASE + '/en/', { waitUntil: 'networkidle' });
-const hero = await page.locator('aside[aria-labelledby="hero-live"]').innerText();
-check(/\d/.test(hero) && /as of/i.test(hero), 'hero shows a live number with its date');
+const hero = await page.locator('section[aria-labelledby="hero-title"]').innerText();
+check(
+  /\d{4}/.test(hero) && /data as of/i.test(hero) && /cities ranked/i.test(hero),
+  'hero shows a live number with its date',
+);
 
 await page.getByRole('radio', { name: 'Europe' }).check({ force: true });
 await page.waitForFunction(() => document.querySelectorAll('#main ol li').length > 5);
