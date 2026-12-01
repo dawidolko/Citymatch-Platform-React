@@ -15,23 +15,12 @@
 import { mkdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { DATA_DIR, ROOT } from './fetch/lib/common.mjs';
+import { normalise, slugify } from './fetch/lib/names.mjs';
 
 const read = (name) => {
   const file = join(DATA_DIR, `${name}.json`);
   return existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : null;
 };
-
-export const normalise = (name) =>
-  String(name)
-    .normalize('NFD')
-    .replace(/[̀-ͯ]/g, '')
-    .replace(/ł/g, 'l')
-    .replace(/Ł/g, 'L')
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, ' ')
-    .trim();
-
-export const slugify = (name) => normalise(name).replace(/ /g, '-');
 
 const latest = (series) => {
   const last = series?.at(-1);
