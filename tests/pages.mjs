@@ -13,7 +13,7 @@ export const PAGES = [
   '/data/',
   '/support/',
   '/accessibility/',
-  '/city/wroclaw-pl/',
+  '/city/wroclaw/',
   '/en/',
   '/en/cities/',
   '/en/compare/',
