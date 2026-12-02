@@ -1,0 +1,6879 @@
+{
+ "source": "Główny Urząd Statystyczny, Bank Danych Lokalnych",
+ "sourceUrl": "https://bdl.stat.gov.pl/",
+ "licence": "GUS open data, attribution required",
+ "fetchedAt": "2026-12-02T17:49:57.116Z",
+ "variables": {
+  "wage": {
+   "id": 64428,
+   "label": "Average monthly gross wage",
+   "unit": "PLN",
+   "years": [
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "population": {
+   "id": 72305,
+   "label": "Population, 31 December",
+   "unit": "persons",
+   "years": [
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "postWorkingShare": {
+   "id": 60565,
+   "label": "Share of population in post-working age",
+   "unit": "%",
+   "years": [
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "density": {
+   "id": 60559,
+   "label": "Population per km²",
+   "unit": "persons/km²",
+   "years": [
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "unemployment": {
+   "id": 60270,
+   "label": "Registered unemployment rate",
+   "unit": "%",
+   "years": [
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "dwellings": {
+   "id": 747060,
+   "label": "Dwellings completed per 1000 population",
+   "unit": "per 1000",
+   "years": [
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "housingPrice": {
+   "id": 633677,
+   "label": "Median price per m² of flats sold in market transactions",
+   "unit": "PLN/m²",
+   "detail": "ogółem / ogółem",
+   "years": [
+    2023,
+    2024,
+    2025
+   ]
+  }
+ },
+ "cities": {
+  "011212161000": {
+   "name": "Kraków",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 9223.73
+     },
+     {
+      "year": 2024,
+      "value": 10455.44
+     },
+     {
+      "year": 2025,
+      "value": 11404.02
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 806201
+     },
+     {
+      "year": 2024,
+      "value": 809168
+     },
+     {
+      "year": 2025,
+      "value": 816614
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 22.4
+     },
+     {
+      "year": 2024,
+      "value": 22.5
+     },
+     {
+      "year": 2025,
+      "value": 22.4
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 2466.6
+     },
+     {
+      "year": 2024,
+      "value": 2475.7
+     },
+     {
+      "year": 2025,
+      "value": 2498.4
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 1.9
+     },
+     {
+      "year": 2024,
+      "value": 2
+     },
+     {
+      "year": 2025,
+      "value": 2.5
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 12
+     },
+     {
+      "year": 2024,
+      "value": 10.7
+     },
+     {
+      "year": 2025,
+      "value": 9.8
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 11446
+     },
+     {
+      "year": 2024,
+      "value": 13472
+     },
+     {
+      "year": 2025,
+      "value": 14561
+     }
+    ]
+   }
+  },
+  "011212262000": {
+   "name": "Nowy Sącz",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 6253.5
+     },
+     {
+      "year": 2024,
+      "value": 7285.98
+     },
+     {
+      "year": 2025,
+      "value": 7874.49
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 80358
+     },
+     {
+      "year": 2024,
+      "value": 79821
+     },
+     {
+      "year": 2025,
+      "value": 79416
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 23.9
+     },
+     {
+      "year": 2024,
+      "value": 24.5
+     },
+     {
+      "year": 2025,
+      "value": 25.1
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1395.1
+     },
+     {
+      "year": 2024,
+      "value": 1385.8
+     },
+     {
+      "year": 2025,
+      "value": 1378.8
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 3.6
+     },
+     {
+      "year": 2024,
+      "value": 3.5
+     },
+     {
+      "year": 2025,
+      "value": 4.2
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 4.6
+     },
+     {
+      "year": 2024,
+      "value": 5
+     },
+     {
+      "year": 2025,
+      "value": 5.6
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 6286
+     },
+     {
+      "year": 2024,
+      "value": 6903
+     },
+     {
+      "year": 2025,
+      "value": 6697
+     }
+    ]
+   }
+  },
+  "011212463000": {
+   "name": "Tarnów",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 7650.54
+     },
+     {
+      "year": 2024,
+      "value": 8446.83
+     },
+     {
+      "year": 2025,
+      "value": 9219.82
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 103129
+     },
+     {
+      "year": 2024,
+      "value": 102123
+     },
+     {
+      "year": 2025,
+      "value": 101177
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 27.8
+     },
+     {
+      "year": 2024,
+      "value": 28.5
+     },
+     {
+      "year": 2025,
+      "value": 29
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1425
+     },
+     {
+      "year": 2024,
+      "value": 1411.1
+     },
+     {
+      "year": 2025,
+      "value": 1398.1
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 4.1
+     },
+     {
+      "year": 2024,
+      "value": 4.2
+     },
+     {
+      "year": 2025,
+      "value": 5
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 3.3
+     },
+     {
+      "year": 2024,
+      "value": 2.9
+     },
+     {
+      "year": 2025,
+      "value": 6.8
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 6000
+     },
+     {
+      "year": 2024,
+      "value": 6569
+     },
+     {
+      "year": 2025,
+      "value": 7753
+     }
+    ]
+   }
+  },
+  "012414461000": {
+   "name": "Bielsko-Biała",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 7231.58
+     },
+     {
+      "year": 2024,
+      "value": 8191.32
+     },
+     {
+      "year": 2025,
+      "value": 8800.62
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 165766
+     },
+     {
+      "year": 2024,
+      "value": 164318
+     },
+     {
+      "year": 2025,
+      "value": 163164
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 26.9
+     },
+     {
+      "year": 2024,
+      "value": 27.3
+     },
+     {
+      "year": 2025,
+      "value": 27.7
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1332
+     },
+     {
+      "year": 2024,
+      "value": 1320.4
+     },
+     {
+      "year": 2025,
+      "value": 1311.1
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 1.9
+     },
+     {
+      "year": 2024,
+      "value": 2.1
+     },
+     {
+      "year": 2025,
+      "value": 2.4
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 4.2
+     },
+     {
+      "year": 2024,
+      "value": 3.4
+     },
+     {
+      "year": 2025,
+      "value": 5.7
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 6962
+     },
+     {
+      "year": 2024,
+      "value": 7839
+     },
+     {
+      "year": 2025,
+      "value": 8709
+     }
+    ]
+   }
+  },
+  "012414562000": {
+   "name": "Bytom",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 7206.77
+     },
+     {
+      "year": 2024,
+      "value": 8238.35
+     },
+     {
+      "year": 2025,
+      "value": 9299.07
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 147759
+     },
+     {
+      "year": 2024,
+      "value": 146290
+     },
+     {
+      "year": 2025,
+      "value": 144598
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 24.8
+     },
+     {
+      "year": 2024,
+      "value": 25.3
+     },
+     {
+      "year": 2025,
+      "value": 25.7
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 2126.6
+     },
+     {
+      "year": 2024,
+      "value": 2105.5
+     },
+     {
+      "year": 2025,
+      "value": 2081.4
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 8.2
+     },
+     {
+      "year": 2024,
+      "value": 8
+     },
+     {
+      "year": 2025,
+      "value": 10.3
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 1.2
+     },
+     {
+      "year": 2024,
+      "value": 0.8
+     },
+     {
+      "year": 2025,
+      "value": 2
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 3704
+     },
+     {
+      "year": 2024,
+      "value": 4103
+     },
+     {
+      "year": 2025,
+      "value": 4391
+     }
+    ]
+   }
+  },
+  "012414571000": {
+   "name": "Piekary Śląskie",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 7654.72
+     },
+     {
+      "year": 2024,
+      "value": 8478.27
+     },
+     {
+      "year": 2025,
+      "value": 8313.28
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 51707
+     },
+     {
+      "year": 2024,
+      "value": 51373
+     },
+     {
+      "year": 2025,
+      "value": 51030
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 26
+     },
+     {
+      "year": 2024,
+      "value": 26.6
+     },
+     {
+      "year": 2025,
+      "value": 26.9
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1297.2
+     },
+     {
+      "year": 2024,
+      "value": 1288.8
+     },
+     {
+      "year": 2025,
+      "value": 1280.2
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 7.4
+     },
+     {
+      "year": 2024,
+      "value": 7.9
+     },
+     {
+      "year": 2025,
+      "value": 9.3
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 2.9
+     },
+     {
+      "year": 2024,
+      "value": 1.7
+     },
+     {
+      "year": 2025,
+      "value": 2.4
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 4135
+     },
+     {
+      "year": 2024,
+      "value": 4688
+     },
+     {
+      "year": 2025,
+      "value": 5108
+     }
+    ]
+   }
+  },
+  "012414664000": {
+   "name": "Częstochowa",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 6715.44
+     },
+     {
+      "year": 2024,
+      "value": 7830.22
+     },
+     {
+      "year": 2025,
+      "value": 8479.58
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 205969
+     },
+     {
+      "year": 2024,
+      "value": 203615
+     },
+     {
+      "year": 2025,
+      "value": 201439
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 29.4
+     },
+     {
+      "year": 2024,
+      "value": 30
+     },
+     {
+      "year": 2025,
+      "value": 30.4
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1289.6
+     },
+     {
+      "year": 2024,
+      "value": 1274.8
+     },
+     {
+      "year": 2025,
+      "value": 1261.2
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 3.1
+     },
+     {
+      "year": 2024,
+      "value": 3.6
+     },
+     {
+      "year": 2025,
+      "value": 4.4
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 5.9
+     },
+     {
+      "year": 2024,
+      "value": 6.5
+     },
+     {
+      "year": 2025,
+      "value": 4.3
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 6186
+     },
+     {
+      "year": 2024,
+      "value": 6862
+     },
+     {
+      "year": 2025,
+      "value": 7126
+     }
+    ]
+   }
+  },
+  "012414766000": {
+   "name": "Gliwice",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 8391.75
+     },
+     {
+      "year": 2024,
+      "value": 9399.81
+     },
+     {
+      "year": 2025,
+      "value": 10249.04
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 169915
+     },
+     {
+      "year": 2024,
+      "value": 168248
+     },
+     {
+      "year": 2025,
+      "value": 166942
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 26.4
+     },
+     {
+      "year": 2024,
+      "value": 26.9
+     },
+     {
+      "year": 2025,
+      "value": 27.2
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1269.2
+     },
+     {
+      "year": 2024,
+      "value": 1256.7
+     },
+     {
+      "year": 2025,
+      "value": 1247.1
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 2.1
+     },
+     {
+      "year": 2024,
+      "value": 2.2
+     },
+     {
+      "year": 2025,
+      "value": 3
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 4.6
+     },
+     {
+      "year": 2024,
+      "value": 3.2
+     },
+     {
+      "year": 2025,
+      "value": 7.9
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 6416
+     },
+     {
+      "year": 2024,
+      "value": 6904
+     },
+     {
+      "year": 2025,
+      "value": 7381
+     }
+    ]
+   }
+  },
+  "012414778000": {
+   "name": "Zabrze",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 7438.82
+     },
+     {
+      "year": 2024,
+      "value": 8352.73
+     },
+     {
+      "year": 2025,
+      "value": 8996.31
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 153838
+     },
+     {
+      "year": 2024,
+      "value": 152461
+     },
+     {
+      "year": 2025,
+      "value": 150780
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 24.9
+     },
+     {
+      "year": 2024,
+      "value": 25.6
+     },
+     {
+      "year": 2025,
+      "value": 26.3
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1912.9
+     },
+     {
+      "year": 2024,
+      "value": 1895.8
+     },
+     {
+      "year": 2025,
+      "value": 1875.1
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 4.2
+     },
+     {
+      "year": 2024,
+      "value": 4.1
+     },
+     {
+      "year": 2025,
+      "value": 5.4
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 3.5
+     },
+     {
+      "year": 2024,
+      "value": 2.1
+     },
+     {
+      "year": 2025,
+      "value": 2.8
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 4583
+     },
+     {
+      "year": 2024,
+      "value": 5311
+     },
+     {
+      "year": 2025,
+      "value": 5479
+     }
+    ]
+   }
+  },
+  "012414863000": {
+   "name": "Chorzów",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 6555.69
+     },
+     {
+      "year": 2024,
+      "value": 7519.7
+     },
+     {
+      "year": 2025,
+      "value": 8100.8
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 100593
+     },
+     {
+      "year": 2024,
+      "value": 99420
+     },
+     {
+      "year": 2025,
+      "value": 98418
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 23.9
+     },
+     {
+      "year": 2024,
+      "value": 24.2
+     },
+     {
+      "year": 2025,
+      "value": 24.5
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 3019
+     },
+     {
+      "year": 2024,
+      "value": 2983.8
+     },
+     {
+      "year": 2025,
+      "value": 2953.7
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 3.5
+     },
+     {
+      "year": 2024,
+      "value": 3.6
+     },
+     {
+      "year": 2025,
+      "value": 4.6
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 4.6
+     },
+     {
+      "year": 2024,
+      "value": 3
+     },
+     {
+      "year": 2025,
+      "value": 4.9
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 5410
+     },
+     {
+      "year": 2024,
+      "value": 6059
+     },
+     {
+      "year": 2025,
+      "value": 6027
+     }
+    ]
+   }
+  },
+  "012414869000": {
+   "name": "Katowice",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 9105.52
+     },
+     {
+      "year": 2024,
+      "value": 10051.54
+     },
+     {
+      "year": 2025,
+      "value": 10794.26
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 279190
+     },
+     {
+      "year": 2024,
+      "value": 278885
+     },
+     {
+      "year": 2025,
+      "value": 277415
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 26.9
+     },
+     {
+      "year": 2024,
+      "value": 27.1
+     },
+     {
+      "year": 2025,
+      "value": 27.4
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1694.8
+     },
+     {
+      "year": 2024,
+      "value": 1693
+     },
+     {
+      "year": 2025,
+      "value": 1684.1
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 1
+     },
+     {
+      "year": 2024,
+      "value": 1
+     },
+     {
+      "year": 2025,
+      "value": 1.5
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 10.6
+     },
+     {
+      "year": 2024,
+      "value": 9.6
+     },
+     {
+      "year": 2025,
+      "value": 8.4
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 8143
+     },
+     {
+      "year": 2024,
+      "value": 9426
+     },
+     {
+      "year": 2025,
+      "value": 9604
+     }
+    ]
+   }
+  },
+  "012414870000": {
+   "name": "Mysłowice",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 6438.78
+     },
+     {
+      "year": 2024,
+      "value": 7328.85
+     },
+     {
+      "year": 2025,
+      "value": 8063.78
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 71280
+     },
+     {
+      "year": 2024,
+      "value": 70741
+     },
+     {
+      "year": 2025,
+      "value": 70160
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 23
+     },
+     {
+      "year": 2024,
+      "value": 23.8
+     },
+     {
+      "year": 2025,
+      "value": 24.5
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1085.4
+     },
+     {
+      "year": 2024,
+      "value": 1077.4
+     },
+     {
+      "year": 2025,
+      "value": 1068.5
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 4.2
+     },
+     {
+      "year": 2024,
+      "value": 4.2
+     },
+     {
+      "year": 2025,
+      "value": 5.2
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 4.7
+     },
+     {
+      "year": 2024,
+      "value": 4
+     },
+     {
+      "year": 2025,
+      "value": 1.6
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 4735
+     },
+     {
+      "year": 2024,
+      "value": 5421
+     },
+     {
+      "year": 2025,
+      "value": 5777
+     }
+    ]
+   }
+  },
+  "012414872000": {
+   "name": "Ruda Śląska",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 6668.08
+     },
+     {
+      "year": 2024,
+      "value": 7728.46
+     },
+     {
+      "year": 2025,
+      "value": 8354.42
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 130302
+     },
+     {
+      "year": 2024,
+      "value": 128793
+     },
+     {
+      "year": 2025,
+      "value": 127601
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 23.8
+     },
+     {
+      "year": 2024,
+      "value": 24.4
+     },
+     {
+      "year": 2025,
+      "value": 25.1
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1678.3
+     },
+     {
+      "year": 2024,
+      "value": 1658.8
+     },
+     {
+      "year": 2025,
+      "value": 1643.5
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 2.7
+     },
+     {
+      "year": 2024,
+      "value": 2.7
+     },
+     {
+      "year": 2025,
+      "value": 4
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 2.2
+     },
+     {
+      "year": 2024,
+      "value": 3.5
+     },
+     {
+      "year": 2025,
+      "value": 1.8
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 4361
+     },
+     {
+      "year": 2024,
+      "value": 5215
+     },
+     {
+      "year": 2025,
+      "value": 5041
+     }
+    ]
+   }
+  },
+  "012414874000": {
+   "name": "Siemianowice Śląskie",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 6887.29
+     },
+     {
+      "year": 2024,
+      "value": 7767.11
+     },
+     {
+      "year": 2025,
+      "value": 8440.89
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 63401
+     },
+     {
+      "year": 2024,
+      "value": 62817
+     },
+     {
+      "year": 2025,
+      "value": 62311
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 26.2
+     },
+     {
+      "year": 2024,
+      "value": 26.6
+     },
+     {
+      "year": 2025,
+      "value": 27
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 2485.3
+     },
+     {
+      "year": 2024,
+      "value": 2462.4
+     },
+     {
+      "year": 2025,
+      "value": 2444.5
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 3.8
+     },
+     {
+      "year": 2024,
+      "value": 3.9
+     },
+     {
+      "year": 2025,
+      "value": 5.6
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 5.5
+     },
+     {
+      "year": 2024,
+      "value": 2.3
+     },
+     {
+      "year": 2025,
+      "value": 4.6
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 5938
+     },
+     {
+      "year": 2024,
+      "value": 5788
+     },
+     {
+      "year": 2025,
+      "value": 6429
+     }
+    ]
+   }
+  },
+  "012414876000": {
+   "name": "Świętochłowice",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 6361.63
+     },
+     {
+      "year": 2024,
+      "value": 7349.5
+     },
+     {
+      "year": 2025,
+      "value": 8068.9
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 45434
+     },
+     {
+      "year": 2024,
+      "value": 45021
+     },
+     {
+      "year": 2025,
+      "value": 44621
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 24.8
+     },
+     {
+      "year": 2024,
+      "value": 25.2
+     },
+     {
+      "year": 2025,
+      "value": 25.7
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 3416.1
+     },
+     {
+      "year": 2024,
+      "value": 3385
+     },
+     {
+      "year": 2025,
+      "value": 3355
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 4.3
+     },
+     {
+      "year": 2024,
+      "value": 4.8
+     },
+     {
+      "year": 2025,
+      "value": 6.3
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 2.6
+     },
+     {
+      "year": 2024,
+      "value": 1.6
+     },
+     {
+      "year": 2025,
+      "value": 2.5
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 5116
+     },
+     {
+      "year": 2024,
+      "value": 5487
+     },
+     {
+      "year": 2025,
+      "value": 5263
+     }
+    ]
+   }
+  },
+  "012414967000": {
+   "name": "Jastrzębie-Zdrój",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 0
+     },
+     {
+      "year": 2024,
+      "value": 12960.64
+     },
+     {
+      "year": 2025,
+      "value": 12938.72
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 82301
+     },
+     {
+      "year": 2024,
+      "value": 81338
+     },
+     {
+      "year": 2025,
+      "value": 80527
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 24.8
+     },
+     {
+      "year": 2024,
+      "value": 25.3
+     },
+     {
+      "year": 2025,
+      "value": 25.9
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 964.4
+     },
+     {
+      "year": 2024,
+      "value": 953.1
+     },
+     {
+      "year": 2025,
+      "value": 943.6
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 3.6
+     },
+     {
+      "year": 2024,
+      "value": 3.4
+     },
+     {
+      "year": 2025,
+      "value": 4.8
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 1.4
+     },
+     {
+      "year": 2024,
+      "value": 1.3
+     },
+     {
+      "year": 2025,
+      "value": 1
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 3924
+     },
+     {
+      "year": 2024,
+      "value": 4329
+     },
+     {
+      "year": 2025,
+      "value": 4458
+     }
+    ]
+   }
+  },
+  "012414973000": {
+   "name": "Rybnik",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 6938.12
+     },
+     {
+      "year": 2024,
+      "value": 7912.17
+     },
+     {
+      "year": 2025,
+      "value": 8582.94
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 130887
+     },
+     {
+      "year": 2024,
+      "value": 129817
+     },
+     {
+      "year": 2025,
+      "value": 128788
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 23.9
+     },
+     {
+      "year": 2024,
+      "value": 24.5
+     },
+     {
+      "year": 2025,
+      "value": 24.9
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 882.7
+     },
+     {
+      "year": 2024,
+      "value": 875.5
+     },
+     {
+      "year": 2025,
+      "value": 868.7
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 2.7
+     },
+     {
+      "year": 2024,
+      "value": 2.7
+     },
+     {
+      "year": 2025,
+      "value": 3.8
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 2.6
+     },
+     {
+      "year": 2024,
+      "value": 4
+     },
+     {
+      "year": 2025,
+      "value": 3
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 4845
+     },
+     {
+      "year": 2024,
+      "value": 5625
+     },
+     {
+      "year": 2025,
+      "value": 5877
+     }
+    ]
+   }
+  },
+  "012414979000": {
+   "name": "Żory",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 6560.84
+     },
+     {
+      "year": 2024,
+      "value": 7487.46
+     },
+     {
+      "year": 2025,
+      "value": 8148.6
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 61774
+     },
+     {
+      "year": 2024,
+      "value": 61923
+     },
+     {
+      "year": 2025,
+      "value": 61857
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 23.7
+     },
+     {
+      "year": 2024,
+      "value": 23.8
+     },
+     {
+      "year": 2025,
+      "value": 24
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 955.7
+     },
+     {
+      "year": 2024,
+      "value": 958.1
+     },
+     {
+      "year": 2025,
+      "value": 957.1
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 3.1
+     },
+     {
+      "year": 2024,
+      "value": 3.4
+     },
+     {
+      "year": 2025,
+      "value": 4.5
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 6.6
+     },
+     {
+      "year": 2024,
+      "value": 11.2
+     },
+     {
+      "year": 2025,
+      "value": 6.6
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 5398
+     },
+     {
+      "year": 2024,
+      "value": 6379
+     },
+     {
+      "year": 2025,
+      "value": 7788
+     }
+    ]
+   }
+  },
+  "012415065000": {
+   "name": "Dąbrowa Górnicza",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 8029.95
+     },
+     {
+      "year": 2024,
+      "value": 8772.92
+     },
+     {
+      "year": 2025,
+      "value": 9381.53
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 113460
+     },
+     {
+      "year": 2024,
+      "value": 112408
+     },
+     {
+      "year": 2025,
+      "value": 111309
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 28.6
+     },
+     {
+      "year": 2024,
+      "value": 29
+     },
+     {
+      "year": 2025,
+      "value": 29.3
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 601.2
+     },
+     {
+      "year": 2024,
+      "value": 595.6
+     },
+     {
+      "year": 2025,
+      "value": 589.7
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 4.6
+     },
+     {
+      "year": 2024,
+      "value": 4.1
+     },
+     {
+      "year": 2025,
+      "value": 4.6
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 4
+     },
+     {
+      "year": 2024,
+      "value": 3.6
+     },
+     {
+      "year": 2025,
+      "value": 1.8
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 5304
+     },
+     {
+      "year": 2024,
+      "value": 5882
+     },
+     {
+      "year": 2025,
+      "value": 5737
+     }
+    ]
+   }
+  },
+  "012415068000": {
+   "name": "Jaworzno",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 8417.97
+     },
+     {
+      "year": 2024,
+      "value": 9167.03
+     },
+     {
+      "year": 2025,
+      "value": 9733.23
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 86812
+     },
+     {
+      "year": 2024,
+      "value": 86075
+     },
+     {
+      "year": 2025,
+      "value": 85253
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 25.1
+     },
+     {
+      "year": 2024,
+      "value": 25.7
+     },
+     {
+      "year": 2025,
+      "value": 26.3
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 569.6
+     },
+     {
+      "year": 2024,
+      "value": 564.7
+     },
+     {
+      "year": 2025,
+      "value": 559.3
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 3.9
+     },
+     {
+      "year": 2024,
+      "value": 3.8
+     },
+     {
+      "year": 2025,
+      "value": 4.4
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 3.3
+     },
+     {
+      "year": 2024,
+      "value": 2.7
+     },
+     {
+      "year": 2025,
+      "value": 3.7
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 5246
+     },
+     {
+      "year": 2024,
+      "value": 6000
+     },
+     {
+      "year": 2025,
+      "value": 6528
+     }
+    ]
+   }
+  },
+  "012415075000": {
+   "name": "Sosnowiec",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 6973.22
+     },
+     {
+      "year": 2024,
+      "value": 8003.59
+     },
+     {
+      "year": 2025,
+      "value": 8693.11
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 187115
+     },
+     {
+      "year": 2024,
+      "value": 184988
+     },
+     {
+      "year": 2025,
+      "value": 182971
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 29.7
+     },
+     {
+      "year": 2024,
+      "value": 30.1
+     },
+     {
+      "year": 2025,
+      "value": 30.5
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 2052.6
+     },
+     {
+      "year": 2024,
+      "value": 2029.3
+     },
+     {
+      "year": 2025,
+      "value": 2007.8
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 5.6
+     },
+     {
+      "year": 2024,
+      "value": 5.7
+     },
+     {
+      "year": 2025,
+      "value": 6.3
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 3.9
+     },
+     {
+      "year": 2024,
+      "value": 5.9
+     },
+     {
+      "year": 2025,
+      "value": 4.1
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 5750
+     },
+     {
+      "year": 2024,
+      "value": 5851
+     },
+     {
+      "year": 2025,
+      "value": 5920
+     }
+    ]
+   }
+  },
+  "012415177000": {
+   "name": "Tychy",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 7163.78
+     },
+     {
+      "year": 2024,
+      "value": 8149.08
+     },
+     {
+      "year": 2025,
+      "value": 8723.81
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 122045
+     },
+     {
+      "year": 2024,
+      "value": 121063
+     },
+     {
+      "year": 2025,
+      "value": 120081
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 26.4
+     },
+     {
+      "year": 2024,
+      "value": 27
+     },
+     {
+      "year": 2025,
+      "value": 27.3
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1491.8
+     },
+     {
+      "year": 2024,
+      "value": 1479.8
+     },
+     {
+      "year": 2025,
+      "value": 1467.8
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 1.6
+     },
+     {
+      "year": 2024,
+      "value": 1.8
+     },
+     {
+      "year": 2025,
+      "value": 2.5
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 6.1
+     },
+     {
+      "year": 2024,
+      "value": 2
+     },
+     {
+      "year": 2025,
+      "value": 3.1
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 6460
+     },
+     {
+      "year": 2024,
+      "value": 7771
+     },
+     {
+      "year": 2025,
+      "value": 7934
+     }
+    ]
+   }
+  },
+  "020811361000": {
+   "name": "Gorzów Wielkopolski",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 6713.76
+     },
+     {
+      "year": 2024,
+      "value": 7643.38
+     },
+     {
+      "year": 2025,
+      "value": 8351.21
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 115247
+     },
+     {
+      "year": 2024,
+      "value": 114700
+     },
+     {
+      "year": 2025,
+      "value": 113569
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 26.6
+     },
+     {
+      "year": 2024,
+      "value": 26.9
+     },
+     {
+      "year": 2025,
+      "value": 27.4
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1344.3
+     },
+     {
+      "year": 2024,
+      "value": 1337.9
+     },
+     {
+      "year": 2025,
+      "value": 1324.7
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 2.2
+     },
+     {
+      "year": 2024,
+      "value": 2.4
+     },
+     {
+      "year": 2025,
+      "value": 4
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 5.9
+     },
+     {
+      "year": 2024,
+      "value": 5.9
+     },
+     {
+      "year": 2025,
+      "value": 6.7
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 6125
+     },
+     {
+      "year": 2024,
+      "value": 6698
+     },
+     {
+      "year": 2025,
+      "value": 7084
+     }
+    ]
+   }
+  },
+  "020811462000": {
+   "name": "Zielona Góra",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 7487.1
+     },
+     {
+      "year": 2024,
+      "value": 8679.92
+     },
+     {
+      "year": 2025,
+      "value": 9295.75
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 138932
+     },
+     {
+      "year": 2024,
+      "value": 138869
+     },
+     {
+      "year": 2025,
+      "value": 138476
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 24.9
+     },
+     {
+      "year": 2024,
+      "value": 25.2
+     },
+     {
+      "year": 2025,
+      "value": 25.5
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 499.3
+     },
+     {
+      "year": 2024,
+      "value": 504.3
+     },
+     {
+      "year": 2025,
+      "value": 502.9
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 2.9
+     },
+     {
+      "year": 2024,
+      "value": 2.9
+     },
+     {
+      "year": 2025,
+      "value": 3.9
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 5.5
+     },
+     {
+      "year": 2024,
+      "value": 5.5
+     },
+     {
+      "year": 2025,
+      "value": 7.7
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 6652
+     },
+     {
+      "year": 2024,
+      "value": 7794
+     },
+     {
+      "year": 2025,
+      "value": 8206
+     }
+    ]
+   }
+  },
+  "023015761000": {
+   "name": "Kalisz",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 6617.76
+     },
+     {
+      "year": 2024,
+      "value": 7664.7
+     },
+     {
+      "year": 2025,
+      "value": 8388.42
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 93137
+     },
+     {
+      "year": 2024,
+      "value": 91963
+     },
+     {
+      "year": 2025,
+      "value": 91059
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 28
+     },
+     {
+      "year": 2024,
+      "value": 28.5
+     },
+     {
+      "year": 2025,
+      "value": 28.9
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1342.4
+     },
+     {
+      "year": 2024,
+      "value": 1325.5
+     },
+     {
+      "year": 2025,
+      "value": 1312.5
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 3.3
+     },
+     {
+      "year": 2024,
+      "value": 3.7
+     },
+     {
+      "year": 2025,
+      "value": 4.3
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 4
+     },
+     {
+      "year": 2024,
+      "value": 6.4
+     },
+     {
+      "year": 2025,
+      "value": 5.8
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 5934
+     },
+     {
+      "year": 2024,
+      "value": 7049
+     },
+     {
+      "year": 2025,
+      "value": 7200
+     }
+    ]
+   }
+  },
+  "023015862000": {
+   "name": "Konin",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 6634.81
+     },
+     {
+      "year": 2024,
+      "value": 7676.93
+     },
+     {
+      "year": 2025,
+      "value": 8370.91
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 67066
+     },
+     {
+      "year": 2024,
+      "value": 66103
+     },
+     {
+      "year": 2025,
+      "value": 65233
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 29.5
+     },
+     {
+      "year": 2024,
+      "value": 30.1
+     },
+     {
+      "year": 2025,
+      "value": 30.7
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 814.9
+     },
+     {
+      "year": 2024,
+      "value": 803.2
+     },
+     {
+      "year": 2025,
+      "value": 792.6
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 5.7
+     },
+     {
+      "year": 2024,
+      "value": 5.9
+     },
+     {
+      "year": 2025,
+      "value": 7
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 2.5
+     },
+     {
+      "year": 2024,
+      "value": 2.2
+     },
+     {
+      "year": 2025,
+      "value": 2
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 5144
+     },
+     {
+      "year": 2024,
+      "value": 5556
+     },
+     {
+      "year": 2025,
+      "value": 5867
+     }
+    ]
+   }
+  },
+  "023015963000": {
+   "name": "Leszno",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 6736.54
+     },
+     {
+      "year": 2024,
+      "value": 7824.59
+     },
+     {
+      "year": 2025,
+      "value": 8629.55
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 60051
+     },
+     {
+      "year": 2024,
+      "value": 59521
+     },
+     {
+      "year": 2025,
+      "value": 58766
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 26
+     },
+     {
+      "year": 2024,
+      "value": 26.6
+     },
+     {
+      "year": 2025,
+      "value": 27.1
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1884.8
+     },
+     {
+      "year": 2024,
+      "value": 1868.2
+     },
+     {
+      "year": 2025,
+      "value": 1844.5
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 3
+     },
+     {
+      "year": 2024,
+      "value": 3.1
+     },
+     {
+      "year": 2025,
+      "value": 3.7
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 3.7
+     },
+     {
+      "year": 2024,
+      "value": 4.3
+     },
+     {
+      "year": 2025,
+      "value": 6.7
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 5664
+     },
+     {
+      "year": 2024,
+      "value": 6731
+     },
+     {
+      "year": 2025,
+      "value": 7645
+     }
+    ]
+   }
+  },
+  "023016264000": {
+   "name": "Poznań",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 8303.38
+     },
+     {
+      "year": 2024,
+      "value": 9495.07
+     },
+     {
+      "year": 2025,
+      "value": 10284.81
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 538439
+     },
+     {
+      "year": 2024,
+      "value": 536151
+     },
+     {
+      "year": 2025,
+      "value": 534239
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 24.1
+     },
+     {
+      "year": 2024,
+      "value": 24.2
+     },
+     {
+      "year": 2025,
+      "value": 24.4
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 2055.8
+     },
+     {
+      "year": 2024,
+      "value": 2047.1
+     },
+     {
+      "year": 2025,
+      "value": 2039.7
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 1
+     },
+     {
+      "year": 2024,
+      "value": 1
+     },
+     {
+      "year": 2025,
+      "value": 1.4
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 8.6
+     },
+     {
+      "year": 2024,
+      "value": 9.4
+     },
+     {
+      "year": 2025,
+      "value": 10.5
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 9129
+     },
+     {
+      "year": 2024,
+      "value": 10289
+     },
+     {
+      "year": 2025,
+      "value": 11291
+     }
+    ]
+   }
+  },
+  "023216361000": {
+   "name": "Koszalin",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 6828.27
+     },
+     {
+      "year": 2024,
+      "value": 7872.25
+     },
+     {
+      "year": 2025,
+      "value": 8527.49
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 105540
+     },
+     {
+      "year": 2024,
+      "value": 105263
+     },
+     {
+      "year": 2025,
+      "value": 104582
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 27.8
+     },
+     {
+      "year": 2024,
+      "value": 28
+     },
+     {
+      "year": 2025,
+      "value": 28.3
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 999.7
+     },
+     {
+      "year": 2024,
+      "value": 997.1
+     },
+     {
+      "year": 2025,
+      "value": 990.6
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 4.3
+     },
+     {
+      "year": 2024,
+      "value": 4.6
+     },
+     {
+      "year": 2025,
+      "value": 5.4
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 6.1
+     },
+     {
+      "year": 2024,
+      "value": 6.6
+     },
+     {
+      "year": 2025,
+      "value": 3.7
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 6750
+     },
+     {
+      "year": 2024,
+      "value": 7600
+     },
+     {
+      "year": 2025,
+      "value": 7499
+     }
+    ]
+   }
+  },
+  "023216562000": {
+   "name": "Szczecin",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 7933.31
+     },
+     {
+      "year": 2024,
+      "value": 9044.66
+     },
+     {
+      "year": 2025,
+      "value": 9892.82
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 389066
+     },
+     {
+      "year": 2024,
+      "value": 386706
+     },
+     {
+      "year": 2025,
+      "value": 383786
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 26
+     },
+     {
+      "year": 2024,
+      "value": 26.4
+     },
+     {
+      "year": 2025,
+      "value": 26.6
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1294.2
+     },
+     {
+      "year": 2024,
+      "value": 1286.4
+     },
+     {
+      "year": 2025,
+      "value": 1276.6
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 3.6
+     },
+     {
+      "year": 2024,
+      "value": 3.3
+     },
+     {
+      "year": 2025,
+      "value": 3.9
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 6.5
+     },
+     {
+      "year": 2024,
+      "value": 5.4
+     },
+     {
+      "year": 2025,
+      "value": 6.2
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 8434
+     },
+     {
+      "year": 2024,
+      "value": 8824
+     },
+     {
+      "year": 2025,
+      "value": 10049
+     }
+    ]
+   }
+  },
+  "023216663000": {
+   "name": "Świnoujście",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 6847.78
+     },
+     {
+      "year": 2024,
+      "value": 7897.89
+     },
+     {
+      "year": 2025,
+      "value": 8631.51
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 38904
+     },
+     {
+      "year": 2024,
+      "value": 38541
+     },
+     {
+      "year": 2025,
+      "value": 38188
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 29.1
+     },
+     {
+      "year": 2024,
+      "value": 29.7
+     },
+     {
+      "year": 2025,
+      "value": 30.2
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 192.5
+     },
+     {
+      "year": 2024,
+      "value": 190.7
+     },
+     {
+      "year": 2025,
+      "value": 189
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 4.2
+     },
+     {
+      "year": 2024,
+      "value": 4.5
+     },
+     {
+      "year": 2025,
+      "value": 5.3
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 6.1
+     },
+     {
+      "year": 2024,
+      "value": 2.8
+     },
+     {
+      "year": 2025,
+      "value": 6.2
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 10585
+     },
+     {
+      "year": 2024,
+      "value": 11481
+     },
+     {
+      "year": 2025,
+      "value": 11680
+     }
+    ]
+   }
+  },
+  "030210161000": {
+   "name": "Jelenia Góra",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 7101.35
+     },
+     {
+      "year": 2024,
+      "value": 8273.47
+     },
+     {
+      "year": 2025,
+      "value": 9113.39
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 75124
+     },
+     {
+      "year": 2024,
+      "value": 74194
+     },
+     {
+      "year": 2025,
+      "value": 73470
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 30.9
+     },
+     {
+      "year": 2024,
+      "value": 31.5
+     },
+     {
+      "year": 2025,
+      "value": 31.9
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 687.3
+     },
+     {
+      "year": 2024,
+      "value": 678.8
+     },
+     {
+      "year": 2025,
+      "value": 672.2
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 3.9
+     },
+     {
+      "year": 2024,
+      "value": 4.2
+     },
+     {
+      "year": 2025,
+      "value": 4.5
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 2
+     },
+     {
+      "year": 2024,
+      "value": 5.3
+     },
+     {
+      "year": 2025,
+      "value": 3.4
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 5750
+     },
+     {
+      "year": 2024,
+      "value": 6883
+     },
+     {
+      "year": 2025,
+      "value": 6889
+     }
+    ]
+   }
+  },
+  "030210262000": {
+   "name": "Legnica",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 6901.05
+     },
+     {
+      "year": 2024,
+      "value": 7928.25
+     },
+     {
+      "year": 2025,
+      "value": 8666.32
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 91948
+     },
+     {
+      "year": 2024,
+      "value": 90823
+     },
+     {
+      "year": 2025,
+      "value": 89919
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 27.2
+     },
+     {
+      "year": 2024,
+      "value": 27.7
+     },
+     {
+      "year": 2025,
+      "value": 28.1
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1633.5
+     },
+     {
+      "year": 2024,
+      "value": 1613.5
+     },
+     {
+      "year": 2025,
+      "value": 1597.4
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 4.5
+     },
+     {
+      "year": 2024,
+      "value": 4.9
+     },
+     {
+      "year": 2025,
+      "value": 5.6
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 4.1
+     },
+     {
+      "year": 2024,
+      "value": 2.8
+     },
+     {
+      "year": 2025,
+      "value": 5.9
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 5438
+     },
+     {
+      "year": 2024,
+      "value": 6077
+     },
+     {
+      "year": 2025,
+      "value": 6250
+     }
+    ]
+   }
+  },
+  "030210365000": {
+   "name": "Wałbrzych od 2013",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 7584.09
+     },
+     {
+      "year": 2024,
+      "value": 8657.86
+     },
+     {
+      "year": 2025,
+      "value": 9397.5
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 100294
+     },
+     {
+      "year": 2024,
+      "value": 98748
+     },
+     {
+      "year": 2025,
+      "value": 97546
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 30.4
+     },
+     {
+      "year": 2024,
+      "value": 31
+     },
+     {
+      "year": 2025,
+      "value": 31.5
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1184.4
+     },
+     {
+      "year": 2024,
+      "value": 1166.1
+     },
+     {
+      "year": 2025,
+      "value": 1151.8
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 4.4
+     },
+     {
+      "year": 2024,
+      "value": 5.2
+     },
+     {
+      "year": 2025,
+      "value": 5.8
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 1.7
+     },
+     {
+      "year": 2024,
+      "value": 0.6
+     },
+     {
+      "year": 2025,
+      "value": 2.4
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 4167
+     },
+     {
+      "year": 2024,
+      "value": 4675
+     },
+     {
+      "year": 2025,
+      "value": 4698
+     }
+    ]
+   }
+  },
+  "030210564000": {
+   "name": "Wrocław",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 8334.84
+     },
+     {
+      "year": 2024,
+      "value": 9425.25
+     },
+     {
+      "year": 2025,
+      "value": 10147.9
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 673743
+     },
+     {
+      "year": 2024,
+      "value": 672882
+     },
+     {
+      "year": 2025,
+      "value": 672601
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 23.1
+     },
+     {
+      "year": 2024,
+      "value": 23.2
+     },
+     {
+      "year": 2025,
+      "value": 23.3
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 2301
+     },
+     {
+      "year": 2024,
+      "value": 2298.1
+     },
+     {
+      "year": 2025,
+      "value": 2297.2
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 1.6
+     },
+     {
+      "year": 2024,
+      "value": 1.7
+     },
+     {
+      "year": 2025,
+      "value": 2.3
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 12.1
+     },
+     {
+      "year": 2024,
+      "value": 9
+     },
+     {
+      "year": 2025,
+      "value": 11.4
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 10133
+     },
+     {
+      "year": 2024,
+      "value": 11865
+     },
+     {
+      "year": 2025,
+      "value": 12426
+     }
+    ]
+   }
+  },
+  "031613261000": {
+   "name": "Opole",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 7516.59
+     },
+     {
+      "year": 2024,
+      "value": 8564.07
+     },
+     {
+      "year": 2025,
+      "value": 9464.89
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 126077
+     },
+     {
+      "year": 2024,
+      "value": 125492
+     },
+     {
+      "year": 2025,
+      "value": 124563
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 25.9
+     },
+     {
+      "year": 2024,
+      "value": 26.3
+     },
+     {
+      "year": 2025,
+      "value": 26.7
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 846
+     },
+     {
+      "year": 2024,
+      "value": 842.1
+     },
+     {
+      "year": 2025,
+      "value": 835.9
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 2.9
+     },
+     {
+      "year": 2024,
+      "value": 2.9
+     },
+     {
+      "year": 2025,
+      "value": 3.2
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 5.7
+     },
+     {
+      "year": 2024,
+      "value": 5.1
+     },
+     {
+      "year": 2025,
+      "value": 2.9
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 7300
+     },
+     {
+      "year": 2024,
+      "value": 8724
+     },
+     {
+      "year": 2025,
+      "value": 9224
+     }
+    ]
+   }
+  },
+  "040410661000": {
+   "name": "Bydgoszcz",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 7478.19
+     },
+     {
+      "year": 2024,
+      "value": 8448.23
+     },
+     {
+      "year": 2025,
+      "value": 9207.5
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 326434
+     },
+     {
+      "year": 2024,
+      "value": 324043
+     },
+     {
+      "year": 2025,
+      "value": 321100
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 27.3
+     },
+     {
+      "year": 2024,
+      "value": 27.7
+     },
+     {
+      "year": 2025,
+      "value": 28
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1855.2
+     },
+     {
+      "year": 2024,
+      "value": 1841.6
+     },
+     {
+      "year": 2025,
+      "value": 1824.8
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 2.2
+     },
+     {
+      "year": 2024,
+      "value": 2.3
+     },
+     {
+      "year": 2025,
+      "value": 2.5
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 7.2
+     },
+     {
+      "year": 2024,
+      "value": 4.7
+     },
+     {
+      "year": 2025,
+      "value": 3.7
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 7213
+     },
+     {
+      "year": 2024,
+      "value": 7844
+     },
+     {
+      "year": 2025,
+      "value": 8303
+     }
+    ]
+   }
+  },
+  "040410663000": {
+   "name": "Toruń",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 7308.74
+     },
+     {
+      "year": 2024,
+      "value": 8324.26
+     },
+     {
+      "year": 2025,
+      "value": 9083.45
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 194771
+     },
+     {
+      "year": 2024,
+      "value": 193717
+     },
+     {
+      "year": 2025,
+      "value": 192784
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 25.7
+     },
+     {
+      "year": 2024,
+      "value": 26.1
+     },
+     {
+      "year": 2025,
+      "value": 26.4
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1683.1
+     },
+     {
+      "year": 2024,
+      "value": 1674
+     },
+     {
+      "year": 2025,
+      "value": 1666.1
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 3.1
+     },
+     {
+      "year": 2024,
+      "value": 3.3
+     },
+     {
+      "year": 2025,
+      "value": 3.9
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 9.1
+     },
+     {
+      "year": 2024,
+      "value": 4.7
+     },
+     {
+      "year": 2025,
+      "value": 7.1
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 7679
+     },
+     {
+      "year": 2024,
+      "value": 8662
+     },
+     {
+      "year": 2025,
+      "value": 9258
+     }
+    ]
+   }
+  },
+  "040410762000": {
+   "name": "Grudziądz",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 6034.07
+     },
+     {
+      "year": 2024,
+      "value": 7170.43
+     },
+     {
+      "year": 2025,
+      "value": 7880.26
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 88658
+     },
+     {
+      "year": 2024,
+      "value": 87696
+     },
+     {
+      "year": 2025,
+      "value": 86811
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 26.6
+     },
+     {
+      "year": 2024,
+      "value": 27.2
+     },
+     {
+      "year": 2025,
+      "value": 27.7
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1534.9
+     },
+     {
+      "year": 2024,
+      "value": 1518.3
+     },
+     {
+      "year": 2025,
+      "value": 1503
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 9.2
+     },
+     {
+      "year": 2024,
+      "value": 9.6
+     },
+     {
+      "year": 2025,
+      "value": 10.1
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 4.5
+     },
+     {
+      "year": 2024,
+      "value": 3.2
+     },
+     {
+      "year": 2025,
+      "value": 2.5
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 4666
+     },
+     {
+      "year": 2024,
+      "value": 4971
+     },
+     {
+      "year": 2025,
+      "value": 5104
+     }
+    ]
+   }
+  },
+  "040410864000": {
+   "name": "Włocławek",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 6687.25
+     },
+     {
+      "year": 2024,
+      "value": 7632.14
+     },
+     {
+      "year": 2025,
+      "value": 8264.51
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 100807
+     },
+     {
+      "year": 2024,
+      "value": 99474
+     },
+     {
+      "year": 2025,
+      "value": 98038
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 28.6
+     },
+     {
+      "year": 2024,
+      "value": 29.3
+     },
+     {
+      "year": 2025,
+      "value": 29.7
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1184.7
+     },
+     {
+      "year": 2024,
+      "value": 1169
+     },
+     {
+      "year": 2025,
+      "value": 1152.2
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 8.2
+     },
+     {
+      "year": 2024,
+      "value": 8.5
+     },
+     {
+      "year": 2025,
+      "value": 9.5
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 2.2
+     },
+     {
+      "year": 2024,
+      "value": 4
+     },
+     {
+      "year": 2025,
+      "value": 3.6
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 5267
+     },
+     {
+      "year": 2024,
+      "value": 5882
+     },
+     {
+      "year": 2025,
+      "value": 5753
+     }
+    ]
+   }
+  },
+  "042214163000": {
+   "name": "Słupsk",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 6870.69
+     },
+     {
+      "year": 2024,
+      "value": 7806.84
+     },
+     {
+      "year": 2025,
+      "value": 8539.39
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 85504
+     },
+     {
+      "year": 2024,
+      "value": 84767
+     },
+     {
+      "year": 2025,
+      "value": 84217
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 28.5
+     },
+     {
+      "year": 2024,
+      "value": 29.1
+     },
+     {
+      "year": 2025,
+      "value": 29.5
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1620.3
+     },
+     {
+      "year": 2024,
+      "value": 1607.3
+     },
+     {
+      "year": 2025,
+      "value": 1597.4
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 3.7
+     },
+     {
+      "year": 2024,
+      "value": 4
+     },
+     {
+      "year": 2025,
+      "value": 5
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 10
+     },
+     {
+      "year": 2024,
+      "value": 7.1
+     },
+     {
+      "year": 2025,
+      "value": 5.7
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 5970
+     },
+     {
+      "year": 2024,
+      "value": 6560
+     },
+     {
+      "year": 2025,
+      "value": 7490
+     }
+    ]
+   }
+  },
+  "042214361000": {
+   "name": "Gdańsk",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 8915.97
+     },
+     {
+      "year": 2024,
+      "value": 10107.32
+     },
+     {
+      "year": 2025,
+      "value": 10955.78
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 487371
+     },
+     {
+      "year": 2024,
+      "value": 488651
+     },
+     {
+      "year": 2025,
+      "value": 489328
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 23.3
+     },
+     {
+      "year": 2024,
+      "value": 23.3
+     },
+     {
+      "year": 2025,
+      "value": 23.4
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 713.6
+     },
+     {
+      "year": 2024,
+      "value": 715.4
+     },
+     {
+      "year": 2025,
+      "value": 716.5
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 2.4
+     },
+     {
+      "year": 2024,
+      "value": 2.5
+     },
+     {
+      "year": 2025,
+      "value": 3
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 12.8
+     },
+     {
+      "year": 2024,
+      "value": 13.2
+     },
+     {
+      "year": 2025,
+      "value": 11.8
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 10227
+     },
+     {
+      "year": 2024,
+      "value": 11418
+     },
+     {
+      "year": 2025,
+      "value": 12523
+     }
+    ]
+   }
+  },
+  "042214362000": {
+   "name": "Gdynia",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 7890.4
+     },
+     {
+      "year": 2024,
+      "value": 8999.18
+     },
+     {
+      "year": 2025,
+      "value": 9792.86
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 241189
+     },
+     {
+      "year": 2024,
+      "value": 240084
+     },
+     {
+      "year": 2025,
+      "value": 238712
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 26.6
+     },
+     {
+      "year": 2024,
+      "value": 26.8
+     },
+     {
+      "year": 2025,
+      "value": 27.1
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 616
+     },
+     {
+      "year": 2024,
+      "value": 613.2
+     },
+     {
+      "year": 2025,
+      "value": 609.7
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 2
+     },
+     {
+      "year": 2024,
+      "value": 2.3
+     },
+     {
+      "year": 2025,
+      "value": 2.8
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 5.7
+     },
+     {
+      "year": 2024,
+      "value": 7.5
+     },
+     {
+      "year": 2025,
+      "value": 3.6
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 9891
+     },
+     {
+      "year": 2024,
+      "value": 11000
+     },
+     {
+      "year": 2025,
+      "value": 11659
+     }
+    ]
+   }
+  },
+  "042214364000": {
+   "name": "Sopot",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 8478.32
+     },
+     {
+      "year": 2024,
+      "value": 9627.92
+     },
+     {
+      "year": 2025,
+      "value": 10560.55
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 31903
+     },
+     {
+      "year": 2024,
+      "value": 31444
+     },
+     {
+      "year": 2025,
+      "value": 31205
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 32.7
+     },
+     {
+      "year": 2024,
+      "value": 33.1
+     },
+     {
+      "year": 2025,
+      "value": 33.5
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1149.2
+     },
+     {
+      "year": 2024,
+      "value": 1132.7
+     },
+     {
+      "year": 2025,
+      "value": 1124.1
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 1.9
+     },
+     {
+      "year": 2024,
+      "value": 2.1
+     },
+     {
+      "year": 2025,
+      "value": 2.3
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 4.2
+     },
+     {
+      "year": 2024,
+      "value": 6.7
+     },
+     {
+      "year": 2025,
+      "value": 0.2
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 15217
+     },
+     {
+      "year": 2024,
+      "value": 19818
+     },
+     {
+      "year": 2025,
+      "value": 19384
+     }
+    ]
+   }
+  },
+  "042815461000": {
+   "name": "Elbląg",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 6801.75
+     },
+     {
+      "year": 2024,
+      "value": 7929.33
+     },
+     {
+      "year": 2025,
+      "value": 8666.87
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 112923
+     },
+     {
+      "year": 2024,
+      "value": 112052
+     },
+     {
+      "year": 2025,
+      "value": 111089
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 26.5
+     },
+     {
+      "year": 2024,
+      "value": 27
+     },
+     {
+      "year": 2025,
+      "value": 27.4
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1414.7
+     },
+     {
+      "year": 2024,
+      "value": 1403.8
+     },
+     {
+      "year": 2025,
+      "value": 1391.7
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 6.3
+     },
+     {
+      "year": 2024,
+      "value": 6.5
+     },
+     {
+      "year": 2025,
+      "value": 7.9
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 5
+     },
+     {
+      "year": 2024,
+      "value": 4.1
+     },
+     {
+      "year": 2025,
+      "value": 4.5
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 6346
+     },
+     {
+      "year": 2024,
+      "value": 6800
+     },
+     {
+      "year": 2025,
+      "value": 7003
+     }
+    ]
+   }
+  },
+  "042815662000": {
+   "name": "Olsztyn",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 7386.7
+     },
+     {
+      "year": 2024,
+      "value": 8613.33
+     },
+     {
+      "year": 2025,
+      "value": 9295.48
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 167311
+     },
+     {
+      "year": 2024,
+      "value": 166392
+     },
+     {
+      "year": 2025,
+      "value": 165393
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 24.9
+     },
+     {
+      "year": 2024,
+      "value": 25.3
+     },
+     {
+      "year": 2025,
+      "value": 25.7
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1894.4
+     },
+     {
+      "year": 2024,
+      "value": 1884
+     },
+     {
+      "year": 2025,
+      "value": 1872.7
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 2.1
+     },
+     {
+      "year": 2024,
+      "value": 2
+     },
+     {
+      "year": 2025,
+      "value": 2.7
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 5.7
+     },
+     {
+      "year": 2024,
+      "value": 5.5
+     },
+     {
+      "year": 2025,
+      "value": 3.6
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 7500
+     },
+     {
+      "year": 2024,
+      "value": 8571
+     },
+     {
+      "year": 2025,
+      "value": 8874
+     }
+    ]
+   }
+  },
+  "051011661000": {
+   "name": "Łódź",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 7548.1
+     },
+     {
+      "year": 2024,
+      "value": 8621.77
+     },
+     {
+      "year": 2025,
+      "value": 9367
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 652015
+     },
+     {
+      "year": 2024,
+      "value": 645693
+     },
+     {
+      "year": 2025,
+      "value": 639890
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 28.9
+     },
+     {
+      "year": 2024,
+      "value": 29.2
+     },
+     {
+      "year": 2025,
+      "value": 29.3
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 2223.4
+     },
+     {
+      "year": 2024,
+      "value": 2201.9
+     },
+     {
+      "year": 2025,
+      "value": 2182.1
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 4.4
+     },
+     {
+      "year": 2024,
+      "value": 4.5
+     },
+     {
+      "year": 2025,
+      "value": 5.5
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 7.9
+     },
+     {
+      "year": 2024,
+      "value": 8.5
+     },
+     {
+      "year": 2025,
+      "value": 9
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 7429
+     },
+     {
+      "year": 2024,
+      "value": 8276
+     },
+     {
+      "year": 2025,
+      "value": 8735
+     }
+    ]
+   }
+  },
+  "051011762000": {
+   "name": "Piotrków Trybunalski",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 6168.36
+     },
+     {
+      "year": 2024,
+      "value": 7206.02
+     },
+     {
+      "year": 2025,
+      "value": 8010.76
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 66519
+     },
+     {
+      "year": 2024,
+      "value": 66022
+     },
+     {
+      "year": 2025,
+      "value": 65435
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 27.5
+     },
+     {
+      "year": 2024,
+      "value": 27.8
+     },
+     {
+      "year": 2025,
+      "value": 28.1
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 989.3
+     },
+     {
+      "year": 2024,
+      "value": 981.9
+     },
+     {
+      "year": 2025,
+      "value": 973.2
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 5.4
+     },
+     {
+      "year": 2024,
+      "value": 5.5
+     },
+     {
+      "year": 2025,
+      "value": 6
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 5
+     },
+     {
+      "year": 2024,
+      "value": 6.5
+     },
+     {
+      "year": 2025,
+      "value": 3.5
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 6031
+     },
+     {
+      "year": 2024,
+      "value": 7032
+     },
+     {
+      "year": 2025,
+      "value": 7002
+     }
+    ]
+   }
+  },
+  "051011963000": {
+   "name": "Skierniewice",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 6503.98
+     },
+     {
+      "year": 2024,
+      "value": 7735.55
+     },
+     {
+      "year": 2025,
+      "value": 8384.04
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 45184
+     },
+     {
+      "year": 2024,
+      "value": 45121
+     },
+     {
+      "year": 2025,
+      "value": 44814
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 26.7
+     },
+     {
+      "year": 2024,
+      "value": 27.1
+     },
+     {
+      "year": 2025,
+      "value": 27.5
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1305.9
+     },
+     {
+      "year": 2024,
+      "value": 1304.1
+     },
+     {
+      "year": 2025,
+      "value": 1295.2
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 4.7
+     },
+     {
+      "year": 2024,
+      "value": 4.4
+     },
+     {
+      "year": 2025,
+      "value": 4.6
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 1.5
+     },
+     {
+      "year": 2024,
+      "value": 5.6
+     },
+     {
+      "year": 2025,
+      "value": 5.2
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 6579
+     },
+     {
+      "year": 2024,
+      "value": 7808
+     },
+     {
+      "year": 2025,
+      "value": 8082
+     }
+    ]
+   }
+  },
+  "052615261000": {
+   "name": "Kielce",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 7062.45
+     },
+     {
+      "year": 2024,
+      "value": 8213.37
+     },
+     {
+      "year": 2025,
+      "value": 9009.49
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 182295
+     },
+     {
+      "year": 2024,
+      "value": 180537
+     },
+     {
+      "year": 2025,
+      "value": 178837
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 28.1
+     },
+     {
+      "year": 2024,
+      "value": 28.6
+     },
+     {
+      "year": 2025,
+      "value": 28.9
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1662.5
+     },
+     {
+      "year": 2024,
+      "value": 1646.5
+     },
+     {
+      "year": 2025,
+      "value": 1631
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 4.6
+     },
+     {
+      "year": 2024,
+      "value": 4.5
+     },
+     {
+      "year": 2025,
+      "value": 5.3
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 6.4
+     },
+     {
+      "year": 2024,
+      "value": 7.2
+     },
+     {
+      "year": 2025,
+      "value": 5.8
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 7390
+     },
+     {
+      "year": 2024,
+      "value": 8589
+     },
+     {
+      "year": 2025,
+      "value": 9140
+     }
+    ]
+   }
+  },
+  "060610961000": {
+   "name": "Biała Podlaska",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 6400.24
+     },
+     {
+      "year": 2024,
+      "value": 7418.16
+     },
+     {
+      "year": 2025,
+      "value": 8102.51
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 54453
+     },
+     {
+      "year": 2024,
+      "value": 53888
+     },
+     {
+      "year": 2025,
+      "value": 53470
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 24.8
+     },
+     {
+      "year": 2024,
+      "value": 25.6
+     },
+     {
+      "year": 2025,
+      "value": 26.3
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1102.3
+     },
+     {
+      "year": 2024,
+      "value": 1090.9
+     },
+     {
+      "year": 2025,
+      "value": 1082.4
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 7
+     },
+     {
+      "year": 2024,
+      "value": 7.2
+     },
+     {
+      "year": 2025,
+      "value": 8.2
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 4.6
+     },
+     {
+      "year": 2024,
+      "value": 8.4
+     },
+     {
+      "year": 2025,
+      "value": 6.5
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 5541
+     },
+     {
+      "year": 2024,
+      "value": 6004
+     },
+     {
+      "year": 2025,
+      "value": 6680
+     }
+    ]
+   }
+  },
+  "060611062000": {
+   "name": "Chełm",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 6349.53
+     },
+     {
+      "year": 2024,
+      "value": 7397.96
+     },
+     {
+      "year": 2025,
+      "value": 8176.06
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 57214
+     },
+     {
+      "year": 2024,
+      "value": 56434
+     },
+     {
+      "year": 2025,
+      "value": 55661
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 28.7
+     },
+     {
+      "year": 2024,
+      "value": 29.7
+     },
+     {
+      "year": 2025,
+      "value": 30.4
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1431.4
+     },
+     {
+      "year": 2024,
+      "value": 1411.9
+     },
+     {
+      "year": 2025,
+      "value": 1505.2
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 8.3
+     },
+     {
+      "year": 2024,
+      "value": 8.5
+     },
+     {
+      "year": 2025,
+      "value": 9.5
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 2.7
+     },
+     {
+      "year": 2024,
+      "value": 3.1
+     },
+     {
+      "year": 2025,
+      "value": 2.9
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 5520
+     },
+     {
+      "year": 2024,
+      "value": 5833
+     },
+     {
+      "year": 2025,
+      "value": 6061
+     }
+    ]
+   }
+  },
+  "060611064000": {
+   "name": "Zamość",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 6679.65
+     },
+     {
+      "year": 2024,
+      "value": 7828.94
+     },
+     {
+      "year": 2025,
+      "value": 8617.39
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 58231
+     },
+     {
+      "year": 2024,
+      "value": 57516
+     },
+     {
+      "year": 2025,
+      "value": 56844
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 27.8
+     },
+     {
+      "year": 2024,
+      "value": 28.8
+     },
+     {
+      "year": 2025,
+      "value": 29.5
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1919.9
+     },
+     {
+      "year": 2024,
+      "value": 1896.3
+     },
+     {
+      "year": 2025,
+      "value": 1874.2
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 7.9
+     },
+     {
+      "year": 2024,
+      "value": 8
+     },
+     {
+      "year": 2025,
+      "value": 8.8
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 3
+     },
+     {
+      "year": 2024,
+      "value": 6.2
+     },
+     {
+      "year": 2025,
+      "value": 1.6
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 6710
+     },
+     {
+      "year": 2024,
+      "value": 7100
+     },
+     {
+      "year": 2025,
+      "value": 6796
+     }
+    ]
+   }
+  },
+  "060611163000": {
+   "name": "Lublin",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 7443.57
+     },
+     {
+      "year": 2024,
+      "value": 8507.48
+     },
+     {
+      "year": 2025,
+      "value": 9274.53
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 329565
+     },
+     {
+      "year": 2024,
+      "value": 328305
+     },
+     {
+      "year": 2025,
+      "value": 326685
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 25.1
+     },
+     {
+      "year": 2024,
+      "value": 25.4
+     },
+     {
+      "year": 2025,
+      "value": 25.7
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 2234.9
+     },
+     {
+      "year": 2024,
+      "value": 2226.4
+     },
+     {
+      "year": 2025,
+      "value": 2215.3
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 4.2
+     },
+     {
+      "year": 2024,
+      "value": 4
+     },
+     {
+      "year": 2025,
+      "value": 4.5
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 10.2
+     },
+     {
+      "year": 2024,
+      "value": 11.3
+     },
+     {
+      "year": 2025,
+      "value": 8.9
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 8632
+     },
+     {
+      "year": 2024,
+      "value": 9488
+     },
+     {
+      "year": 2025,
+      "value": 10253
+     }
+    ]
+   }
+  },
+  "061813361000": {
+   "name": "Krosno",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 6135.13
+     },
+     {
+      "year": 2024,
+      "value": 7010.88
+     },
+     {
+      "year": 2025,
+      "value": 7671.11
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 44060
+     },
+     {
+      "year": 2024,
+      "value": 43594
+     },
+     {
+      "year": 2025,
+      "value": 43274
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 27.9
+     },
+     {
+      "year": 2024,
+      "value": 28.5
+     },
+     {
+      "year": 2025,
+      "value": 28.9
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 985.5
+     },
+     {
+      "year": 2024,
+      "value": 975
+     },
+     {
+      "year": 2025,
+      "value": 967.9
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 2.9
+     },
+     {
+      "year": 2024,
+      "value": 3.1
+     },
+     {
+      "year": 2025,
+      "value": 3.8
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 3.2
+     },
+     {
+      "year": 2024,
+      "value": 4
+     },
+     {
+      "year": 2025,
+      "value": 4.8
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 5761
+     },
+     {
+      "year": 2024,
+      "value": 6437
+     },
+     {
+      "year": 2025,
+      "value": 6000
+     }
+    ]
+   }
+  },
+  "061813462000": {
+   "name": "Przemyśl",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 6251.54
+     },
+     {
+      "year": 2024,
+      "value": 7329.48
+     },
+     {
+      "year": 2025,
+      "value": 8157.73
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 56050
+     },
+     {
+      "year": 2024,
+      "value": 55292
+     },
+     {
+      "year": 2025,
+      "value": 54352
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 28.5
+     },
+     {
+      "year": 2024,
+      "value": 29.1
+     },
+     {
+      "year": 2025,
+      "value": 29.8
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1214
+     },
+     {
+      "year": 2024,
+      "value": 1197.6
+     },
+     {
+      "year": 2025,
+      "value": 1177.2
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 10.1
+     },
+     {
+      "year": 2024,
+      "value": 10.1
+     },
+     {
+      "year": 2025,
+      "value": 10.5
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 3.2
+     },
+     {
+      "year": 2024,
+      "value": 4.5
+     },
+     {
+      "year": 2025,
+      "value": 3.5
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 5020
+     },
+     {
+      "year": 2024,
+      "value": 6538
+     },
+     {
+      "year": 2025,
+      "value": 6404
+     }
+    ]
+   }
+  },
+  "061813563000": {
+   "name": "Rzeszów",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 7428.94
+     },
+     {
+      "year": 2024,
+      "value": 8680.49
+     },
+     {
+      "year": 2025,
+      "value": 9525.3
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 197268
+     },
+     {
+      "year": 2024,
+      "value": 198317
+     },
+     {
+      "year": 2025,
+      "value": 199436
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 21.9
+     },
+     {
+      "year": 2024,
+      "value": 22.1
+     },
+     {
+      "year": 2025,
+      "value": 22.3
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1529.1
+     },
+     {
+      "year": 2024,
+      "value": 1537.2
+     },
+     {
+      "year": 2025,
+      "value": 1546
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 4
+     },
+     {
+      "year": 2024,
+      "value": 4
+     },
+     {
+      "year": 2025,
+      "value": 4.3
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 11
+     },
+     {
+      "year": 2024,
+      "value": 13
+     },
+     {
+      "year": 2025,
+      "value": 15.6
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 7691
+     },
+     {
+      "year": 2024,
+      "value": 8693
+     },
+     {
+      "year": 2025,
+      "value": 9747
+     }
+    ]
+   }
+  },
+  "061813664000": {
+   "name": "Tarnobrzeg",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 6266.91
+     },
+     {
+      "year": 2024,
+      "value": 7268.95
+     },
+     {
+      "year": 2025,
+      "value": 8061.61
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 43712
+     },
+     {
+      "year": 2024,
+      "value": 43224
+     },
+     {
+      "year": 2025,
+      "value": 42730
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 27.6
+     },
+     {
+      "year": 2024,
+      "value": 28.2
+     },
+     {
+      "year": 2025,
+      "value": 29
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 511.9
+     },
+     {
+      "year": 2024,
+      "value": 506.1
+     },
+     {
+      "year": 2025,
+      "value": 500.4
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 7.1
+     },
+     {
+      "year": 2024,
+      "value": 6.7
+     },
+     {
+      "year": 2025,
+      "value": 7.7
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 2.5
+     },
+     {
+      "year": 2024,
+      "value": 1.9
+     },
+     {
+      "year": 2025,
+      "value": 2
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 5195
+     },
+     {
+      "year": 2024,
+      "value": 5167
+     },
+     {
+      "year": 2025,
+      "value": 5433
+     }
+    ]
+   }
+  },
+  "062013761000": {
+   "name": "Białystok",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 7089.31
+     },
+     {
+      "year": 2024,
+      "value": 8281.89
+     },
+     {
+      "year": 2025,
+      "value": 9084.99
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 291688
+     },
+     {
+      "year": 2024,
+      "value": 290386
+     },
+     {
+      "year": 2025,
+      "value": 289217
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 23.4
+     },
+     {
+      "year": 2024,
+      "value": 23.9
+     },
+     {
+      "year": 2025,
+      "value": 24.4
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 2856
+     },
+     {
+      "year": 2024,
+      "value": 2843.3
+     },
+     {
+      "year": 2025,
+      "value": 2831.9
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 5
+     },
+     {
+      "year": 2024,
+      "value": 5
+     },
+     {
+      "year": 2025,
+      "value": 5.7
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 9.5
+     },
+     {
+      "year": 2024,
+      "value": 8.6
+     },
+     {
+      "year": 2025,
+      "value": 5.8
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 7950
+     },
+     {
+      "year": 2024,
+      "value": 9016
+     },
+     {
+      "year": 2025,
+      "value": 9562
+     }
+    ]
+   }
+  },
+  "062013862000": {
+   "name": "Łomża",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 6702.05
+     },
+     {
+      "year": 2024,
+      "value": 7889.95
+     },
+     {
+      "year": 2025,
+      "value": 8538.05
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 59711
+     },
+     {
+      "year": 2024,
+      "value": 59263
+     },
+     {
+      "year": 2025,
+      "value": 58925
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 25.1
+     },
+     {
+      "year": 2024,
+      "value": 26
+     },
+     {
+      "year": 2025,
+      "value": 26.8
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1827.7
+     },
+     {
+      "year": 2024,
+      "value": 1814
+     },
+     {
+      "year": 2025,
+      "value": 1803.6
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 7
+     },
+     {
+      "year": 2024,
+      "value": 6.7
+     },
+     {
+      "year": 2025,
+      "value": 7.7
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 5.7
+     },
+     {
+      "year": 2024,
+      "value": 8.6
+     },
+     {
+      "year": 2025,
+      "value": 2.8
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 6413
+     },
+     {
+      "year": 2024,
+      "value": 7560
+     },
+     {
+      "year": 2025,
+      "value": 7499
+     }
+    ]
+   }
+  },
+  "062013963000": {
+   "name": "Suwałki",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 6329.52
+     },
+     {
+      "year": 2024,
+      "value": 7399.66
+     },
+     {
+      "year": 2025,
+      "value": 8089.84
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 68231
+     },
+     {
+      "year": 2024,
+      "value": 68143
+     },
+     {
+      "year": 2025,
+      "value": 67879
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 22.1
+     },
+     {
+      "year": 2024,
+      "value": 22.8
+     },
+     {
+      "year": 2025,
+      "value": 23.5
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1041.5
+     },
+     {
+      "year": 2024,
+      "value": 1040.2
+     },
+     {
+      "year": 2025,
+      "value": 1036.2
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 5.7
+     },
+     {
+      "year": 2024,
+      "value": 5.6
+     },
+     {
+      "year": 2025,
+      "value": 6.4
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 4.4
+     },
+     {
+      "year": 2024,
+      "value": 5.3
+     },
+     {
+      "year": 2025,
+      "value": 3.6
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 6354
+     },
+     {
+      "year": 2024,
+      "value": 6904
+     },
+     {
+      "year": 2025,
+      "value": 7693
+     }
+    ]
+   }
+  },
+  "071412865000": {
+   "name": "Warszawa",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 9625.74
+     },
+     {
+      "year": 2024,
+      "value": 10714.99
+     },
+     {
+      "year": 2025,
+      "value": 11677.57
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 1861599
+     },
+     {
+      "year": 2024,
+      "value": 1863845
+     },
+     {
+      "year": 2025,
+      "value": 1866729
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 22.4
+     },
+     {
+      "year": 2024,
+      "value": 22.5
+     },
+     {
+      "year": 2025,
+      "value": 22.5
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 3599.4
+     },
+     {
+      "year": 2024,
+      "value": 3603.7
+     },
+     {
+      "year": 2025,
+      "value": 3609.3
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 1.3
+     },
+     {
+      "year": 2024,
+      "value": 1.4
+     },
+     {
+      "year": 2025,
+      "value": 1.5
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 8.6
+     },
+     {
+      "year": 2024,
+      "value": 8
+     },
+     {
+      "year": 2025,
+      "value": 10.6
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 13081
+     },
+     {
+      "year": 2024,
+      "value": 15402
+     },
+     {
+      "year": 2025,
+      "value": 15449
+     }
+    ]
+   }
+  },
+  "071422661000": {
+   "name": "Ostrołęka",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 7571.74
+     },
+     {
+      "year": 2024,
+      "value": 8537.46
+     },
+     {
+      "year": 2025,
+      "value": 9325.26
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 48229
+     },
+     {
+      "year": 2024,
+      "value": 47696
+     },
+     {
+      "year": 2025,
+      "value": 47351
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 26.5
+     },
+     {
+      "year": 2024,
+      "value": 27.4
+     },
+     {
+      "year": 2025,
+      "value": 28
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1441.4
+     },
+     {
+      "year": 2024,
+      "value": 1425.5
+     },
+     {
+      "year": 2025,
+      "value": 1415.2
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 7.7
+     },
+     {
+      "year": 2024,
+      "value": 6.9
+     },
+     {
+      "year": 2025,
+      "value": 7.5
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 5.3
+     },
+     {
+      "year": 2024,
+      "value": 4
+     },
+     {
+      "year": 2025,
+      "value": 5.3
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 5901
+     },
+     {
+      "year": 2024,
+      "value": 6476
+     },
+     {
+      "year": 2025,
+      "value": 7295
+     }
+    ]
+   }
+  },
+  "071422763000": {
+   "name": "Radom",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 7041.6
+     },
+     {
+      "year": 2024,
+      "value": 8269.16
+     },
+     {
+      "year": 2025,
+      "value": 9008.41
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 196005
+     },
+     {
+      "year": 2024,
+      "value": 193777
+     },
+     {
+      "year": 2025,
+      "value": 191819
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 26.7
+     },
+     {
+      "year": 2024,
+      "value": 27.3
+     },
+     {
+      "year": 2025,
+      "value": 27.7
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1753.2
+     },
+     {
+      "year": 2024,
+      "value": 1733.2
+     },
+     {
+      "year": 2025,
+      "value": 1715.7
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 9.4
+     },
+     {
+      "year": 2024,
+      "value": 9.6
+     },
+     {
+      "year": 2025,
+      "value": 10.2
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 5.1
+     },
+     {
+      "year": 2024,
+      "value": 3.3
+     },
+     {
+      "year": 2025,
+      "value": 5.5
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 6164
+     },
+     {
+      "year": 2024,
+      "value": 7084
+     },
+     {
+      "year": 2025,
+      "value": 6941
+     }
+    ]
+   }
+  },
+  "071427062000": {
+   "name": "Płock",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 9151.56
+     },
+     {
+      "year": 2024,
+      "value": 10572.97
+     },
+     {
+      "year": 2025,
+      "value": 11514.62
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 111190
+     },
+     {
+      "year": 2024,
+      "value": 110015
+     },
+     {
+      "year": 2025,
+      "value": 108772
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 26.9
+     },
+     {
+      "year": 2024,
+      "value": 27.4
+     },
+     {
+      "year": 2025,
+      "value": 27.8
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 1262.9
+     },
+     {
+      "year": 2024,
+      "value": 1249.6
+     },
+     {
+      "year": 2025,
+      "value": 1235.5
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 5.4
+     },
+     {
+      "year": 2024,
+      "value": 5
+     },
+     {
+      "year": 2025,
+      "value": 5.3
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 6.2
+     },
+     {
+      "year": 2024,
+      "value": 4.7
+     },
+     {
+      "year": 2025,
+      "value": 5.5
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 6165
+     },
+     {
+      "year": 2024,
+      "value": 7170
+     },
+     {
+      "year": 2025,
+      "value": 8008
+     }
+    ]
+   }
+  },
+  "071427164000": {
+   "name": "Siedlce",
+   "values": {
+    "wage": [
+     {
+      "year": 2023,
+      "value": 7024.63
+     },
+     {
+      "year": 2024,
+      "value": 8251.29
+     },
+     {
+      "year": 2025,
+      "value": 9018.65
+     }
+    ],
+    "population": [
+     {
+      "year": 2023,
+      "value": 75297
+     },
+     {
+      "year": 2024,
+      "value": 74780
+     },
+     {
+      "year": 2025,
+      "value": 74251
+     }
+    ],
+    "postWorkingShare": [
+     {
+      "year": 2023,
+      "value": 24.4
+     },
+     {
+      "year": 2024,
+      "value": 25
+     },
+     {
+      "year": 2025,
+      "value": 25.5
+     }
+    ],
+    "density": [
+     {
+      "year": 2023,
+      "value": 2363.4
+     },
+     {
+      "year": 2024,
+      "value": 2347.1
+     },
+     {
+      "year": 2025,
+      "value": 2330.5
+     }
+    ],
+    "unemployment": [
+     {
+      "year": 2023,
+      "value": 3.5
+     },
+     {
+      "year": 2024,
+      "value": 3.6
+     },
+     {
+      "year": 2025,
+      "value": 4.3
+     }
+    ],
+    "dwellings": [
+     {
+      "year": 2023,
+      "value": 3.6
+     },
+     {
+      "year": 2024,
+      "value": 8.8
+     },
+     {
+      "year": 2025,
+      "value": 4.4
+     }
+    ],
+    "housingPrice": [
+     {
+      "year": 2023,
+      "value": 7823
+     },
+     {
+      "year": 2024,
+      "value": 8906
+     },
+     {
+      "year": 2025,
+      "value": 9133
+     }
+    ]
+   }
+  }
+ }
+}
