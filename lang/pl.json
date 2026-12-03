@@ -206,7 +206,7 @@
   "data.gus.name": "GUS, Bank Danych Lokalnych",
   "data.gus.gives": "Pensje, liczba i wiek mieszkańców, gęstość zaludnienia, bezrobocie, nowe mieszkania i ceny mieszkań dla 66 miast na prawach powiatu.",
   "data.gus.measures": "Przeciętne miesięczne wynagrodzenie brutto (zmienna 64428), ludność (72305), odsetek w wieku poprodukcyjnym (60565), ludność na 1 km² (60559), stopa bezrobocia rejestrowanego (60270), mieszkania oddane na 1000 ludności (747060), mediana ceny 1 m² lokali sprzedanych w transakcjach rynkowych (temat P3787). Trzy najnowsze lata każdej zmiennej.",
-  "data.gus.access": "Publiczne API bdl.stat.gov.pl, bez klucza z niższym limitem zapytań; opcjonalny darmowy klucz GUS_BDL_API_KEY podnosi limit.",
+  "data.gus.access": "Publiczne API bdl.stat.gov.pl, bez klucza. Zadanie pyta co 1,5 sekundy i przy odpowiedzi 429 czeka coraz dłużej, więc mieści się w limicie dla anonimowych zapytań.",
   "data.gus.terms": "Dane otwarte, wymagane podanie źródła: Główny Urząd Statystyczny.",
   "data.eurostat.name": "Eurostat, Urban Audit",
   "data.eurostat.gives": "Miasta Europy na wspólnych miarach: mieszkańcy, mediana wieku, bezrobocie, dochody, ceny mieszkań, słońce, temperatury, PM10, NO₂ i czas dojazdu.",

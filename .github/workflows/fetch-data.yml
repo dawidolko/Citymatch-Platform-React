@@ -42,8 +42,6 @@ jobs:
       - name: GUS BDL
         continue-on-error: true
         run: npm run fetch:gus
-        env:
-          GUS_BDL_API_KEY: ${{ secrets.GUS_BDL_API_KEY }}
 
       - name: Eurostat Urban Audit
         continue-on-error: true

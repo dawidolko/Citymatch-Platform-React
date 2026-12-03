@@ -2,11 +2,11 @@
  * GUS BDL job: pay, population, age, density, jobs and flat prices for the
  * Polish cities with county rights (miasta na prawach powiatu).
  *
- * Reads Statistics Poland's Local Data Bank API (bdl.stat.gov.pl/api/v1). The
- * API works without a key at lower limits; when GUS_BDL_API_KEY is set it is
- * sent as X-ClientId and never printed. Each variable is read at county level
+ * Reads Statistics Poland's Local Data Bank API (bdl.stat.gov.pl/api/v1)
+ * anonymously, without a key. Each variable is read at county level
  * (unit-level 5) for its three newest years, which takes about forty requests,
- * one every 1.5 seconds, well inside the anonymous 100 per 15 minutes.
+ * one every 1.5 seconds, well inside the anonymous 100 per 15 minutes; a 429
+ * or 5xx answer is retried with a growing pause (Retry-After when given).
  *
  * Output: data/gus-bdl.json. Source: GUS, Bank Danych Lokalnych, open data
  * with attribution.
@@ -30,14 +30,9 @@ export const VARIABLES = {
 
 const PRICE_SUBJECT = 'P3787';
 
-const headers = () => {
-  const key = process.env.GUS_BDL_API_KEY?.trim();
-  return key ? { 'X-ClientId': key } : {};
-};
-
 const get = async (path) => {
   const url = `${BASE}${path}${path.includes('?') ? '&' : '?'}format=json&lang=pl`;
-  const body = await fetchJson(url, { headers: headers(), job: JOB });
+  const body = await fetchJson(url, { job: JOB });
   await sleep(PAUSE_MS);
   return body;
 };
@@ -105,12 +100,7 @@ const readVariable = async (key, variable) => {
 };
 
 const main = async () => {
-  log(
-    JOB,
-    process.env.GUS_BDL_API_KEY
-      ? 'using the API key from GUS_BDL_API_KEY'
-      : 'no key set, using the anonymous limits',
-  );
+  log(JOB, 'anonymous access, one request every 1.5 s');
   const variables = { ...VARIABLES, housingPrice: await resolvePriceVariable() };
   const cities = {};
   const meta = {};

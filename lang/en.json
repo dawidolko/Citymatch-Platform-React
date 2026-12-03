@@ -206,7 +206,7 @@
   "data.gus.name": "Statistics Poland (GUS), Local Data Bank",
   "data.gus.gives": "Pay, population and age, density, unemployment, new dwellings and flat prices for the 66 cities with county rights.",
   "data.gus.measures": "Average monthly gross wage (variable 64428), population (72305), share past working age (60565), population per km² (60559), registered unemployment rate (60270), dwellings completed per 1000 population (747060), median price per m² of flats sold on the market (subject P3787). The three newest years of each variable.",
-  "data.gus.access": "Public API at bdl.stat.gov.pl, keyless with a lower request limit; an optional free key, GUS_BDL_API_KEY, raises it.",
+  "data.gus.access": "Public API at bdl.stat.gov.pl, no key. The job asks once every 1.5 seconds and waits longer after each 429 answer, so it stays inside the anonymous limit.",
   "data.gus.terms": "Open data, attribution required: Statistics Poland (GUS).",
   "data.eurostat.name": "Eurostat, Urban Audit",
   "data.eurostat.gives": "European cities on shared measures: population, median age, unemployment, income, flat prices, sunshine, temperatures, PM10, NO₂ and commuting time.",
