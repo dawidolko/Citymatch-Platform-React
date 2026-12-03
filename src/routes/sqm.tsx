@@ -14,6 +14,7 @@ import { Chart } from '../components/Chart';
 import { SourceNote } from '../components/SourceNote';
 import { loadCities } from '../lib/data.server';
 import { formatNumber, formatQuarter } from '../lib/format';
+import { PageHead } from '../components/PageHead';
 import { translator } from '../lib/i18n';
 import { seo } from '../lib/seo';
 import { cityPath, langFromPath, PAGES } from '../lib/site';
@@ -93,13 +94,17 @@ export default function SquareMetres({ loaderData }: Route.ComponentProps) {
   const bottom = gus.at(-1);
   return (
     <>
-      <h1 className="text-4xl font-extrabold sm:text-5xl">{t('sqm.title')}</h1>
-      <p className="mt-3 max-w-2xl text-lg text-ink-soft">{t('sqm.lead')}</p>
+      <PageHead
+        eyebrow={t('sqm.eyebrow')}
+        title={t('sqm.title')}
+        lead={t('sqm.lead')}
+        seed="square-metres"
+      />
       {gus.length === 0 ? (
         <p className="card mt-6 bg-p-housing p-4">{t('data.notConnected')}</p>
       ) : (
         <section aria-labelledby="gus-title" className="mt-8">
-          <h2 id="gus-title" className="text-2xl font-extrabold">
+          <h2 id="gus-title" className="section-title text-2xl font-extrabold">
             {t('sqm.gusTitle')}
           </h2>
           <p className="mt-1 max-w-prose text-ink-soft">{t('sqm.gusLead')}</p>
@@ -169,7 +174,7 @@ export default function SquareMetres({ loaderData }: Route.ComponentProps) {
       )}
       {nbp.length ? (
         <section aria-labelledby="nbp-title" className="mt-10">
-          <h2 id="nbp-title" className="text-2xl font-extrabold">
+          <h2 id="nbp-title" className="section-title text-2xl font-extrabold">
             {t('sqm.nbpTitle')}
           </h2>
           <p className="mt-1 max-w-prose text-ink-soft">{t('sqm.nbpLead')}</p>

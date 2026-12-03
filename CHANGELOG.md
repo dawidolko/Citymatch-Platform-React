@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+- Inner pages open with a postcard head: a postmark label, the title and a line-art skyline of their own on the ruled edge.
+- One control system: 44 px pill selects with a drawn chevron and search fields in both themes, 20 px radios, labels above the field.
+- All cities: the Polish table pages twenty at a time, turns into stacked cards on phones and leaves out a column no city has data for; European countries fold open one at a time.
+- Compare: numbered city slots with the chosen city's skyline, and ready pairs to start from when fewer than two cities are picked.
+- A missing number on a city card is a quiet dashed label instead of a headline.
+- GUS BDL is read without a key, paced and backed off to stay inside the anonymous limit.
+
 ## 1.0.0 (2026-12-01)
 
 - The ranking: weights for pay, flat prices, air, age, sunshine, size, jobs and commute, a podium with skylines, the full list, and a result that lives in the URL.

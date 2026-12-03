@@ -5,6 +5,7 @@
  * compliant on its own.
  */
 
+import { PageHead } from '../components/PageHead';
 import { translator } from '../lib/i18n';
 import { seo } from '../lib/seo';
 import { langFromPath, PAGES, REPO_URL } from '../lib/site';
@@ -26,22 +27,26 @@ export default function Accessibility() {
   const { t } = useLang();
   return (
     <div className="max-w-3xl">
-      <h1 className="text-4xl font-extrabold sm:text-5xl">{t('a11y.title')}</h1>
-      <p className="mt-3 text-lg text-ink-soft">{t('a11y.lead')}</p>
-      <h2 className="mt-8 text-2xl font-extrabold">{t('a11y.doneTitle')}</h2>
+      <PageHead
+        eyebrow={t('a11y.eyebrow')}
+        title={t('a11y.title')}
+        lead={t('a11y.lead')}
+        seed="access-ramp"
+      />
+      <h2 className="section-title mt-8 text-2xl font-extrabold">{t('a11y.doneTitle')}</h2>
       <ul className="mt-2 list-disc space-y-2 pl-6">
         {[1, 2, 3, 4, 5, 6].map((n) => (
           <li key={n}>{t(`a11y.done${n}`)}</li>
         ))}
       </ul>
-      <h2 className="mt-8 text-2xl font-extrabold">{t('a11y.panelTitle')}</h2>
+      <h2 className="section-title mt-8 text-2xl font-extrabold">{t('a11y.panelTitle')}</h2>
       <p className="mt-2">{t('a11y.panel')}</p>
-      <h2 className="mt-8 text-2xl font-extrabold">{t('a11y.gapsTitle')}</h2>
+      <h2 className="section-title mt-8 text-2xl font-extrabold">{t('a11y.gapsTitle')}</h2>
       <ul className="mt-2 list-disc space-y-2 pl-6">
         <li>{t('a11y.gap1')}</li>
         <li>{t('a11y.gap2')}</li>
       </ul>
-      <h2 className="mt-8 text-2xl font-extrabold">{t('a11y.reportTitle')}</h2>
+      <h2 className="section-title mt-8 text-2xl font-extrabold">{t('a11y.reportTitle')}</h2>
       <p className="mt-2">
         {t('a11y.report')}{' '}
         <a className="underline" href={`${REPO_URL}/issues`} rel="noopener noreferrer">

@@ -21,9 +21,13 @@ export function StatCard({ title, measure, value, source, period, pastel = 'bg-s
     <div className={`rounded-2xl border-[1.5px] border-line p-4 ${pastel}`}>
       <h3 className="font-display text-lg font-bold">{title}</h3>
       <p className="text-sm">{measure}</p>
-      <p className="tabular mt-2 font-display text-3xl font-extrabold">
-        {value ?? t('city.noData')}
-      </p>
+      {value ? (
+        <p className="tabular mt-2 font-display text-3xl font-extrabold">{value}</p>
+      ) : (
+        <p className="mt-3 inline-block rounded-full border-[1.5px] border-dashed border-line px-3 py-0.5 font-semibold">
+          {t('city.noData')}
+        </p>
+      )}
       <p className="mt-1 text-sm">
         {value && period !== null
           ? t('city.sourceYear', { source, period })

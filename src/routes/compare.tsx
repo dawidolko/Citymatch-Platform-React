@@ -9,6 +9,8 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router';
+import { PageHead } from '../components/PageHead';
+import { Skyline } from '../components/Skyline';
 import { SourceNote } from '../components/SourceNote';
 import { pastelClass } from '../components/WeightPanel';
 import { criteriaFor } from '../lib/criteria';
@@ -38,6 +40,13 @@ export const meta: Route.MetaFunction = ({ location }) => {
 
 const SLOTS = 3;
 
+const QUICK_PICKS = [
+  ['krakow', 'wroclaw'],
+  ['warszawa', 'gdansk', 'poznan'],
+  ['lodz', 'leipzig-de'],
+  ['krakow', 'praha-cz'],
+];
+
 const EMPTY_VALUES: CityValues = {
   pay: null,
   housing: null,
@@ -60,8 +69,7 @@ export default function Compare({ loaderData }: Route.ComponentProps) {
     if (list.length) setChosen([...list, '', '', ''].slice(0, SLOTS));
   }, []);
 
-  const choose = (index: number, slug: string) => {
-    const next = chosen.map((value, i) => (i === index ? slug : value));
+  const apply = (next: string[]) => {
     setChosen(next);
     const c = next.filter(Boolean).join(',');
     window.history.replaceState(
@@ -70,6 +78,9 @@ export default function Compare({ loaderData }: Route.ComponentProps) {
       c ? `${window.location.pathname}?c=${c}` : window.location.pathname,
     );
   };
+
+  const choose = (index: number, slug: string) =>
+    apply(chosen.map((value, i) => (i === index ? slug : value)));
 
   const euList = useMemo(() => (europe.cities ?? []).filter((c) => !c.plSlug), [europe.cities]);
   const euGroups = useMemo(() => {
@@ -95,20 +106,32 @@ export default function Compare({ loaderData }: Route.ComponentProps) {
     })
     .filter((c): c is { link: string; city: CompactCity } => c !== null);
 
+  const nameOf = (slug: string) => plBySlug.get(slug)?.name ?? euBySlug.get(slug)?.name;
+  const picks = QUICK_PICKS.map((slugs) => ({ slugs, names: slugs.map(nameOf) })).filter(
+    (pick): pick is { slugs: string[]; names: string[] } => pick.names.every(Boolean),
+  );
+
   return (
     <>
-      <h1 className="text-4xl font-extrabold sm:text-5xl">{t('compare.title')}</h1>
-      <p className="mt-3 max-w-2xl text-lg text-ink-soft">{t('compare.lead')}</p>
+      <PageHead
+        eyebrow={t('compare.eyebrow')}
+        title={t('compare.title')}
+        lead={t('compare.lead')}
+        seed="compare-postcards"
+      />
 
-      <form className="mt-6 grid gap-3 sm:grid-cols-3" onSubmit={(event) => event.preventDefault()}>
+      <form className="mt-8 grid gap-3 sm:grid-cols-3" onSubmit={(event) => event.preventDefault()}>
         {Array.from({ length: SLOTS }, (_, index) => (
-          <div key={index}>
-            <label htmlFor={`city-${index}`} className="font-semibold">
+          <div key={index} className="slot">
+            <label htmlFor={`city-${index}`} className="field-label flex items-center">
+              <span className="slot-number" aria-hidden="true">
+                {index + 1}
+              </span>
               {t('compare.slot', { number: index + 1 })}
             </label>
             <select
               id={`city-${index}`}
-              className="mt-1 w-full"
+              className="w-full"
               value={chosen[index]}
               onChange={(event) => choose(index, event.target.value)}
             >
@@ -130,16 +153,37 @@ export default function Compare({ loaderData }: Route.ComponentProps) {
                 </optgroup>
               ))}
             </select>
+            {chosen[index] ? <Skyline slug={chosen[index]} className="mt-3 h-14 w-full" /> : null}
           </div>
         ))}
       </form>
       {europe.status === 'loading' ? <p className="mt-2 text-sm">{t('scope.loading')}</p> : null}
 
       {columns.length < 2 ? (
-        <p className="card mt-8 bg-p-climate p-4">{t('compare.pick')}</p>
+        <section aria-labelledby="picks-title" className="card mt-8 bg-p-climate p-5 sm:p-6">
+          <h2 id="picks-title" className="section-title text-xl font-extrabold">
+            {t('compare.picksTitle')}
+          </h2>
+          <p className="mt-1 max-w-prose">{t('compare.pick')}</p>
+          {picks.length ? (
+            <ul className="mt-4 flex flex-wrap gap-2">
+              {picks.map((pick) => (
+                <li key={pick.slugs.join(',')}>
+                  <button
+                    type="button"
+                    className="btn"
+                    onClick={() => apply([...pick.slugs, '', '', ''].slice(0, SLOTS))}
+                  >
+                    {pick.names.join(' · ')}
+                  </button>
+                </li>
+              ))}
+            </ul>
+          ) : null}
+        </section>
       ) : (
         <section aria-labelledby="table-title" className="mt-8">
-          <h2 id="table-title" className="text-2xl font-extrabold">
+          <h2 id="table-title" className="section-title text-2xl font-extrabold">
             {t(scope === 'pl' ? 'compare.scalePl' : 'compare.scaleEu')}
           </h2>
           <div className="card mt-3 overflow-x-auto">

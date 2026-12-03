@@ -107,7 +107,7 @@ function PolishExtras({ city }: { city: PlCity }) {
   return (
     <>
       <section aria-labelledby="more-title" className="mt-10">
-        <h2 id="more-title" className="text-2xl font-extrabold">
+        <h2 id="more-title" className="section-title text-2xl font-extrabold">
           {t('city.more')}
         </h2>
         <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -199,7 +199,7 @@ function NbpSection({ city }: { city: PlCity }) {
   const quarters = nbp.history.map((h) => formatQuarter(lang, h[1]));
   return (
     <section aria-labelledby="nbp-title" className="mt-10">
-      <h2 id="nbp-title" className="text-2xl font-extrabold">
+      <h2 id="nbp-title" className="section-title text-2xl font-extrabold">
         {t('nbp.title')}
       </h2>
       <p className="mt-1 max-w-prose text-ink-soft">{t('nbp.lead')}</p>
@@ -292,7 +292,7 @@ function EuropeanExtras({ city }: { city: EuCity }) {
   const d = city.details;
   return (
     <section aria-labelledby="more-title" className="mt-10">
-      <h2 id="more-title" className="text-2xl font-extrabold">
+      <h2 id="more-title" className="section-title text-2xl font-extrabold">
         {t('city.more')}
       </h2>
       <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -331,10 +331,10 @@ export default function City({ loaderData }: Route.ComponentProps) {
   const country = kind === 'pl' ? 'PL' : (city as EuCity).country;
   return (
     <article>
-      <div className="grid items-end gap-4 md:grid-cols-[1fr_20rem]">
-        <div>
-          <p className="font-semibold text-ink-soft">{countryName(lang, country)}</p>
-          <h1 className="text-5xl font-extrabold sm:text-6xl">{city.name}</h1>
+      <div className="page-head city-head">
+        <div className="min-w-0 pb-6 md:pb-8">
+          <p className="postmark">{countryName(lang, country)}</p>
+          <h1 className="mt-3 text-5xl font-extrabold sm:text-6xl">{city.name}</h1>
           <p className="mt-3 max-w-prose text-lg text-ink-soft">
             {kind === 'pl' ? t('city.leadPl') : t('city.leadEu')}
           </p>
@@ -347,11 +347,11 @@ export default function City({ loaderData }: Route.ComponentProps) {
             </Link>
           </div>
         </div>
-        <Skyline slug={city.slug} className="h-40 w-full" animate />
+        <Skyline slug={city.slug} className="-mb-[1.5px] h-32 w-full md:h-40" animate />
       </div>
 
       <section aria-labelledby="key-title" className="mt-10">
-        <h2 id="key-title" className="text-2xl font-extrabold">
+        <h2 id="key-title" className="section-title text-2xl font-extrabold">
           {t(kind === 'pl' ? 'city.keyPl' : 'city.keyEu')}
         </h2>
         <Criteria scope={kind} city={city} />
@@ -365,7 +365,7 @@ export default function City({ loaderData }: Route.ComponentProps) {
 
       {kind === 'pl' && eu ? (
         <section aria-labelledby="eu-title" className="mt-10">
-          <h2 id="eu-title" className="text-2xl font-extrabold">
+          <h2 id="eu-title" className="section-title text-2xl font-extrabold">
             {t('city.europeView')}
           </h2>
           <p className="mt-1 max-w-prose text-ink-soft">{t('city.europeViewLead')}</p>

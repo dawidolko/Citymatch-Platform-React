@@ -48,12 +48,12 @@ There is no backend and no tracking. The site is prerendered to files and served
 
 ## Data sources
 
-| Source                                                                                 | What it gives                                                   | Access                                 | State                                                                          |
-| -------------------------------------------------------------------------------------- | --------------------------------------------------------------- | -------------------------------------- | ------------------------------------------------------------------------------ |
-| [GUS BDL](https://bdl.stat.gov.pl/) (Statistics Poland)                                | Pay, population, age, unemployment, flat prices per Polish city | Public, no key (anonymous rate limit)   | Connected when the monthly job succeeds; the anonymous rate limit can delay it |
-| [Eurostat Urban Audit](https://ec.europa.eu/eurostat/web/cities/database)              | European cities: population, income, climate, air, transport    | Public, no key                         | Connected                                                                      |
-| [NBP housing prices](https://nbp.pl/statystyka-i-sprawozdawczosc/rynek-nieruchomosci/) | Flat prices per m² in Polish cities, quarterly                  | Public download                        | Connected                                                                      |
-| [GIOŚ](https://powietrze.gios.gov.pl/)                                                 | Yearly air quality per Polish city                              | Public, rate limited                   | Connected when the monthly job succeeds                                        |
+| Source                                                                                 | What it gives                                                   | Access                                | State                                                                          |
+| -------------------------------------------------------------------------------------- | --------------------------------------------------------------- | ------------------------------------- | ------------------------------------------------------------------------------ |
+| [GUS BDL](https://bdl.stat.gov.pl/) (Statistics Poland)                                | Pay, population, age, unemployment, flat prices per Polish city | Public, no key (anonymous rate limit) | Connected when the monthly job succeeds; the anonymous rate limit can delay it |
+| [Eurostat Urban Audit](https://ec.europa.eu/eurostat/web/cities/database)              | European cities: population, income, climate, air, transport    | Public, no key                        | Connected                                                                      |
+| [NBP housing prices](https://nbp.pl/statystyka-i-sprawozdawczosc/rynek-nieruchomosci/) | Flat prices per m² in Polish cities, quarterly                  | Public download                       | Connected                                                                      |
+| [GIOŚ](https://powietrze.gios.gov.pl/)                                                 | Yearly air quality per Polish city                              | Public, rate limited                  | Connected when the monthly job succeeds                                        |
 
 A source that is not connected yet is hidden or labelled "not connected yet" in the app; numbers are never invented. Terms and attribution are in [`.docs/data-sources.md`](.docs/data-sources.md). Jobs send the User-Agent `Citymatch/1.0 (+https://github.com/dawidolko/Citymatch-Platform-React)`.
 

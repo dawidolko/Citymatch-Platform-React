@@ -3,6 +3,7 @@
  * Sponsors always shows; Patronite shows only once PATRONITE_URL is set.
  */
 
+import { PageHead } from '../components/PageHead';
 import { translator } from '../lib/i18n';
 import { seo } from '../lib/seo';
 import { GITHUB_SPONSORS_URL, langFromPath, PAGES, PATRONITE_URL, REPO_URL } from '../lib/site';
@@ -24,8 +25,12 @@ export default function Support() {
   const { t } = useLang();
   return (
     <div className="max-w-3xl">
-      <h1 className="text-4xl font-extrabold sm:text-5xl">{t('support.title')}</h1>
-      <p className="mt-3 text-lg text-ink-soft">{t('support.lead')}</p>
+      <PageHead
+        eyebrow={t('support.eyebrow')}
+        title={t('support.title')}
+        lead={t('support.lead')}
+        seed="support-project"
+      />
       <div className="mt-8 grid gap-4 sm:grid-cols-2">
         <section aria-labelledby="sponsors-title" className="card bg-p-pay p-5">
           <h2 id="sponsors-title" className="text-xl font-extrabold">

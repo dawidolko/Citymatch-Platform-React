@@ -21,7 +21,7 @@ export function RankList({ ranked, scope }: { ranked: RankedCity<CompactCity>[];
   const shown = showAll ? ranked : ranked.slice(0, FIRST);
   return (
     <section aria-labelledby="ranking-title" className="mt-6">
-      <h2 id="ranking-title" className="text-2xl font-extrabold">
+      <h2 id="ranking-title" className="section-title text-2xl font-extrabold">
         {t('rank.title', { count: ranked.length })}
       </h2>
       <ol className="mt-3 space-y-2">

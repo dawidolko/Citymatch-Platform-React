@@ -7,6 +7,7 @@
 import { SourceNote } from '../components/SourceNote';
 import { loadCities, loadCredits } from '../lib/data.server';
 import { formatDate, formatQuarter } from '../lib/format';
+import { PageHead } from '../components/PageHead';
 import { translator } from '../lib/i18n';
 import { absolute, seo } from '../lib/seo';
 import { langFromPath, PAGES } from '../lib/site';
@@ -90,8 +91,12 @@ export default function Data({ loaderData }: Route.ComponentProps) {
   };
   return (
     <>
-      <h1 className="text-4xl font-extrabold sm:text-5xl">{t('data.title')}</h1>
-      <p className="mt-3 max-w-2xl text-lg text-ink-soft">{t('data.lead')}</p>
+      <PageHead
+        eyebrow={t('data.eyebrow')}
+        title={t('data.title')}
+        lead={t('data.lead')}
+        seed="data-sources"
+      />
       <div className="mt-8 grid gap-4 md:grid-cols-2">
         {DATASETS.map((d) => (
           <section key={d.key} aria-labelledby={`src-${d.key}`} className="card p-5">
@@ -122,7 +127,7 @@ export default function Data({ loaderData }: Route.ComponentProps) {
       </p>
 
       <section aria-labelledby="method-title" className="mt-10 max-w-3xl">
-        <h2 id="method-title" className="text-2xl font-extrabold">
+        <h2 id="method-title" className="section-title text-2xl font-extrabold">
           {t('method.title')}
         </h2>
         <ol className="mt-3 list-decimal space-y-2 pl-6">
@@ -139,7 +144,7 @@ export default function Data({ loaderData }: Route.ComponentProps) {
         </ul>
       </section>
       <section aria-labelledby="credits-title" className="mt-10 max-w-3xl">
-        <h2 id="credits-title" className="text-2xl font-extrabold">
+        <h2 id="credits-title" className="section-title text-2xl font-extrabold">
           {t('credits.title')}
         </h2>
         <ul className="mt-3 list-disc space-y-2 pl-6">
