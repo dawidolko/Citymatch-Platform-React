@@ -2,7 +2,7 @@
  "source": "Eurostat, Urban Audit (cities and greater cities)",
  "sourceUrl": "https://ec.europa.eu/eurostat/web/cities/database",
  "licence": "Eurostat reuse policy, attribution required",
- "fetchedAt": "2026-12-01T22:02:48.924Z",
+ "fetchedAt": "2026-12-03T14:23:41.556Z",
  "tables": {
   "urb_cpop1": {
    "updated": "2026-11-12T23:00:00+0100"
