@@ -94,12 +94,7 @@ export default function SquareMetres({ loaderData }: Route.ComponentProps) {
   const bottom = gus.at(-1);
   return (
     <>
-      <PageHead
-        eyebrow={t('sqm.eyebrow')}
-        title={t('sqm.title')}
-        lead={t('sqm.lead')}
-        seed="square-metres"
-      />
+      <PageHead title={t('sqm.title')} lead={t('sqm.lead')} seed="square-metres" />
       {gus.length === 0 ? (
         <p className="card mt-6 bg-p-housing p-4">{t('data.notConnected')}</p>
       ) : (
@@ -126,10 +121,10 @@ export default function SquareMetres({ loaderData }: Route.ComponentProps) {
             />
           </div>
           <div className="card mt-4 overflow-x-auto">
-            <table className="w-full min-w-[36rem] text-left">
+            <table className="city-table w-full text-left sm:min-w-[36rem]">
               <caption className="p-3 text-left font-semibold">{t('sqm.tableCaption')}</caption>
               <thead>
-                <tr className="border-b-[1.5px] border-line">
+                <tr className="border-b-2 border-[var(--rule-strong)]">
                   <th scope="col" className="p-3">
                     {t('cities.city')}
                   </th>
@@ -155,16 +150,18 @@ export default function SquareMetres({ loaderData }: Route.ComponentProps) {
                         {row.name}
                       </Link>
                     </th>
-                    <td className="tabular p-3 text-right font-bold">
+                    <td className="tabular p-3 text-right font-bold" data-label={t('sqm.short')}>
                       {t('sqm.value', { value: formatNumber(lang, row.sqm, 1) })}
                     </td>
-                    <td className="tabular p-3 text-right">
+                    <td className="tabular p-3 text-right" data-label={t('criterion.pay.name')}>
                       {t('criterion.pay.pl.unit', { value: formatNumber(lang, row.wage) })}
                     </td>
-                    <td className="tabular p-3 text-right">
+                    <td className="tabular p-3 text-right" data-label={t('criterion.housing.name')}>
                       {t('criterion.housing.pl.unit', { value: formatNumber(lang, row.price) })}
                     </td>
-                    <td className="tabular p-3 text-right">{row.year}</td>
+                    <td className="tabular p-3 text-right" data-label={t('sqm.year')}>
+                      {row.year}
+                    </td>
                   </tr>
                 ))}
               </tbody>
@@ -179,10 +176,10 @@ export default function SquareMetres({ loaderData }: Route.ComponentProps) {
           </h2>
           <p className="mt-1 max-w-prose text-ink-soft">{t('sqm.nbpLead')}</p>
           <div className="card mt-4 overflow-x-auto">
-            <table className="w-full min-w-[36rem] text-left">
+            <table className="city-table w-full text-left sm:min-w-[36rem]">
               <caption className="p-3 text-left font-semibold">{t('sqm.nbpCaption')}</caption>
               <thead>
-                <tr className="border-b-[1.5px] border-line">
+                <tr className="border-b-2 border-[var(--rule-strong)]">
                   <th scope="col" className="p-3">
                     {t('cities.city')}
                   </th>
@@ -205,16 +202,19 @@ export default function SquareMetres({ loaderData }: Route.ComponentProps) {
                         {row.name}
                       </Link>
                     </th>
-                    <td className="tabular p-3 text-right font-bold">
+                    <td className="tabular p-3 text-right font-bold" data-label={t('sqm.short')}>
                       {t('sqm.value', { value: formatNumber(lang, row.sqm, 1) })}
                     </td>
-                    <td className="tabular p-3 text-right">
+                    <td
+                      className="tabular p-3 text-right"
+                      data-label={t('nbp.secondaryTransaction')}
+                    >
                       {t('nbp.perSqm', { value: formatNumber(lang, row.price) })}
                       <span className="block text-xs text-ink-soft">
                         {formatQuarter(lang, row.quarter)}
                       </span>
                     </td>
-                    <td className="tabular p-3 text-right">
+                    <td className="tabular p-3 text-right" data-label={t('criterion.pay.name')}>
                       {t('criterion.pay.pl.unit', { value: formatNumber(lang, row.wage) })}
                       <span className="block text-xs text-ink-soft">{row.wageYear}</span>
                     </td>

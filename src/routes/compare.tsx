@@ -160,7 +160,7 @@ export default function Compare({ loaderData }: Route.ComponentProps) {
       {europe.status === 'loading' ? <p className="mt-2 text-sm">{t('scope.loading')}</p> : null}
 
       {columns.length < 2 ? (
-        <section aria-labelledby="picks-title" className="card mt-8 bg-p-climate p-5 sm:p-6">
+        <section aria-labelledby="picks-title" className="card mt-8 p-5 sm:p-6">
           <h2 id="picks-title" className="section-title text-xl font-extrabold">
             {t('compare.picksTitle')}
           </h2>
@@ -174,7 +174,7 @@ export default function Compare({ loaderData }: Route.ComponentProps) {
                     className="btn"
                     onClick={() => apply([...pick.slugs, '', '', ''].slice(0, SLOTS))}
                   >
-                    {pick.names.join(' · ')}
+                    {pick.names.join(', ')}
                   </button>
                 </li>
               ))}
@@ -187,10 +187,12 @@ export default function Compare({ loaderData }: Route.ComponentProps) {
             {t(scope === 'pl' ? 'compare.scalePl' : 'compare.scaleEu')}
           </h2>
           <div className="card mt-3 overflow-x-auto">
-            <table className="w-full min-w-[36rem] text-left">
+            <table
+              className={`compare-table compare-cols-${columns.length} w-full text-left sm:min-w-[36rem]`}
+            >
               <caption className="sr-only">{t('compare.caption')}</caption>
               <thead>
-                <tr className="border-b-[1.5px] border-line">
+                <tr className="border-b-2 border-[var(--rule-strong)]">
                   <th scope="col" className="p-3">
                     {t('compare.criterion')}
                   </th>
@@ -219,9 +221,11 @@ export default function Compare({ loaderData }: Route.ComponentProps) {
                   return (
                     <tr key={criterion.key} className="border-b border-rule align-top">
                       <th scope="row" className="p-3">
-                        <span
-                          className={`inline-block rounded-full border border-line px-2 font-display ${pastelClass(criterion.key)}`}
-                        >
+                        <span className="flex items-center gap-2 font-bold">
+                          <span
+                            className={`key ${pastelClass(criterion.key)}`}
+                            aria-hidden="true"
+                          />
                           {t(`criterion.${criterion.key}.name`)}
                         </span>
                         <span className="mt-1 block text-sm font-normal text-ink-soft">
@@ -232,7 +236,7 @@ export default function Compare({ loaderData }: Route.ComponentProps) {
                         const value = city.values[criterion.key];
                         const isBest = value !== null && best !== null && value[0] === best;
                         return (
-                          <td key={link} className="tabular p-3">
+                          <td key={link} className="tabular p-3" data-label={city.name}>
                             {value ? (
                               <>
                                 <span className="text-lg font-bold">
@@ -240,7 +244,7 @@ export default function Compare({ loaderData }: Route.ComponentProps) {
                                 </span>
                                 <span className="block text-xs text-ink-soft">{value[1]}</span>
                                 {isBest ? (
-                                  <span className="mt-1 inline-block rounded-full bg-accent px-2 text-sm font-bold text-accent-ink">
+                                  <span className="mt-1 inline-block rounded-md bg-accent px-2 text-sm font-bold text-accent-ink">
                                     {t('compare.best')}
                                   </span>
                                 ) : null}

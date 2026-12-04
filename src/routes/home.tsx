@@ -81,12 +81,12 @@ export default function Home({ loaderData }: Route.ComponentProps) {
       <div className="mx-auto w-full max-w-6xl px-4 pb-16 pt-10 sm:px-6">
         <div id="weights" className="flex scroll-mt-4 flex-wrap items-end justify-between gap-4">
           <h2 className="text-2xl font-extrabold">{t('ranking.heading')}</h2>
-          <fieldset className="card flex gap-1 rounded-full p-1">
+          <fieldset className="flex rounded-md border border-line bg-surface p-0.5">
             <legend className="sr-only">{t('scope.legend')}</legend>
             {scopes.map((scope) => (
               <label
                 key={scope}
-                className={`inline-flex min-h-11 cursor-pointer items-center rounded-full px-4 font-bold has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-[var(--focus)] ${
+                className={`inline-flex min-h-10 min-w-24 cursor-pointer items-center justify-center rounded-[3px] px-4 font-bold has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-[var(--focus)] ${
                   state.scope === scope ? 'bg-accent text-accent-ink' : ''
                 }`}
               >
