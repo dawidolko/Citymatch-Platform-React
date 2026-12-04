@@ -1,16 +1,16 @@
 /*
- * The head of an inner page, laid out like the front of a postcard: a
- * postmark label, the title and lead on the left, and a line-art skyline on
- * the right drawn from the page's own seed, so every page has its own
- * silhouette in the same stroke as the city cards. The skyline is decorative
- * and hidden below the small breakpoint.
+ * The head of an inner page, set like a chapter opening in a city yearbook:
+ * an optional kicker (only where it adds something the title does not say),
+ * the title and lead on the left, and a line-art skyline on the right drawn
+ * from the page's own seed, standing on the heavy rule that closes the head.
+ * The skyline is decorative and hidden below the small breakpoint.
  */
 
 import type { ReactNode } from 'react';
 import { Skyline } from './Skyline';
 
 type Props = {
-  eyebrow: string;
+  eyebrow?: string;
   title: string;
   lead: string;
   seed: string;
@@ -21,8 +21,8 @@ export function PageHead({ eyebrow, title, lead, seed, children }: Props) {
   return (
     <header className="page-head">
       <div className="min-w-0 md:pb-8">
-        <p className="postmark">{eyebrow}</p>
-        <h1 className="mt-3 text-4xl font-extrabold sm:text-5xl">{title}</h1>
+        {eyebrow ? <p className="postmark mb-3">{eyebrow}</p> : null}
+        <h1 className="text-5xl font-semibold sm:text-6xl">{title}</h1>
         <p className="mt-3 max-w-2xl text-lg text-ink-soft">{lead}</p>
         {children}
       </div>

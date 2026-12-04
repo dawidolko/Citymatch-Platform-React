@@ -30,7 +30,7 @@ function Band({
   return (
     <section
       aria-labelledby={id}
-      className={`border-t-[1.5px] border-rule py-12 ${alt ? 'bg-surface' : ''}`}
+      className={`border-t border-rule py-12 ${alt ? 'bg-surface' : ''}`}
     >
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
         <h2 id={id} className="text-3xl font-extrabold">
@@ -51,8 +51,8 @@ export function HomeSections() {
         <ol className="mt-6 grid grid-cols-[minmax(0,1fr)] gap-4 md:grid-cols-3">
           {STEPS.map((icon, i) => (
             <li key={icon} className="card p-5">
-              <span className="flex items-center gap-3 font-display text-lg font-extrabold">
-                <span className="grid h-11 w-11 place-items-center rounded-full border-[1.5px] border-line bg-p-climate text-ink">
+              <span className="flex items-center gap-3 font-display text-xl font-semibold">
+                <span className="grid h-11 w-11 flex-none place-items-center rounded-md border border-rule bg-paper text-accent">
                   <Icon name={icon} />
                 </span>
                 {i + 1}. {t(`how.${i + 1}.title`)}
@@ -69,16 +69,16 @@ export function HomeSections() {
           {SOURCES.map((key) => {
             const meta = root?.sources[key];
             return (
-              <li key={key} className="card p-4">
-                <p className="font-display font-bold">{t(`source.${key}`)}</p>
+              <li key={key} className="card flex flex-col items-start p-4">
+                <p className="font-bold">{t(`source.${key}`)}</p>
                 <p
-                  className={`mt-2 inline-block rounded-full border-[1.5px] border-line px-3 py-0.5 text-sm font-bold ${
+                  className={`mt-auto inline-block rounded-md border border-[var(--rule-strong)] px-2 py-0.5 text-sm font-bold ${
                     meta ? 'bg-p-pay' : 'bg-p-housing'
                   } text-ink`}
                 >
                   {meta ? t('status.ok') : t('status.no')}
                 </p>
-                <p className="mt-2 text-sm text-ink-soft">
+                <p className="mt-2 w-full border-t border-rule pt-2 text-sm text-ink-soft">
                   {meta
                     ? t('status.fetched', { date: formatDate(lang, meta.fetchedAt) })
                     : t('status.waiting')}
@@ -93,12 +93,10 @@ export function HomeSections() {
         <ul className="mt-6 grid grid-cols-[minmax(0,1fr)] gap-4 md:grid-cols-3">
           {WHO.map((icon, i) => (
             <li key={icon} className="card p-5">
-              <span className="grid h-11 w-11 place-items-center rounded-full border-[1.5px] border-line bg-p-age text-ink">
+              <span className="grid h-11 w-11 place-items-center rounded-md border border-rule bg-paper text-accent">
                 <Icon name={icon} />
               </span>
-              <h3 className="mt-3 font-display text-lg font-extrabold">
-                {t(`who.${i + 1}.title`)}
-              </h3>
+              <h3 className="mt-3 font-display text-xl font-semibold">{t(`who.${i + 1}.title`)}</h3>
               <p className="mt-1 text-ink-soft">{t(`who.${i + 1}.text`)}</p>
             </li>
           ))}
@@ -106,19 +104,20 @@ export function HomeSections() {
       </Band>
 
       <Band id="faq-title" title={t('faq.title')} alt>
-        <div className="mt-6 max-w-3xl space-y-3">
+        <div className="ruled card mt-6 max-w-3xl px-4">
           {[1, 2, 3, 4].map((n) => (
-            <details key={n} className="card p-4">
-              <summary className="min-h-6 cursor-pointer font-display text-lg font-bold">
-                {t(`faq.${n}.q`)}
-              </summary>
+            <details key={n} className="py-3">
+              <summary className="faq-summary">{t(`faq.${n}.q`)}</summary>
               <p className="mt-2 text-ink-soft">{t(`faq.${n}.a`)}</p>
             </details>
           ))}
         </div>
       </Band>
 
-      <section aria-labelledby="cta-title" className="border-t-[1.5px] border-rule bg-p-pay py-14">
+      <section
+        aria-labelledby="cta-title"
+        className="border-t-2 border-[var(--rule-strong)] bg-surface py-14"
+      >
         <div className="mx-auto w-full max-w-6xl px-4 text-center text-ink sm:px-6">
           <h2 id="cta-title" className="text-3xl font-extrabold sm:text-4xl">
             {t('cta.title')}

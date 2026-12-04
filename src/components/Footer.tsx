@@ -26,7 +26,7 @@ export function Footer() {
   const root = useRouteLoaderData('root') as
     { sources: SourceMeta; generatedAt: string } | undefined;
   return (
-    <footer className="border-t-[1.5px] border-line bg-surface">
+    <footer className="border-t-2 border-[var(--rule-strong)] bg-surface">
       <div className="mx-auto grid w-full max-w-6xl gap-8 px-4 py-10 sm:px-6 md:grid-cols-3">
         <div>
           <p className="flex items-center gap-2 font-display text-lg font-extrabold">
@@ -106,7 +106,7 @@ export function Footer() {
           </p>
         </div>
       </div>
-      <div className="border-t-[1.5px] border-rule">
+      <div className="border-t border-rule">
         <div className="mx-auto flex w-full max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-4 sm:px-6">
           <p className="text-sm text-ink-soft">
             {t('footer.language')}:{' '}

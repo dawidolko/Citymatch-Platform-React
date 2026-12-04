@@ -1,6 +1,7 @@
 /*
  * The weights: one slider per criterion from 0 (ignore) to 5 (matters most),
- * each on its criterion's pastel, plus the bigger-or-smaller choice for size.
+ * each marked with its criterion's colour key and divided by hairline rules,
+ * plus the bigger-or-smaller choice for size.
  * Every control is a native input, so keyboard and screen reader support come
  * from the browser; the value is also spoken as words, not only as a number.
  */
@@ -41,34 +42,39 @@ export function WeightPanel({
 }: Props) {
   const { t } = useLang();
   return (
-    <section aria-labelledby="weights-title" className="card p-4 sm:p-5">
-      <div className="flex items-baseline justify-between gap-3">
-        <h2 id="weights-title" className="text-2xl font-extrabold">
+    <section
+      aria-labelledby="weights-title"
+      className="card p-4 sm:p-5 lg:flex lg:max-h-[calc(100vh-6rem)] lg:flex-col"
+    >
+      <div className="flex items-center justify-between gap-3">
+        <h2 id="weights-title" className="text-2xl font-semibold">
           {t('weights.title')}
         </h2>
-        <button type="button" className="text-sm font-semibold underline" onClick={onReset}>
+        <button
+          type="button"
+          className="min-h-11 whitespace-nowrap text-sm font-semibold underline"
+          onClick={onReset}
+        >
           {t('weights.reset')}
         </button>
       </div>
       <p className="mt-1 text-sm text-ink-soft">{t('weights.hint')}</p>
-      <ul className="mt-4 space-y-3">
+      <ul className="mt-3 lg:-mx-2 lg:min-h-0 lg:overflow-y-auto lg:overscroll-contain lg:px-2">
         {criteriaFor(scope).map((criterion) => {
           const id = `weight-${criterion.key}`;
           const value = weights[criterion.key];
           return (
-            <li
-              key={criterion.key}
-              className={`rounded-2xl border-[1.5px] border-line p-3 ${PASTEL[criterion.key]}`}
-            >
-              <div className="flex items-baseline justify-between gap-2">
-                <label htmlFor={id} className="font-display text-lg font-bold">
+            <li key={criterion.key} className="weight-row py-3">
+              <div className="flex items-center justify-between gap-2">
+                <label htmlFor={id} className="flex items-center gap-2 font-bold">
+                  <span className={`key ${PASTEL[criterion.key]}`} aria-hidden="true" />
                   {t(`criterion.${criterion.key}.name`)}
                 </label>
                 <output htmlFor={id} className="tabular font-bold" aria-hidden="true">
                   {value}/{MAX_WEIGHT}
                 </output>
               </div>
-              <p id={`${id}-measure`} className="text-sm">
+              <p id={`${id}-measure`} className="text-sm text-ink-soft">
                 {t(`criterion.${criterion.key}.${scope}.measure`)}
               </p>
               <input
