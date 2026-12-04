@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+### 2026-12-04: civic yearbook
+
+- New identity: the look of a city's statistical yearbook. Newsreader (self-hosted, with optical sizes) sets titles and big numbers, Atkinson Hyperlegible Next the rest; Bricolage Grotesque is gone. Metric-matched local fallbacks stop the font swap from moving the layout.
+- White sheets with hairline rules on a cool grey desk replace pastel-filled cards with ink outlines; corners are 4 px on controls and 8 px on sheets, and the pill shapes are gone from buttons, selects, the scope switch and the header controls.
+- Criteria keep their colour as a small key next to the name (sliders, city numbers, compare rows) instead of painting whole cards.
+- Home: the weights are one ruled sheet that stays in view and scrolls on its own, so no empty column opens beside the long ranking; the ranking is one ruled list; podium blocks grow with their text (third place no longer spills out); the FAQ has its own chevron; status cards align their badges.
+- The hero tile says "Polish cities with county rights" or "Urban Audit cities in N countries" instead of "1 countries".
+- Kickers that only repeated the title are gone (All cities, Pay to square metres); the active menu item is underlined in teal instead of a yellow pill.
+- The compare table and both pay-to-square-metre tables stack into labelled blocks on phones instead of scrolling sideways; NBP and data-source sheets fill their height.
+
+### Earlier
+
 - Inner pages open with a postcard head: a postmark label, the title and a line-art skyline of their own on the ruled edge.
 - One control system: 44 px pill selects with a drawn chevron and search fields in both themes, 20 px radios, labels above the field.
 - All cities: the Polish table pages twenty at a time, turns into stacked cards on phones and leaves out a column no city has data for; European countries fold open one at a time.
