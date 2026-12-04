@@ -9,3 +9,5 @@ docs/screenshots
 docs/readme
 .github/FUNDING.yml
 CNAME
+# Search Console verification file: Google checks its exact content.
+google*.html
