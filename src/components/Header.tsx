@@ -17,11 +17,11 @@ export function Header() {
   const { pathname, search } = useLocation();
   const other: Lang = lang === 'pl' ? 'en' : 'pl';
   return (
-    <header className="border-b-[1.5px] border-line bg-surface">
+    <header className="border-b border-rule bg-surface">
       <div className="mx-auto flex w-full max-w-6xl items-center gap-x-4 gap-y-3 px-4 py-3 sm:px-6">
         <Link to={PAGES.home[lang]} className="flex items-center gap-2 no-underline">
           <LogoMark />
-          <span className="font-display text-xl font-extrabold">Citymatch</span>
+          <span className="font-display text-2xl font-semibold">Citymatch</span>
         </Link>
         <nav aria-label={t('nav.label')} className="hidden md:order-2 md:block md:flex-1">
           <ul className="flex flex-wrap gap-1">
@@ -31,8 +31,8 @@ export function Header() {
                   to={PAGES[key][lang]}
                   end
                   className={({ isActive }) =>
-                    `inline-flex min-h-11 items-center rounded-full px-3 font-semibold no-underline hover:underline ${
-                      isActive ? 'bg-p-climate outline-[1.5px] outline-line outline' : ''
+                    `inline-flex min-h-11 items-center border-b-2 px-3 font-semibold no-underline hover:underline ${
+                      isActive ? 'border-accent text-ink' : 'border-transparent'
                     }`
                   }
                 >

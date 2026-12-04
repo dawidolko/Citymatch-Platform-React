@@ -205,7 +205,7 @@ function NbpSection({ city }: { city: PlCity }) {
       <p className="mt-1 max-w-prose text-ink-soft">{t('nbp.lead')}</p>
       <div className="mt-4 grid gap-6 lg:grid-cols-2">
         <div className="card overflow-x-auto p-4">
-          <table className="w-full text-left">
+          <table className="h-full w-full text-left">
             <caption className="text-left font-semibold">
               {t('nbp.tableCaption', { city: city.name })}
             </caption>
@@ -242,7 +242,7 @@ function NbpSection({ city }: { city: PlCity }) {
           </table>
         </div>
         <div className="card p-4">
-          <h3 className="font-display text-lg font-bold">{t('nbp.chartTitle')}</h3>
+          <h3 className="font-bold">{t('nbp.chartTitle')}</h3>
           <Chart
             kind="line"
             categories={quarters}
@@ -347,7 +347,7 @@ export default function City({ loaderData }: Route.ComponentProps) {
             </Link>
           </div>
         </div>
-        <Skyline slug={city.slug} className="-mb-[1.5px] h-32 w-full md:h-40" animate />
+        <Skyline slug={city.slug} className="-mb-[2px] h-32 w-full md:h-40" animate />
       </div>
 
       <section aria-labelledby="key-title" className="mt-10">

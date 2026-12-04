@@ -1,5 +1,6 @@
 /*
- * The ranked list under the podium: place, city, a score bar with its number,
+ * The ranked list under the podium, one ruled sheet like a table in a city
+ * yearbook: place, city, a score bar with its number,
  * the criteria the city does best on, and a note when its score rests on only
  * part of the reader's weights. The first fifteen show at once; the rest open
  * on request so the page stays short on a phone.
@@ -21,10 +22,10 @@ export function RankList({ ranked, scope }: { ranked: RankedCity<CompactCity>[];
   const shown = showAll ? ranked : ranked.slice(0, FIRST);
   return (
     <section aria-labelledby="ranking-title" className="mt-6">
-      <h2 id="ranking-title" className="section-title text-2xl font-extrabold">
+      <h2 id="ranking-title" className="text-2xl font-extrabold">
         {t('rank.title', { count: ranked.length })}
       </h2>
-      <ol className="mt-3 space-y-2">
+      <ol className="card mt-3 px-3 sm:px-4">
         {shown.map((entry, index) => {
           const strengths = (Object.entries(entry.parts) as [CriterionKey, number][])
             .filter(([, p]) => p >= 0.75)
@@ -35,15 +36,15 @@ export function RankList({ ranked, scope }: { ranked: RankedCity<CompactCity>[];
           return (
             <li
               key={entry.city.slug}
-              className="card grid grid-cols-[2.5rem_minmax(0,1fr)] gap-x-3 gap-y-1 p-3 sm:grid-cols-[3rem_minmax(0,1fr)_14rem]"
+              className="rank-row grid grid-cols-[2.5rem_minmax(0,1fr)] gap-x-3 gap-y-1 py-3 sm:grid-cols-[3rem_minmax(0,1fr)_14rem]"
             >
-              <span className="tabular row-span-2 self-center text-center font-display text-2xl font-extrabold">
+              <span className="tabular row-span-2 self-center text-center font-display text-3xl font-semibold text-ink-soft">
                 {index + 1}
               </span>
               <div className="min-w-0 break-words">
                 <Link
                   to={cityPath(lang, slug)}
-                  className="font-display text-lg font-bold underline"
+                  className="font-display text-xl font-semibold underline decoration-1 underline-offset-4"
                 >
                   {entry.city.name}
                 </Link>

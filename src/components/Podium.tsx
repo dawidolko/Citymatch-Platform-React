@@ -15,9 +15,9 @@ import { useLang } from '../lib/use-lang';
 import { Skyline } from './Skyline';
 
 const STEP = [
-  { height: 'sm:h-36', order: 'sm:order-2', fill: 'var(--gold)' },
-  { height: 'sm:h-24', order: 'sm:order-1', fill: 'var(--silver)' },
-  { height: 'sm:h-16', order: 'sm:order-3', fill: 'var(--bronze)' },
+  { height: 'sm:min-h-40', order: 'sm:order-2', fill: 'var(--gold)' },
+  { height: 'sm:min-h-32', order: 'sm:order-1', fill: 'var(--silver)' },
+  { height: 'sm:min-h-24', order: 'sm:order-3', fill: 'var(--bronze)' },
 ];
 
 export function Podium({ ranked }: { ranked: RankedCity<CompactCity>[] }) {
@@ -29,7 +29,7 @@ export function Podium({ ranked }: { ranked: RankedCity<CompactCity>[] }) {
       <h2 id="podium-title" className="text-2xl font-extrabold">
         {t('podium.title')}
       </h2>
-      <ol className="mt-4 grid items-end gap-3 sm:grid-cols-3">
+      <ol className="mt-4 grid items-end gap-3 border-b-2 border-[var(--rule-strong)] sm:grid-cols-3">
         {top.map((entry, index) => {
           const step = STEP[index] ?? STEP[2]!;
           const slug = entry.city.plSlug ?? entry.city.slug;
@@ -42,15 +42,13 @@ export function Podium({ ranked }: { ranked: RankedCity<CompactCity>[] }) {
                 fill="var(--surface)"
               />
               <div
-                className={`flex flex-col items-center justify-start gap-1 rounded-t-2xl border-[1.5px] border-line px-2 py-3 text-center ${step.height}`}
+                className={`flex flex-col items-center justify-start gap-1 rounded-t-md border border-b-0 border-[var(--rule-strong)] px-2 py-3 text-center ${step.height}`}
                 style={{ background: step.fill }}
               >
-                <span className="font-display text-sm font-bold">
-                  {t('podium.place', { place: index + 1 })}
-                </span>
+                <span className="text-sm font-bold">{t('podium.place', { place: index + 1 })}</span>
                 <Link
                   to={cityPath(lang, slug)}
-                  className="font-display text-xl font-extrabold leading-tight underline"
+                  className="font-display text-2xl font-semibold leading-tight underline decoration-1 underline-offset-4"
                 >
                   {entry.city.name}
                 </Link>

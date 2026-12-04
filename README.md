@@ -63,14 +63,14 @@ The home page photograph is "A Warsaw skyline at dusk" by Simon Jowett, released
 
 ## Technology stack
 
-| Area      | Choice                                                                       |
-| --------- | ---------------------------------------------------------------------------- |
-| Framework | React Router 7 (framework mode, prerendered), React 19, TypeScript           |
-| Styling   | Tailwind CSS 4, Bricolage Grotesque and Atkinson Hyperlegible Next (bundled) |
-| Charts    | Apache ECharts                                                               |
-| Data jobs | Node 24 scripts in `scripts/fetch/`, scheduled GitHub Actions                |
-| Tests     | Vitest, Playwright with axe                                                  |
-| Hosting   | GitHub Pages behind quality gates                                            |
+| Area      | Choice                                                              |
+| --------- | ------------------------------------------------------------------- |
+| Framework | React Router 7 (framework mode, prerendered), React 19, TypeScript  |
+| Styling   | Tailwind CSS 4, Newsreader and Atkinson Hyperlegible Next (bundled) |
+| Charts    | Apache ECharts                                                      |
+| Data jobs | Node 24 scripts in `scripts/fetch/`, scheduled GitHub Actions       |
+| Tests     | Vitest, Playwright with axe                                         |
+| Hosting   | GitHub Pages behind quality gates                                   |
 
 ## Accessibility
 

@@ -32,32 +32,36 @@ export default function Support() {
         seed="support-project"
       />
       <div className="mt-8 grid gap-4 sm:grid-cols-2">
-        <section aria-labelledby="sponsors-title" className="card bg-p-pay p-5">
+        <section aria-labelledby="sponsors-title" className="card flex flex-col items-start p-5">
           <h2 id="sponsors-title" className="text-xl font-extrabold">
             GitHub Sponsors
           </h2>
-          <p className="mt-2">{t('support.sponsors')}</p>
-          <a className="btn btn-primary mt-4" href={GITHUB_SPONSORS_URL} rel="noopener noreferrer">
+          <p className="mt-2 mb-4">{t('support.sponsors')}</p>
+          <a
+            className="btn btn-primary mt-auto"
+            href={GITHUB_SPONSORS_URL}
+            rel="noopener noreferrer"
+          >
             {t('support.sponsorsCta')}
           </a>
         </section>
         {PATRONITE_URL ? (
-          <section aria-labelledby="patronite-title" className="card bg-p-housing p-5">
+          <section aria-labelledby="patronite-title" className="card flex flex-col items-start p-5">
             <h2 id="patronite-title" className="text-xl font-extrabold">
               Patronite
             </h2>
-            <p className="mt-2">{t('support.patronite')}</p>
-            <a className="btn btn-primary mt-4" href={PATRONITE_URL} rel="noopener noreferrer">
+            <p className="mt-2 mb-4">{t('support.patronite')}</p>
+            <a className="btn btn-primary mt-auto" href={PATRONITE_URL} rel="noopener noreferrer">
               {t('support.patroniteCta')}
             </a>
           </section>
         ) : null}
-        <section aria-labelledby="other-title" className="card bg-p-air p-5">
+        <section aria-labelledby="other-title" className="card flex flex-col items-start p-5">
           <h2 id="other-title" className="text-xl font-extrabold">
             {t('support.otherTitle')}
           </h2>
-          <p className="mt-2">{t('support.other')}</p>
-          <a className="btn mt-4" href={`${REPO_URL}/issues`} rel="noopener noreferrer">
+          <p className="mt-2 mb-4">{t('support.other')}</p>
+          <a className="btn mt-auto" href={`${REPO_URL}/issues`} rel="noopener noreferrer">
             {t('support.issues')}
           </a>
         </section>

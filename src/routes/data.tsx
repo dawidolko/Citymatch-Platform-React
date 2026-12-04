@@ -99,14 +99,14 @@ export default function Data({ loaderData }: Route.ComponentProps) {
       />
       <div className="mt-8 grid gap-4 md:grid-cols-2">
         {DATASETS.map((d) => (
-          <section key={d.key} aria-labelledby={`src-${d.key}`} className="card p-5">
+          <section key={d.key} aria-labelledby={`src-${d.key}`} className="card flex flex-col p-5">
             <h2 id={`src-${d.key}`} className="text-xl font-extrabold">
               {t(`data.${d.key}.name`)}
             </h2>
             <p className="mt-2">{t(`data.${d.key}.gives`)}</p>
-            <h3 className="mt-3 font-display font-bold">{t('data.measures')}</h3>
+            <h3 className="mt-3 font-sans text-sm font-bold">{t('data.measures')}</h3>
             <p className="text-sm">{t(`data.${d.key}.measures`)}</p>
-            <dl className="mt-3 grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 text-sm">
+            <dl className="mt-3 grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 border-t border-rule pt-3 text-sm">
               <dt className="font-semibold">{t('data.status')}</dt>
               <dd>{status[d.key]}</dd>
               <dt className="font-semibold">{t('data.access')}</dt>
@@ -114,8 +114,8 @@ export default function Data({ loaderData }: Route.ComponentProps) {
               <dt className="font-semibold">{t('data.terms')}</dt>
               <dd>{t(`data.${d.key}.terms`)}</dd>
             </dl>
-            <p className="mt-3 text-sm">
-              <a href={d.url} className="underline">
+            <p className="mt-auto pt-3 text-sm">
+              <a href={d.url} className="inline-flex min-h-6 items-center underline">
                 {t('data.visit', { name: d.publisher })}
               </a>
             </p>

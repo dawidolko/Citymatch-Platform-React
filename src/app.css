@@ -1,33 +1,39 @@
 /*
  * Citymatch design tokens and base styles.
  *
- * The look is a bright planning board: pastel cards, each criterion with its
- * own pastel so a colour always means the same thing, and ink outlines in the
- * same stroke as the line-art skylines instead of drop shadows. Contrast of
- * the text pairs (WCAG 2.2 AA needs 4.5:1, 3:1 for large text and UI parts):
- *   light: ink #172230 on paper #f6f8fb 15.6:1, on white 16.4:1, on the
- *          palest pastel (butter #fbf0be) 14.6:1; ink-soft #46546a on white
- *          7.6:1; accent #0b6b66 on white 6.4:1, white on accent 6.4:1.
- *   dark:  ink #eaf0f5 on paper #142029 14.9:1; ink-soft #b5c2ce on surface
- *          #1b2a35 8.6:1; accent #5fd3c6 on surface 9.2:1, paper on accent 9.9:1.
+ * The look is a civic yearbook: the statistical annual a city hall prints,
+ * read like a good newspaper's data desk. Newsreader sets titles and the big
+ * numbers, Atkinson Hyperlegible Next (made for readability) sets everything
+ * else. White sheets on a cool grey desk, hairline rules instead of boxes and
+ * shadows, one civic teal for action and bars, and a small colour key per
+ * criterion so a colour always means the same thing without painting whole
+ * cards. Corners are 4 px on controls and 8 px on sheets.
+ * Contrast of the text pairs (WCAG 2.2 AA needs 4.5:1, 3:1 for large text
+ * and UI parts):
+ *   light: ink #13212f on paper #f2f4f6 15.4:1, on white 16.6:1; ink-soft
+ *          #4a5767 on white 7.5:1; accent #0b6b66 on white 6.4:1, white on
+ *          accent 6.4:1; control border ink on white 16.6:1.
+ *   dark:  ink #eaf0f5 on paper #121c24 15.6:1; ink-soft #b5c2ce on surface
+ *          #1a2731 8.8:1; accent #5fd3c6 on surface 9.4:1, paper on accent 10:1.
  * Dark values apply when the reader's system asks for them and no explicit
  * light choice was made, or when the theme toggle chose dark.
  */
 
 @import 'tailwindcss';
-@import '@fontsource-variable/bricolage-grotesque';
+@import '@fontsource-variable/newsreader/opsz.css';
 @import '@fontsource-variable/atkinson-hyperlegible-next';
 
 @custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
 
 :root {
   color-scheme: light;
-  --paper: #f6f8fb;
+  --paper: #f2f4f6;
   --surface: #ffffff;
-  --ink: #172230;
-  --ink-soft: #46546a;
-  --line: #172230;
-  --rule: #c9d2dd;
+  --ink: #13212f;
+  --ink-soft: #4a5767;
+  --line: #13212f;
+  --rule: #d3dae1;
+  --rule-strong: #13212f;
   --accent: #0b6b66;
   --accent-ink: #ffffff;
   --focus: #b3261e;
@@ -41,22 +47,30 @@
   --p-size: #f8d7e1;
   --p-jobs: #dde9cc;
   --p-commute: #cfefeb;
-  --gold: #f7d774;
-  --silver: #dfe4ea;
-  --bronze: #f4c3a1;
-  --control-radius: 999px;
+  --gold: #f3d46e;
+  --silver: #dde3e9;
+  --bronze: #efc19f;
+  --control-radius: 4px;
+  --sheet-radius: 8px;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2.5rem;
   --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 6l5 5 5-5' fill='none' stroke='%23172230' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
     color-scheme: dark;
-    --paper: #142029;
-    --surface: #1b2a35;
+    --paper: #121c24;
+    --surface: #1a2731;
     --ink: #eaf0f5;
     --ink-soft: #b5c2ce;
     --line: #d7e1ea;
-    --rule: #3a4f60;
+    --rule: #334656;
+    --rule-strong: #d7e1ea;
     --accent: #5fd3c6;
     --accent-ink: #0d1b22;
     --focus: #ffb4a9;
@@ -79,12 +93,13 @@
 
 :root[data-theme='dark'] {
   color-scheme: dark;
-  --paper: #142029;
-  --surface: #1b2a35;
+  --paper: #121c24;
+  --surface: #1a2731;
   --ink: #eaf0f5;
   --ink-soft: #b5c2ce;
   --line: #d7e1ea;
-  --rule: #3a4f60;
+  --rule: #334656;
+  --rule-strong: #d7e1ea;
   --accent: #5fd3c6;
   --accent-ink: #0d1b22;
   --focus: #ffb4a9;
@@ -105,8 +120,10 @@
 }
 
 @theme {
-  --font-display: 'Bricolage Grotesque Variable', 'Segoe UI', system-ui, sans-serif;
-  --font-sans: 'Atkinson Hyperlegible Next Variable', 'Segoe UI', system-ui, sans-serif;
+  --font-display: 'Newsreader Variable', 'Newsreader Fallback', Georgia, serif;
+  --font-sans:
+    'Atkinson Hyperlegible Next Variable', 'Atkinson Fallback', 'Segoe UI', system-ui, sans-serif;
+  --font-weight-extrabold: 680;
   --color-paper: var(--paper);
   --color-surface: var(--surface);
   --color-ink: var(--ink);
@@ -140,13 +157,21 @@ body {
   min-height: 100vh;
 }
 
-h1,
-h2,
-h3 {
-  font-family: var(--font-display);
-  line-height: 1.12;
-  letter-spacing: -0.01em;
-  text-wrap: balance;
+@layer base {
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-optical-sizing: auto;
+    line-height: 1.1;
+    letter-spacing: -0.012em;
+    text-wrap: balance;
+  }
+}
+
+.font-display {
+  font-optical-sizing: auto;
+  font-variant-numeric: lining-nums;
 }
 
 @layer base {
@@ -168,8 +193,8 @@ h3 {
 
 @layer components {
   .card {
-    border: 1.5px solid var(--line);
-    border-radius: 18px;
+    border: 1px solid var(--rule);
+    border-radius: var(--sheet-radius);
     background: var(--surface);
   }
 }
@@ -195,10 +220,11 @@ h3 {
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
+    justify-content: center;
     min-height: 44px;
     padding: 0.55rem 1.1rem;
-    border-radius: 999px;
-    border: 1.5px solid var(--line);
+    border-radius: var(--control-radius);
+    border: 1px solid var(--line);
     font-weight: 700;
     background: var(--surface);
     color: var(--ink);
@@ -222,7 +248,7 @@ select,
 input[type='search'],
 input[type='text'] {
   min-height: 44px;
-  border: 1.5px solid var(--line);
+  border: 1px solid var(--line);
   border-radius: var(--control-radius);
   background-color: var(--surface);
   color: var(--ink);
@@ -246,7 +272,7 @@ select {
 select:hover,
 input[type='search']:hover,
 input[type='text']:hover {
-  box-shadow: 0 0 0 3px var(--p-commute);
+  box-shadow: 0 0 0 3px var(--bar-track);
 }
 
 select:focus-visible,
@@ -301,9 +327,29 @@ input[type='checkbox'] {
 }
 
 @media (forced-colors: active) {
-  .card {
+  .card,
+  .key {
     border-color: CanvasText;
   }
+}
+
+/* Metric-matched local fallbacks, measured against the web fonts, so the swap does not move the layout. */
+@font-face {
+  font-family: 'Newsreader Fallback';
+  src: local('Georgia'), local('Gelasio');
+  size-adjust: 93.37%;
+  ascent-override: 79.25%;
+  descent-override: 27.85%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Atkinson Fallback';
+  src: local('Arial'), local('ArialMT'), local('Liberation Sans');
+  size-adjust: 99.46%;
+  ascent-override: 98.53%;
+  descent-override: 32.17%;
+  line-gap-override: 0%;
 }
 
 .menu-drawer {
@@ -316,7 +362,7 @@ input[type='checkbox'] {
   max-height: 100dvh;
   padding: 1rem;
   border: 0;
-  border-left: 1.5px solid var(--line);
+  border-left: 1px solid var(--rule);
   background: var(--surface);
   color: var(--ink);
   overflow-y: auto;
@@ -334,8 +380,8 @@ input[type='checkbox'] {
 
 @layer components {
   .btn:hover {
-    background: var(--p-climate);
-    color: #172230;
+    background: var(--bar-track);
+    color: var(--ink);
   }
 
   .btn-primary:hover {
@@ -346,6 +392,22 @@ input[type='checkbox'] {
 
   .btn:active {
     transform: translateY(1px);
+  }
+}
+
+.hero-tiles {
+  grid-auto-flow: row dense;
+}
+
+.hero-tiles > :first-child,
+.hero-tiles > :nth-child(3) {
+  grid-column: 1 / -1;
+}
+
+@media (min-width: 1024px) {
+  .hero-tiles > :first-child,
+  .hero-tiles > :nth-child(3) {
+    grid-column: auto;
   }
 }
 
@@ -369,7 +431,7 @@ input[type='checkbox'] {
   gap: 1.5rem;
   align-items: end;
   padding-bottom: 1.5rem;
-  border-bottom: 1.5px solid var(--line);
+  border-bottom: 2px solid var(--rule-strong);
 }
 
 .page-head-skyline {
@@ -386,45 +448,99 @@ input[type='checkbox'] {
     display: block;
     width: 16rem;
     height: 8rem;
-    margin-bottom: -1.5px;
+    margin-bottom: -2px;
   }
 }
 
 .postmark {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.25rem 0.875rem 0.25rem 0.5rem;
-  border: 1.5px dashed var(--line);
-  border-radius: 999px;
-  background: var(--surface);
-  font-size: 0.875rem;
+  font-size: 0.9375rem;
   font-weight: 700;
+  color: var(--accent);
 }
 
-.postmark::before {
-  content: '';
+:root[data-theme='dark'] .postmark {
+  color: var(--accent);
+}
+
+.key {
+  display: inline-block;
+  flex: none;
   width: 0.75rem;
   height: 0.75rem;
-  border-radius: 999px;
-  border: 1.5px solid var(--line);
-  background: var(--p-climate);
+  border: 1px solid var(--rule-strong);
+  border-radius: 2px;
 }
 
-.section-title {
+.key.bg-p-pay {
+  background: #2f9e6e;
+}
+
+.key.bg-p-housing {
+  background: #e07a3f;
+}
+
+.key.bg-p-air {
+  background: #3b8fd4;
+}
+
+.key.bg-p-age {
+  background: #8a6fd1;
+}
+
+.key.bg-p-climate {
+  background: #e0b21f;
+}
+
+.key.bg-p-size {
+  background: #d4577f;
+}
+
+.key.bg-p-jobs {
+  background: #7aa33a;
+}
+
+.key.bg-p-commute {
+  background: #2ab0a8;
+}
+
+.weight-row + .weight-row {
+  border-top: 1px solid var(--rule);
+}
+
+.ruled > * + * {
+  border-top: 1px solid var(--rule);
+}
+
+.faq-summary {
   display: flex;
   align-items: center;
-  gap: 0.625rem;
+  gap: 0.75rem;
+  min-height: 44px;
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
 }
 
-.section-title::before {
+.faq-summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-summary::after {
   content: '';
   flex: none;
-  width: 0.875rem;
-  height: 0.875rem;
-  border: 1.5px solid var(--line);
-  border-radius: 3px;
-  background: var(--accent);
+  width: 14px;
+  height: 14px;
+  margin-left: auto;
+  background: var(--chevron) center / 14px no-repeat;
+  transition: transform 0.15s;
+}
+
+details[open] > .faq-summary::after {
+  transform: rotate(180deg);
+}
+
+.rank-row + .rank-row {
+  border-top: 1px solid var(--rule);
 }
 
 .pager {
@@ -462,8 +578,8 @@ input[type='checkbox'] {
 .slot {
   position: relative;
   padding: 1rem;
-  border: 1.5px solid var(--line);
-  border-radius: 18px;
+  border: 1px solid var(--rule);
+  border-radius: var(--sheet-radius);
   background: var(--surface);
 }
 
@@ -473,9 +589,9 @@ input[type='checkbox'] {
   width: 1.75rem;
   height: 1.75rem;
   margin-right: 0.5rem;
-  border: 1.5px solid var(--line);
-  border-radius: 999px;
-  background: var(--p-climate);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--control-radius);
+  background: var(--surface);
   font-family: var(--font-display);
   font-size: 0.875rem;
   font-weight: 800;
@@ -519,6 +635,55 @@ input[type='checkbox'] {
   }
 
   .city-table td::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    color: var(--ink-soft);
+  }
+}
+
+@media (max-width: 639.98px) {
+  .compare-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+
+  .compare-table,
+  .compare-table tbody,
+  .compare-table th,
+  .compare-table td {
+    display: block;
+    min-width: 0;
+  }
+
+  .compare-table tr {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.25rem 1rem;
+    padding: 0.875rem 1rem;
+  }
+
+  .compare-table tbody th {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    padding: 0 0 0.25rem;
+  }
+
+  .compare-cols-3 tr {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .compare-table td {
+    grid-row: 2;
+    padding: 0;
+  }
+
+  .compare-table td::before {
     content: attr(data-label);
     display: block;
     font-size: 0.8125rem;
@@ -571,9 +736,9 @@ input[type='checkbox'] {
 .country-count {
   margin-left: auto;
   padding: 0 0.5rem;
-  border: 1.5px solid var(--line);
-  border-radius: 999px;
-  background: var(--p-air);
+  border: 1px solid var(--rule);
+  border-radius: var(--control-radius);
+  background: var(--paper);
   font-size: 0.8125rem;
   font-weight: 700;
 }

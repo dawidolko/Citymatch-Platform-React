@@ -78,12 +78,7 @@ export default function Cities({ loaderData }: Route.ComponentProps) {
 
   return (
     <>
-      <PageHead
-        eyebrow={t('cities.eyebrow')}
-        title={t('cities.title')}
-        lead={t('cities.lead')}
-        seed="cities-atlas"
-      >
+      <PageHead title={t('cities.title')} lead={t('cities.lead')} seed="cities-atlas">
         <div className="mt-6 max-w-md">
           <label htmlFor="city-filter" className="field-label">
             {t('cities.filter')}
@@ -111,10 +106,10 @@ export default function Cities({ loaderData }: Route.ComponentProps) {
           <p className="card mt-3 bg-p-housing p-4">{t('data.notConnected')}</p>
         ) : null}
         <div className="card mt-3 overflow-x-auto">
-          <table className="city-table w-full min-w-[40rem] text-left">
+          <table className="city-table w-full text-left sm:min-w-[40rem]">
             <caption className="sr-only">{t('cities.plCaption')}</caption>
             <thead>
-              <tr className="border-b-[1.5px] border-line">
+              <tr className="border-b-2 border-[var(--rule-strong)]">
                 <th scope="col" className="p-3">
                   {t('cities.city')}
                 </th>

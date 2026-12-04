@@ -25,8 +25,8 @@ export const HERO_IMAGE = {
 
 function Tile({ label, children, id }: { label: string; children: React.ReactNode; id: string }) {
   return (
-    <section aria-labelledby={id} className="card flex flex-col justify-between gap-2 p-4 text-ink">
-      <h2 id={id} className="text-sm font-bold text-ink-soft">
+    <section aria-labelledby={id} className="card flex flex-col gap-2 p-4 text-ink">
+      <h2 id={id} className="font-sans text-sm font-bold text-ink-soft">
         {label}
       </h2>
       {children}
@@ -76,12 +76,10 @@ export function Hero({ summary }: { summary: HeroSummary }) {
       </picture>
       <div className="hero-scrim absolute inset-0 -z-10" />
       <div className="mx-auto w-full max-w-6xl px-4 pb-8 pt-10 text-white sm:px-6 sm:pt-14">
-        <p className="inline-block rounded-full border-[1.5px] border-white/70 bg-[#0b1218] px-3 py-1 text-sm font-bold">
-          {t('hero.eyebrow')}
-        </p>
+        <p className="text-base font-bold text-[#9ff0e5]">{t('hero.eyebrow')}</p>
         <h1
           id="hero-title"
-          className="mt-4 max-w-3xl text-4xl font-extrabold sm:text-5xl lg:text-6xl"
+          className="mt-3 max-w-3xl text-5xl font-semibold sm:text-6xl lg:text-7xl"
         >
           {t('home.title')}
         </h1>
@@ -94,11 +92,14 @@ export function Hero({ summary }: { summary: HeroSummary }) {
             {t('hero.cta2')}
           </Link>
         </div>
-        <div className="mt-8 grid grid-cols-[minmax(0,1fr)] gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="hero-tiles mt-8 grid grid-cols-2 gap-3 lg:grid-cols-4">
           {top ? (
             <Tile id="tile-best" label={t('hero.tile.best')}>
-              <p className="font-display text-2xl font-extrabold leading-tight">
-                <Link to={cityPath(lang, top.plSlug ?? top.slug)} className="underline">
+              <p className="mt-auto font-display text-3xl font-semibold leading-tight">
+                <Link
+                  to={cityPath(lang, top.plSlug ?? top.slug)}
+                  className="underline decoration-1 underline-offset-4"
+                >
                   {top.name}
                 </Link>
               </p>
@@ -127,23 +128,24 @@ export function Hero({ summary }: { summary: HeroSummary }) {
             </Tile>
           )}
           <Tile id="tile-cities" label={t('hero.tile.cities')}>
-            <p className="tabular font-display text-4xl font-extrabold">
+            <p className="tabular mt-auto font-display text-5xl font-semibold">
               {formatNumber(lang, summary.count)}
             </p>
             <p className="text-sm text-ink-soft">
-              {t('hero.tile.countries', { count: summary.countries })} ·{' '}
-              {t(`hero.live.scope.${summary.scope}`)}
+              {summary.scope === 'pl'
+                ? t('hero.tile.scope.pl')
+                : t('hero.tile.scope.eu', { count: formatNumber(lang, summary.countries) })}
             </p>
           </Tile>
           <Tile id="tile-asof" label={t('hero.tile.asof')}>
-            <p className="font-display text-2xl font-extrabold leading-tight">
+            <p className="mt-auto font-display text-3xl font-semibold leading-tight">
               {formatDate(lang, summary.asOf)}
             </p>
             <p className="text-sm text-ink-soft">{t(sourceKey)}</p>
             <Freshness iso={summary.asOf} />
           </Tile>
           <Tile id="tile-sources" label={t('hero.tile.sources')}>
-            <p className="tabular font-display text-4xl font-extrabold">
+            <p className="tabular mt-auto font-display text-5xl font-semibold">
               {t('hero.tile.sourcesOf', { ok: summary.sourcesOk, all: 4 })}
             </p>
             <p className="text-sm text-ink-soft">{t('hero.tile.sourcesList')}</p>

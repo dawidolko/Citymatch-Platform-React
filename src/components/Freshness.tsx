@@ -20,7 +20,10 @@ export function Freshness({ iso }: { iso: string | null | undefined }) {
   useEffect(() => setStale(isStale(iso, Date.now())), [iso]);
   if (!stale) return null;
   return (
-    <p role="note" className="mt-3 rounded-xl border-[1.5px] border-line bg-p-housing p-3 text-sm">
+    <p
+      role="note"
+      className="mt-3 rounded-md border border-[var(--rule-strong)] bg-p-housing p-3 text-sm"
+    >
       {t('stale.label', { days: STALE_AFTER_DAYS })}
     </p>
   );

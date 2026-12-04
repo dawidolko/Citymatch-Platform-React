@@ -68,8 +68,8 @@ export function MobileMenu() {
                   to={PAGES[key as keyof typeof PAGES][lang]}
                   end
                   className={({ isActive }) =>
-                    `flex min-h-12 items-center rounded-xl px-3 text-lg font-semibold no-underline ${
-                      isActive ? 'bg-p-climate outline-[1.5px] outline-line outline' : ''
+                    `flex min-h-12 items-center rounded-md px-3 text-lg font-semibold no-underline ${
+                      isActive ? 'bg-paper shadow-[inset_3px_0_0_var(--accent)]' : ''
                     }`
                   }
                 >
@@ -79,9 +79,9 @@ export function MobileMenu() {
             ))}
           </ul>
         </nav>
-        <p className="mt-4 border-t-[1.5px] border-rule pt-4">
+        <p className="mt-4 border-t border-rule pt-4">
           <a
-            className="flex min-h-12 items-center rounded-xl px-3 text-lg font-semibold"
+            className="flex min-h-12 items-center rounded-md px-3 text-lg font-semibold"
             href={counterpartPath(pathname, search, other)}
             hrefLang={other}
             lang={other}
