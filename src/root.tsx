@@ -14,8 +14,8 @@ import {
   useLocation,
   type LinksFunction,
 } from 'react-router';
-import bricolageLatin from '@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-wght-normal.woff2?url';
-import bricolageExt from '@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-ext-wght-normal.woff2?url';
+import newsreaderLatin from '@fontsource-variable/newsreader/files/newsreader-latin-opsz-normal.woff2?url';
+import newsreaderExt from '@fontsource-variable/newsreader/files/newsreader-latin-ext-opsz-normal.woff2?url';
 import atkinsonLatin from '@fontsource-variable/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-wght-normal.woff2?url';
 import atkinsonExt from '@fontsource-variable/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-ext-wght-normal.woff2?url';
 import './app.css';
@@ -37,8 +37,8 @@ const preloadFont = (href: string) => ({
 });
 
 export const links: LinksFunction = () => [
-  preloadFont(bricolageLatin),
-  preloadFont(bricolageExt),
+  preloadFont(newsreaderLatin),
+  preloadFont(newsreaderExt),
   preloadFont(atkinsonLatin),
   preloadFont(atkinsonExt),
   { rel: 'icon', href: '/favicon.ico', sizes: '48x48' },
