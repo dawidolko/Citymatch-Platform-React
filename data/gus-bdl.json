@@ -2,7 +2,7 @@
  "source": "Główny Urząd Statystyczny, Bank Danych Lokalnych",
  "sourceUrl": "https://bdl.stat.gov.pl/",
  "licence": "GUS open data, attribution required",
- "fetchedAt": "2026-12-02T17:49:57.116Z",
+ "fetchedAt": "2026-12-04T14:03:22.681Z",
  "variables": {
   "wage": {
    "id": 64428,

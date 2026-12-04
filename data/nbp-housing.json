@@ -4,7 +4,7 @@
  "fileUrl": "https://static.nbp.pl/dane/rynek-nieruchomosci/ceny_mieszkan.xlsx",
  "licence": "NBP public data, attribution required",
  "unit": "PLN per m², VAT included, quarterly mean",
- "fetchedAt": "2026-12-03T14:23:42.846Z",
+ "fetchedAt": "2026-12-04T14:03:33.462Z",
  "publishedAt": "2026-11-10T13:00:49.000Z",
  "latestQuarter": "2026-Q3",
  "cities": {
