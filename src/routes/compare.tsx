@@ -10,6 +10,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router';
 import { PageHead } from '../components/PageHead';
+import { pageTrail } from '../lib/breadcrumbs';
 import { Skyline } from '../components/Skyline';
 import { SourceNote } from '../components/SourceNote';
 import { pastelClass } from '../components/WeightPanel';
@@ -114,6 +115,7 @@ export default function Compare({ loaderData }: Route.ComponentProps) {
   return (
     <>
       <PageHead
+        trail={pageTrail(lang, 'compare')}
         eyebrow={t('compare.eyebrow')}
         title={t('compare.title')}
         lead={t('compare.lead')}

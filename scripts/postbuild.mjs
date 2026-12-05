@@ -6,10 +6,14 @@
  * Policy and Referrer-Policy meta tags (GitHub Pages sends no headers) with a
  * hash for each inline script, and fails the build when a
  * file the live site cannot work without is missing (CNAME, .nojekyll, the two
- * home pages, the European city list).
+ * home pages, the European city list). The SPA fallback file gets a noindex
+ * tag, and a sitemap lastmod is the data snapshot date for pages that show
+ * city numbers and the last content commit for the rest.
  */
 
+import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
+import { insertAfter } from './lib/inject.mjs';
 import { NEW_CITY_PREFIX, OLD_CITY_PREFIX, STATIC_REDIRECTS } from './redirects.mjs';
 import {
   copyFileSync,
@@ -87,7 +91,7 @@ const policyFor = (html) => {
 const secure = (file) => {
   const html = readFileSync(file, 'utf8');
   const tags = `<meta http-equiv="Content-Security-Policy" content="${policyFor(html)}"/><meta name="referrer" content="strict-origin-when-cross-origin"/>`;
-  writeFileSync(file, html.replace(/(<meta name="viewport"[^>]*>)/, `$1${tags}`));
+  writeFileSync(file, insertAfter(html, /<meta name="viewport"[^>]*>/, tags));
 };
 
 const required = [
@@ -111,6 +115,28 @@ for (const file of htmlFiles(OUT)) secure(file);
 copyFileSync(join(OUT, '404', 'index.html'), join(OUT, '404.html'));
 
 const today = new Date().toISOString().slice(0, 10);
+const dataDate =
+  JSON.parse(readFileSync('data/cities.json', 'utf8')).generatedAt?.slice(0, 10) ?? today;
+const contentDate = (() => {
+  try {
+    const date = execFileSync('git', ['log', '-1', '--format=%cs', '--', 'lang', 'src'], {
+      encoding: 'utf8',
+    }).trim();
+    return /^\d{4}-\d{2}-\d{2}$/.test(date) ? date : today;
+  } catch {
+    return today;
+  }
+})();
+const STATIC_PAGES = /^(\/en)?\/(support|accessibility)\/$/;
+const lastmod = (path) => (STATIC_PAGES.test(path) ? contentDate : dataDate);
+
+const fallback = join(OUT, '__spa-fallback.html');
+if (existsSync(fallback)) {
+  const html = readFileSync(fallback, 'utf8');
+  if (!html.includes('name="robots"')) {
+    writeFileSync(fallback, insertAfter(html, '<head>', '<meta name="robots" content="noindex"/>'));
+  }
+}
 const entries = pagesIn(OUT)
   .map(toUrlPath)
   .filter((path) => path !== '/404/')
@@ -124,7 +150,7 @@ const entries = pagesIn(OUT)
           `    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${pair.pl}"/>`,
         ].join('\n')
       : '';
-    return `  <url>\n    <loc>${SITE}${path}</loc>\n    <lastmod>${today}</lastmod>\n${links}\n  </url>`;
+    return `  <url>\n    <loc>${SITE}${path}</loc>\n    <lastmod>${lastmod(path)}</lastmod>\n${links}\n  </url>`;
   });
 
 writeFileSync(

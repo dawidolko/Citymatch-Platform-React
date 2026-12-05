@@ -7,10 +7,12 @@
 import { SourceNote } from '../components/SourceNote';
 import { loadCities, loadCredits } from '../lib/data.server';
 import { formatDate, formatQuarter } from '../lib/format';
+import { JsonLd } from '../components/JsonLd';
 import { PageHead } from '../components/PageHead';
+import { pageTrail } from '../lib/breadcrumbs';
 import { translator } from '../lib/i18n';
 import { absolute, seo } from '../lib/seo';
-import { langFromPath, PAGES } from '../lib/site';
+import { langFromPath, PAGES, type Lang } from '../lib/site';
 import { useLang } from '../lib/use-lang';
 import type { Route } from './+types/data';
 
@@ -56,8 +58,14 @@ export const meta: Route.MetaFunction = ({ location }) => {
     title: t('data.meta.title'),
     description: t('data.meta.description'),
     paths: PAGES.data,
-    jsonLd: DATASETS.map((d) => ({
-      '@context': 'https://schema.org',
+  });
+};
+
+const datasetsJsonLd = (lang: Lang) => {
+  const t = translator(lang);
+  return {
+    '@context': 'https://schema.org',
+    '@graph': DATASETS.map((d) => ({
       '@type': 'Dataset',
       name: t(`data.${d.key}.name`),
       description: t(`data.${d.key}.gives`),
@@ -66,7 +74,7 @@ export const meta: Route.MetaFunction = ({ location }) => {
       creator: { '@type': 'Organization', name: d.publisher },
       inLanguage: lang === 'pl' ? 'pl-PL' : 'en-GB',
     })),
-  });
+  };
 };
 
 export default function Data({ loaderData }: Route.ComponentProps) {
@@ -91,7 +99,9 @@ export default function Data({ loaderData }: Route.ComponentProps) {
   };
   return (
     <>
+      <JsonLd data={datasetsJsonLd(lang)} />
       <PageHead
+        trail={pageTrail(lang, 'data')}
         eyebrow={t('data.eyebrow')}
         title={t('data.title')}
         lead={t('data.lead')}

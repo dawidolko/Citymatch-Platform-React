@@ -1,33 +1,37 @@
 /*
  * Head tags for every page: title, description, canonical, hreflang pairs,
- * Open Graph and Twitter cards, and JSON-LD.
+ * Open Graph and Twitter cards.
  *
  * Each route passes its key, its two language paths and its own text; this
- * builds the React Router meta descriptors so no page can forget a tag.
+ * builds the React Router meta descriptors so no page can forget a tag. JSON-LD
+ * is rendered by the pages with the JsonLd component, which escapes it through
+ * serializeJsonLd; the builders for it live here. `fitText` picks the longest
+ * wording that still fits a search snippet.
  */
 
 import type { MetaDescriptor } from 'react-router';
-import { SITE_URL, type Lang } from './site';
+import { translator } from './i18n';
+import type { Crumb } from './breadcrumbs';
+import { AUTHOR_URL, REPO_URL, SITE_URL, type Lang } from './site';
 
 export type SeoInput = {
   lang: Lang;
   title: string;
   description: string;
   paths: Record<Lang, string>;
-  jsonLd?: Record<string, unknown>[];
   noindex?: boolean;
 };
 
 export const absolute = (path: string) => `${SITE_URL}${path}`;
 
-export const seo = ({
-  lang,
-  title,
-  description,
-  paths,
-  jsonLd = [],
-  noindex,
-}: SeoInput): MetaDescriptor[] => {
+export const TITLE_MAX = 60;
+export const DESCRIPTION_MAX = 160;
+export const TITLE_SUFFIX = ' | Citymatch';
+
+export const fitText = (options: string[], max: number, reserved = 0) =>
+  options.find((text) => text.length + reserved <= max) ?? options.at(-1) ?? '';
+
+export const seo = ({ lang, title, description, paths, noindex }: SeoInput): MetaDescriptor[] => {
   const url = absolute(paths[lang]);
   const image = absolute('/og-default.png');
   return [
@@ -56,19 +60,68 @@ export const seo = ({
     { name: 'twitter:title', content: title },
     { name: 'twitter:description', content: description },
     { name: 'twitter:image', content: image },
-    ...jsonLd.map((data) => ({ 'script:ld+json': data })),
   ];
 };
 
-export const websiteJsonLd = (lang: Lang) => ({
+export const FAQ_ITEMS = [1, 2, 3, 4];
+
+const PERSON_ID = `${AUTHOR_URL}/#person`;
+
+export const homeJsonLd = (lang: Lang) => {
+  const t = translator(lang);
+  const url = absolute(lang === 'pl' ? '/' : '/en/');
+  const inLanguage = lang === 'pl' ? 'pl-PL' : 'en-GB';
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'WebSite',
+        name: 'Citymatch',
+        url,
+        inLanguage,
+        description: t('home.meta.description'),
+        publisher: { '@id': PERSON_ID },
+      },
+      {
+        '@type': 'Person',
+        '@id': PERSON_ID,
+        name: 'Dawid Olko',
+        url: AUTHOR_URL,
+        jobTitle: 'Fullstack / AI Developer',
+        sameAs: ['https://github.com/dawidolko'],
+      },
+      {
+        '@type': 'WebApplication',
+        name: 'Citymatch',
+        url,
+        inLanguage,
+        applicationCategory: 'ReferenceApplication',
+        operatingSystem: 'Any',
+        isAccessibleForFree: true,
+        offers: { '@type': 'Offer', price: '0', priceCurrency: 'PLN' },
+        author: { '@id': PERSON_ID },
+        codeRepository: REPO_URL,
+      },
+      {
+        '@type': 'FAQPage',
+        inLanguage,
+        mainEntity: FAQ_ITEMS.map((n) => ({
+          '@type': 'Question',
+          name: t(`faq.${n}.q`),
+          acceptedAnswer: { '@type': 'Answer', text: t(`faq.${n}.a`) },
+        })),
+      },
+    ],
+  };
+};
+
+export const breadcrumbData = (trail: Crumb[]) => ({
   '@context': 'https://schema.org',
-  '@type': 'WebApplication',
-  name: 'Citymatch',
-  url: absolute(lang === 'pl' ? '/' : '/en/'),
-  inLanguage: lang === 'pl' ? 'pl-PL' : 'en-GB',
-  applicationCategory: 'ReferenceApplication',
-  operatingSystem: 'Any',
-  isAccessibleForFree: true,
-  offers: { '@type': 'Offer', price: '0', priceCurrency: 'PLN' },
-  author: { '@type': 'Person', name: 'Dawid Olko', url: 'https://dawidolko.pl' },
+  '@type': 'BreadcrumbList',
+  itemListElement: trail.map((crumb, index) => ({
+    '@type': 'ListItem',
+    position: index + 1,
+    name: crumb.name,
+    item: absolute(crumb.path),
+  })),
 });

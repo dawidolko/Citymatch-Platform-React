@@ -7,7 +7,7 @@
 import { useMemo, useState } from 'react';
 import { compactPl, heroSummary, loadCities } from '../lib/data.server';
 import { rankCities } from '../lib/ranking';
-import { seo, websiteJsonLd } from '../lib/seo';
+import { homeJsonLd, seo } from '../lib/seo';
 import { langFromPath, PAGES } from '../lib/site';
 import { translator } from '../lib/i18n';
 import { useEurope } from '../lib/use-europe';
@@ -17,6 +17,7 @@ import type { Scope } from '../lib/types';
 import { Freshness } from '../components/Freshness';
 import { Hero, HERO_IMAGE } from '../components/Hero';
 import { HomeSections } from '../components/HomeSections';
+import { JsonLd } from '../components/JsonLd';
 import { Podium } from '../components/Podium';
 import { RankList } from '../components/RankList';
 import { SourceNote } from '../components/SourceNote';
@@ -48,12 +49,11 @@ export const meta: Route.MetaFunction = ({ location }) => {
     title: t('home.meta.title'),
     description: t('home.meta.description'),
     paths: PAGES.home,
-    jsonLd: [websiteJsonLd(lang)],
   });
 };
 
 export default function Home({ loaderData }: Route.ComponentProps) {
-  const { t } = useLang();
+  const { lang, t } = useLang();
   const { state, update, setWeight, reset } = useRankingState(loaderData.hero.scope);
   const europe = useEurope(state.scope === 'eu');
   const [copied, setCopied] = useState<'idle' | 'done' | 'failed'>('idle');
@@ -76,6 +76,7 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 
   return (
     <>
+      <JsonLd data={homeJsonLd(lang)} />
       <Hero summary={loaderData.hero} />
 
       <div className="mx-auto w-full max-w-6xl px-4 pb-16 pt-10 sm:px-6">

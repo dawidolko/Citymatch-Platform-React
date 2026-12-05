@@ -7,6 +7,7 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router';
 import { PageHead } from '../components/PageHead';
+import { pageTrail } from '../lib/breadcrumbs';
 import { SourceNote } from '../components/SourceNote';
 import { loadCities } from '../lib/data.server';
 import { countryName } from '../lib/format';
@@ -78,7 +79,12 @@ export default function Cities({ loaderData }: Route.ComponentProps) {
 
   return (
     <>
-      <PageHead title={t('cities.title')} lead={t('cities.lead')} seed="cities-atlas">
+      <PageHead
+        trail={pageTrail(lang, 'cities')}
+        title={t('cities.title')}
+        lead={t('cities.lead')}
+        seed="cities-atlas"
+      >
         <div className="mt-6 max-w-md">
           <label htmlFor="city-filter" className="field-label">
             {t('cities.filter')}

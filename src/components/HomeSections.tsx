@@ -7,6 +7,7 @@
 
 import { Link, useRouteLoaderData } from 'react-router';
 import { formatDate } from '../lib/format';
+import { FAQ_ITEMS } from '../lib/seo';
 import { GITHUB_SPONSORS_URL, PAGES, PATRONITE_URL } from '../lib/site';
 import type { SourceMeta } from '../lib/types';
 import { useLang } from '../lib/use-lang';
@@ -105,7 +106,7 @@ export function HomeSections() {
 
       <Band id="faq-title" title={t('faq.title')} alt>
         <div className="ruled card mt-6 max-w-3xl px-4">
-          {[1, 2, 3, 4].map((n) => (
+          {FAQ_ITEMS.map((n) => (
             <details key={n} className="py-3">
               <summary className="faq-summary">{t(`faq.${n}.q`)}</summary>
               <p className="mt-2 text-ink-soft">{t(`faq.${n}.a`)}</p>
