@@ -14,10 +14,12 @@ import { Chart } from '../components/Chart';
 import { SourceNote } from '../components/SourceNote';
 import { loadCities } from '../lib/data.server';
 import { formatNumber, formatQuarter } from '../lib/format';
+import { JsonLd } from '../components/JsonLd';
 import { PageHead } from '../components/PageHead';
+import { pageTrail } from '../lib/breadcrumbs';
 import { translator } from '../lib/i18n';
-import { seo } from '../lib/seo';
-import { cityPath, langFromPath, PAGES } from '../lib/site';
+import { absolute, seo } from '../lib/seo';
+import { cityPath, langFromPath, PAGES, type Lang } from '../lib/site';
 import { useLang } from '../lib/use-lang';
 import { squareMetres } from '../lib/values';
 import type { Route } from './+types/sqm';
@@ -72,19 +74,22 @@ export const meta: Route.MetaFunction = ({ location }) => {
     title: t('sqm.meta.title'),
     description: t('sqm.meta.description'),
     paths: PAGES.sqm,
-    jsonLd: [
-      {
-        '@context': 'https://schema.org',
-        '@type': 'Dataset',
-        name: t('sqm.title'),
-        description: t('sqm.meta.description'),
-        creator: { '@type': 'Organization', name: 'Główny Urząd Statystyczny' },
-        isBasedOn: 'https://bdl.stat.gov.pl/',
-        license: 'https://stat.gov.pl/copyright',
-        spatialCoverage: 'Poland',
-      },
-    ],
   });
+};
+
+const sqmJsonLd = (lang: Lang) => {
+  const t = translator(lang);
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name: t('sqm.title'),
+    description: t('sqm.meta.description'),
+    url: absolute(PAGES.sqm[lang]),
+    creator: { '@type': 'Organization', name: 'Główny Urząd Statystyczny' },
+    isBasedOn: 'https://bdl.stat.gov.pl/',
+    license: 'https://stat.gov.pl/copyright',
+    spatialCoverage: 'Poland',
+  };
 };
 
 export default function SquareMetres({ loaderData }: Route.ComponentProps) {
@@ -94,7 +99,13 @@ export default function SquareMetres({ loaderData }: Route.ComponentProps) {
   const bottom = gus.at(-1);
   return (
     <>
-      <PageHead title={t('sqm.title')} lead={t('sqm.lead')} seed="square-metres" />
+      <JsonLd data={sqmJsonLd(lang)} />
+      <PageHead
+        trail={pageTrail(lang, 'sqm')}
+        title={t('sqm.title')}
+        lead={t('sqm.lead')}
+        seed="square-metres"
+      />
       {gus.length === 0 ? (
         <p className="card mt-6 bg-p-housing p-4">{t('data.notConnected')}</p>
       ) : (

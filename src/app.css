@@ -438,6 +438,30 @@ input[type='checkbox'] {
   display: none;
 }
 
+.crumbs {
+  margin-bottom: 1rem;
+  font-size: 0.9375rem;
+  color: var(--ink-soft);
+}
+
+.crumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.crumbs li + li::before {
+  content: '/';
+  margin-right: 0.5rem;
+}
+
+.crumbs a {
+  color: inherit;
+}
+
 @media (min-width: 768px) {
   .page-head {
     grid-template-columns: minmax(0, 1fr) 16rem;

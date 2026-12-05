@@ -4,6 +4,7 @@
  */
 
 import { PageHead } from '../components/PageHead';
+import { pageTrail } from '../lib/breadcrumbs';
 import { translator } from '../lib/i18n';
 import { seo } from '../lib/seo';
 import { GITHUB_SPONSORS_URL, langFromPath, PAGES, PATRONITE_URL, REPO_URL } from '../lib/site';
@@ -22,10 +23,11 @@ export const meta: Route.MetaFunction = ({ location }) => {
 };
 
 export default function Support() {
-  const { t } = useLang();
+  const { lang, t } = useLang();
   return (
     <div className="max-w-3xl">
       <PageHead
+        trail={pageTrail(lang, 'support')}
         eyebrow={t('support.eyebrow')}
         title={t('support.title')}
         lead={t('support.lead')}

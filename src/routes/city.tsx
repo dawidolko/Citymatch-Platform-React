@@ -8,17 +8,20 @@
  */
 
 import { data, Link } from 'react-router';
+import { Breadcrumbs } from '../components/Breadcrumbs';
 import { Chart } from '../components/Chart';
+import { JsonLd } from '../components/JsonLd';
 import { Skyline } from '../components/Skyline';
 import { SourceNote } from '../components/SourceNote';
 import { StatCard } from '../components/StatCard';
 import { pastelClass } from '../components/WeightPanel';
+import { cityTrail } from '../lib/breadcrumbs';
 import { criteriaFor } from '../lib/criteria';
 import { findCity } from '../lib/data.server';
 import { countryName, formatNumber, formatQuarter } from '../lib/format';
 import { translator } from '../lib/i18n';
-import { absolute, seo } from '../lib/seo';
-import { cityPath, langFromPath, PAGES } from '../lib/site';
+import { absolute, DESCRIPTION_MAX, fitText, seo, TITLE_MAX, TITLE_SUFFIX } from '../lib/seo';
+import { cityPath, langFromPath, PAGES, type Lang } from '../lib/site';
 import type { EuCity, PlCity, Scope, Value } from '../lib/types';
 import { useLang } from '../lib/use-lang';
 import { squareMetres, valueText } from '../lib/values';
@@ -30,6 +33,38 @@ export const loader = ({ params }: Route.LoaderArgs) => {
   return found;
 };
 
+const TITLE_KEYS: Record<Scope, string[]> = {
+  pl: [
+    'city.meta.titlePl',
+    'city.meta.titlePl2',
+    'city.meta.titlePl3',
+    'city.meta.titlePl4',
+    'city.meta.titlePl5',
+  ],
+  eu: [
+    'city.meta.titleEu',
+    'city.meta.titleEu2',
+    'city.meta.titleEu3',
+    'city.meta.titleEu4',
+    'city.meta.titleEu5',
+  ],
+};
+const DESCRIPTION_KEYS: Record<Scope, string[]> = {
+  pl: ['city.meta.descriptionPl', 'city.meta.descriptionPl2'],
+  eu: ['city.meta.descriptionEu', 'city.meta.descriptionEu2', 'city.meta.descriptionEu3'],
+};
+
+const placeData = (lang: Lang, kind: Scope, city: PlCity | EuCity) => ({
+  '@context': 'https://schema.org',
+  '@type': 'Place',
+  name: city.name,
+  address: {
+    '@type': 'PostalAddress',
+    addressCountry: kind === 'pl' ? 'PL' : (city as EuCity).country,
+  },
+  url: absolute(cityPath(lang, city.slug)),
+});
+
 export const meta: Route.MetaFunction = ({ location, loaderData }) => {
   const lang = langFromPath(location.pathname);
   const t = translator(lang);
@@ -38,26 +73,21 @@ export const meta: Route.MetaFunction = ({ location, loaderData }) => {
   const slug = city.slug;
   const country =
     kind === 'pl' ? countryName(lang, 'PL') : countryName(lang, (city as EuCity).country);
+  const vars = { city: city.name, country };
+  const titles = TITLE_KEYS[kind].map((key) => t(key, vars));
+  const branded = fitText(titles, TITLE_MAX, TITLE_SUFFIX.length);
+  const title =
+    branded.length + TITLE_SUFFIX.length <= TITLE_MAX
+      ? `${branded}${TITLE_SUFFIX}`
+      : fitText([...titles, city.name], TITLE_MAX);
   return seo({
     lang,
-    title: t('city.meta.title', { city: city.name }),
-    description: t(kind === 'pl' ? 'city.meta.descriptionPl' : 'city.meta.descriptionEu', {
-      city: city.name,
-      country,
-    }),
+    title,
+    description: fitText(
+      DESCRIPTION_KEYS[kind].map((key) => t(key, vars)),
+      DESCRIPTION_MAX,
+    ),
     paths: { pl: cityPath('pl', slug), en: cityPath('en', slug) },
-    jsonLd: [
-      {
-        '@context': 'https://schema.org',
-        '@type': 'Place',
-        name: city.name,
-        address: {
-          '@type': 'PostalAddress',
-          addressCountry: kind === 'pl' ? 'PL' : (city as EuCity).country,
-        },
-        url: absolute(cityPath(lang, slug)),
-      },
-    ],
   });
 };
 
@@ -331,6 +361,8 @@ export default function City({ loaderData }: Route.ComponentProps) {
   const country = kind === 'pl' ? 'PL' : (city as EuCity).country;
   return (
     <article>
+      <Breadcrumbs trail={cityTrail(lang, city)} />
+      <JsonLd data={placeData(lang, kind, city)} />
       <div className="page-head city-head">
         <div className="min-w-0 pb-6 md:pb-8">
           <p className="postmark">{countryName(lang, country)}</p>
