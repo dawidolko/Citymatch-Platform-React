@@ -1,23 +1,21 @@
 /*
  * Site footer: where the numbers come from and when they were last fetched,
- * the support links (GitHub Sponsors always, Patronite only once its URL is
- * set in PATRONITE_URL), the accessibility statement and the author.
+ * the project links (Patronite only once its URL is set in PATRONITE_URL, the
+ * support page, the accessibility statement, the code and the author), the
+ * support block with GitHub Sponsors and Buy Coffee, and the back-to-top and
+ * install buttons. The install button stays hidden until public/pwa.js marks
+ * the page installable in <html data-pwa>.
  */
 
 import { Link, useLocation, useRouteLoaderData } from 'react-router';
 import { formatDate } from '../lib/format';
-import {
-  AUTHOR_URL,
-  GITHUB_SPONSORS_URL,
-  PAGES,
-  PATRONITE_URL,
-  REPO_URL,
-  type Lang,
-} from '../lib/site';
+import { AUTHOR_URL, PAGES, PATRONITE_URL, REPO_URL, type Lang } from '../lib/site';
 import type { SourceMeta } from '../lib/types';
 import { useLang } from '../lib/use-lang';
 import { counterpartPath } from '../lib/paths';
 import { LogoMark } from './Logo';
+import { SupportIcon } from './SupportIcon';
+import { SupportLinks } from './SupportLinks';
 
 export function Footer() {
   const { lang, t } = useLang();
@@ -26,7 +24,7 @@ export function Footer() {
   const root = useRouteLoaderData('root') as
     { sources: SourceMeta; generatedAt: string } | undefined;
   return (
-    <footer className="border-t-2 border-[var(--rule-strong)] bg-surface">
+    <footer className="site-footer border-t-2 border-[var(--rule-strong)] bg-surface">
       <div className="mx-auto grid w-full max-w-6xl gap-8 px-4 py-10 sm:px-6 md:grid-cols-3">
         <div>
           <p className="flex items-center gap-2 font-display text-lg font-extrabold">
@@ -71,14 +69,8 @@ export function Footer() {
           </p>
         </div>
         <div>
-          <h2 className="font-display text-base font-bold">{t('footer.support')}</h2>
-          <p className="mt-2 text-sm text-ink-soft">{t('footer.supportText')}</p>
+          <h2 className="font-display text-base font-bold">{t('footer.project')}</h2>
           <ul className="mt-2 space-y-1 text-sm">
-            <li>
-              <a href={GITHUB_SPONSORS_URL} rel="noopener noreferrer">
-                GitHub Sponsors
-              </a>
-            </li>
             {PATRONITE_URL ? (
               <li>
                 <a href={PATRONITE_URL} rel="noopener noreferrer">
@@ -106,6 +98,9 @@ export function Footer() {
           </p>
         </div>
       </div>
+      <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
+        <SupportLinks />
+      </div>
       <div className="border-t border-rule">
         <div className="mx-auto flex w-full max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-4 sm:px-6">
           <p className="text-sm text-ink-soft">
@@ -114,23 +109,29 @@ export function Footer() {
               {t('nav.otherLanguage')}
             </a>
           </p>
-          <button
-            type="button"
-            className="btn"
-            onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-          >
-            <svg viewBox="0 0 24 24" className="h-4 w-4" aria-hidden="true" focusable="false">
-              <path
-                d="M12 19V5M5 12l7-7 7 7"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-            </svg>
-            {t('footer.top')}
-          </button>
+          <div className="flex flex-wrap gap-2">
+            <button type="button" className="btn footer-install" data-pwa-install>
+              <SupportIcon name="download" size={16} />
+              {t('footer.install')}
+            </button>
+            <button
+              type="button"
+              className="btn"
+              onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+            >
+              <svg viewBox="0 0 24 24" className="h-4 w-4" aria-hidden="true" focusable="false">
+                <path
+                  d="M12 19V5M5 12l7-7 7 7"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+              {t('footer.top')}
+            </button>
+          </div>
         </div>
       </div>
     </footer>

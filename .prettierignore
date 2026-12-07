@@ -5,6 +5,7 @@ package-lock.json
 data/*.json
 public/data
 public/a11y
+public/support
 docs/screenshots
 docs/readme
 .github/FUNDING.yml

@@ -1,0 +1,24 @@
+{
+  "id": "/",
+  "name": "Citymatch: find the city that fits your life",
+  "short_name": "Citymatch",
+  "description": "Polish and European cities ranked by what matters to you: pay, flat prices, air, age, sunshine and size.",
+  "start_url": "/en/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0b6b66",
+  "theme_color": "#0b6b66",
+  "lang": "en-GB",
+  "dir": "ltr",
+  "categories": ["lifestyle", "utilities", "education"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

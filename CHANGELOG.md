@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+### 2026-12-07: support placements and an installable app
+
+- Footer support block with GitHub Sponsors and Buy Coffee as two equal buttons; the footer column with the support page, accessibility and code links is now called Project. The support page has a Buy Coffee card, and FUNDING.yml lists both links.
+- A heart support pill in the header opens a panel with the two options (hover, focus or click; Escape and a click outside close it). It shows only the heart from 1024 to 1199 px. The menu drawer ends with the same two options.
+- The header no longer wraps onto two lines between 768 and 899 px: the links now fold into the menu drawer below 1024 px instead of 768 px.
+- The shared floating support button sits above the accessibility button; the footer keeps room for both up to 1360 px.
+- Installable app: per-language manifests (manifest.webmanifest replaces site.webmanifest, manifest-en.webmanifest for English pages) with a maskable icon, a hand-written service worker (pages network-first, hashed assets cache-first, works offline for visited pages), an update notice and a footer install button shown only when the browser offers installation.
+
 ### 2026-12-04: civic yearbook
 
 - New identity: the look of a city's statistical yearbook. Newsreader (self-hosted, with optical sizes) sets titles and big numbers, Atkinson Hyperlegible Next the rest; Bricolage Grotesque is gone. Metric-matched local fallbacks stop the font swap from moving the layout.

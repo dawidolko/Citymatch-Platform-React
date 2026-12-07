@@ -9,6 +9,7 @@
 export const SITE_URL = 'https://citymatch.dawidolko.pl';
 export const REPO_URL = 'https://github.com/dawidolko/Citymatch-Platform-React';
 export const GITHUB_SPONSORS_URL = 'https://github.com/sponsors/dawidolko';
+export const BUYCOFFEE_URL = 'https://buycoffee.to/dawidolko';
 export const PATRONITE_URL = '';
 export const AUTHOR_URL = 'https://dawidolko.pl';
 

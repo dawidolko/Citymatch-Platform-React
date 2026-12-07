@@ -766,3 +766,258 @@ details[open] > .faq-summary::after {
   font-size: 0.8125rem;
   font-weight: 700;
 }
+
+/*
+ * Support placements and the installable app: the header pill with its panel,
+ * the support section at the end of the menu drawer, the footer support block
+ * and install button, and the update notice of public/pwa.js. They reuse the
+ * outlined buttons, the hairline rules and the civic teal. The floating
+ * support and accessibility buttons sit in the bottom-right corner, so the
+ * footer keeps room for them up to 1360 px and the notice leaves that corner
+ * free.
+ */
+.nav-support {
+  position: relative;
+}
+
+.support-pill {
+  gap: 0.4rem;
+  padding-inline: 0.75rem;
+  white-space: nowrap;
+}
+
+.support-heart {
+  display: inline-flex;
+  flex: none;
+  color: #c2255c;
+}
+
+:root[data-theme='dark'] .support-heart {
+  color: #ff8fb3;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .support-heart {
+    color: #ff8fb3;
+  }
+}
+
+.support-panel {
+  position: absolute;
+  z-index: 70;
+  top: calc(100% + 0.5rem);
+  right: 0;
+  display: grid;
+  gap: 0.5rem;
+  width: min(20rem, calc(100vw - 2rem));
+  padding: 1rem;
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--accent);
+  border-radius: var(--sheet-radius);
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 10px 28px rgb(10 20 28 / 0.14);
+  animation: support-drop 0.15s ease-out;
+}
+
+.support-panel[hidden] {
+  display: none;
+}
+
+.support-panel-pitch {
+  margin: 0 0 0.25rem;
+  font-weight: 700;
+}
+
+.support-option {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 3.25rem;
+  padding: 0.5rem 0.85rem;
+  border: 1px solid var(--rule);
+  border-radius: var(--control-radius);
+  background: var(--paper);
+  color: var(--ink);
+  text-decoration: none;
+  transition:
+    border-color 0.15s,
+    background 0.15s;
+}
+
+.support-option:hover {
+  border-color: var(--accent);
+  background: var(--bar-track);
+  text-decoration: none;
+}
+
+.support-option svg {
+  flex: none;
+}
+
+.support-option-text {
+  display: grid;
+  gap: 2px;
+  line-height: 1.25;
+}
+
+.support-option-text small {
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+}
+
+.menu-support {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--rule);
+}
+
+.menu-support-title {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 680;
+}
+
+.menu-support .support-option {
+  width: 100%;
+  min-height: 3.5rem;
+}
+
+@keyframes support-drop {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .support-panel {
+    animation: none;
+  }
+}
+
+@media (max-width: 1023.98px) {
+  .nav-support {
+    display: none;
+  }
+}
+
+@media (max-width: 1199.98px) {
+  .support-pill {
+    width: 44px;
+    padding: 0;
+  }
+
+  .support-pill-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+}
+
+.footer-support {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--rule);
+}
+
+.support-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: 0.5rem;
+  width: min(100%, 27rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.support-choice {
+  width: 100%;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.support-choice svg {
+  flex: none;
+}
+
+.site-footer .footer-install {
+  display: none;
+}
+
+html[data-pwa] .site-footer .footer-install {
+  display: inline-flex;
+}
+
+@media (max-width: 1360px) {
+  .site-footer {
+    padding-bottom: 8rem;
+  }
+}
+
+.pwa-toast {
+  position: fixed;
+  z-index: 80;
+  inset-inline: 16px 76px;
+  bottom: 16px;
+  max-width: 32rem;
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 0.75rem 0.75rem 1rem;
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--accent);
+  border-radius: var(--sheet-radius);
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 10px 28px rgb(10 20 28 / 0.14);
+}
+
+.pwa-toast p {
+  flex: 1;
+  margin: 0;
+}
+
+.pwa-toast button {
+  flex: none;
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pwa-toast button:hover {
+  background: var(--bar-track);
+}
+
+.pwa-toast .pwa-toast-action {
+  padding: 0 1rem;
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.pwa-toast .pwa-toast-action:hover {
+  background: var(--accent);
+  filter: brightness(1.08);
+}

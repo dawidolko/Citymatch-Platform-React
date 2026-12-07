@@ -1,7 +1,10 @@
 /*
  * The document shell shared by every page: head tags, the theme script that
  * runs before the first paint, the skip link, header, main landmark and footer,
- * and the shared accessibility panel loaded from /a11y/.
+ * the shared accessibility panel loaded from /a11y/, the shared floating
+ * support button from /support/ and the installable-app helper /pwa.js. Each
+ * page links the web app manifest of its own language, and the link follows
+ * the language on client navigation.
  */
 
 import {
@@ -44,7 +47,6 @@ export const links: LinksFunction = () => [
   { rel: 'icon', href: '/favicon.ico', sizes: '48x48' },
   { rel: 'icon', href: '/favicon.svg', type: 'image/svg+xml' },
   { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' },
-  { rel: 'manifest', href: '/site.webmanifest' },
 ];
 
 export const loader = () => {
@@ -63,6 +65,10 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="theme-color" content="#0b6b66" />
+        <link
+          rel="manifest"
+          href={lang === 'en' ? '/manifest-en.webmanifest' : '/manifest.webmanifest'}
+        />
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
         <Meta />
         <Links />
@@ -83,6 +89,8 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <ScrollRestoration />
         <Scripts />
         <script src="/a11y/a11y-panel.js" data-accent="#0b6b66" data-position="right" defer />
+        <script src="/support/support-button.js" data-position="right" defer />
+        <script src="/pwa.js" defer />
       </body>
     </html>
   );

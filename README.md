@@ -116,7 +116,7 @@ Every push to `main` runs the quality gates (secrets, typecheck, lint, format, u
 
 ## Support
 
-Citymatch is free, without ads and without tracking. If you want to help keep it running, you can support the work through [GitHub Sponsors](https://github.com/sponsors/dawidolko).
+Citymatch is free, without ads and without tracking. If you want to help keep it running, you can support the work through [GitHub Sponsors](https://github.com/sponsors/dawidolko) or [Buy Coffee](https://buycoffee.to/dawidolko).
 
 ## Related projects
 

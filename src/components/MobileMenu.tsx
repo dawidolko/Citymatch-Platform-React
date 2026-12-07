@@ -2,7 +2,8 @@
  * The mobile navigation drawer, built on a modal <dialog>: the browser traps
  * focus inside it, makes the page behind inert and closes it on Escape. It
  * also closes when a link is followed (route change) or the close button is
- * pressed, and gives focus back to the button that opened it.
+ * pressed, and gives focus back to the button that opened it. It ends with
+ * the support section (GitHub Sponsors and Buy Coffee).
  */
 
 import { useEffect, useRef } from 'react';
@@ -10,6 +11,7 @@ import { NavLink, useLocation } from 'react-router';
 import { NAV, PAGES, type Lang } from '../lib/site';
 import { counterpartPath } from '../lib/paths';
 import { useLang } from '../lib/use-lang';
+import { MenuSupport } from './NavSupport';
 
 export function MobileMenu() {
   const { lang, t } = useLang();
@@ -26,7 +28,7 @@ export function MobileMenu() {
   const close = () => dialog.current?.close();
 
   return (
-    <div className="md:hidden">
+    <div className="lg:hidden">
       <button ref={opener} type="button" className="btn px-3" onClick={open} aria-haspopup="dialog">
         <svg viewBox="0 0 24 24" className="h-5 w-5" aria-hidden="true" focusable="false">
           <path
@@ -89,6 +91,7 @@ export function MobileMenu() {
             {t('nav.otherLanguage')}
           </a>
         </p>
+        <MenuSupport />
       </dialog>
     </div>
   );

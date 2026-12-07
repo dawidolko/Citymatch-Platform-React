@@ -17,6 +17,7 @@ export default tseslint.config(
       'node_modules/**',
       'public/data/**',
       'public/a11y/**',
+      'public/support/**',
     ],
   },
   js.configs.recommended,
