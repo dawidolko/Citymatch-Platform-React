@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.1.0 (2026-12-07)
 
 ### 2026-12-07: support placements and an installable app
 

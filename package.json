@@ -1,6 +1,6 @@
 {
   "name": "citymatch",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "Citymatch: set what matters to you and rank Polish and European cities on pay, flat prices, air, age, climate and size, from GUS, Eurostat, NBP and GIOŚ data.",
   "type": "module",
