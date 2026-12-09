@@ -63,7 +63,7 @@ export const seo = ({ lang, title, description, paths, noindex }: SeoInput): Met
   ];
 };
 
-export const FAQ_ITEMS = [1, 2, 3, 4];
+export const FAQ_ITEMS = [1, 2, 3, 4, 5];
 
 const PERSON_ID = `${AUTHOR_URL}/#person`;
 

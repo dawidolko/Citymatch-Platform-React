@@ -3,10 +3,13 @@
  *
  * Polish cities are the 66 cities with county rights from GUS BDL; each is
  * joined by name to its NBP prices, its GIOŚ air statistics and its Eurostat
- * Urban Audit record. European cities are the Urban Audit cities. Every value
- * is stored as [value, year] (or [value, quarter] for NBP), so the site can
- * always show where and when a number comes from. No value is computed here
- * except the GIOŚ town mean, which the air job already averaged.
+ * Urban Audit record, and by unit code to its voivodeship's living costs.
+ * European cities are the Urban Audit cities, with their country's price
+ * level. Every value is stored as [value, year] (or [value, quarter] for
+ * NBP), so the site can always show where and when a number comes from. A
+ * year a source marks as "no data" is null in the snapshot and is skipped
+ * here: it never becomes a zero, and the newest value is the newest real one.
+ * No value is computed here; the GIOŚ town mean comes averaged from its job.
  *
  * It also writes public/data/europe.json, the compact European list that the
  * ranking loads in the browser when the reader switches to Europe.
@@ -15,19 +18,15 @@
 import { mkdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { DATA_DIR, ROOT } from './fetch/lib/common.mjs';
-import { normalise, slugify } from './fetch/lib/names.mjs';
+import { normalise, slugify, withoutPeriod } from './fetch/lib/names.mjs';
+import { fromEntry, history, isReal, latest } from './lib/series.mjs';
 
 const read = (name) => {
   const file = join(DATA_DIR, `${name}.json`);
   return existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : null;
 };
 
-const latest = (series) => {
-  const last = series?.at(-1);
-  return last ? [last.value, last.year] : null;
-};
-
-const fromEu = (entry) => (entry ? [entry.value, entry.year] : null);
+const fromEu = fromEntry;
 
 const ISO = { EL: 'GR', UK: 'GB' };
 
@@ -48,13 +47,17 @@ const giosByName = new Map(
 );
 
 const nbpLatest = (series) => {
-  const last = series?.at(-1);
+  const last = (series ?? []).filter(isReal).at(-1);
   return last ? [last.value, last.quarter] : null;
 };
 
+const priceLevelOf = (country) => fromEu(eurostat?.priceLevel?.countries?.[country]);
+
 const pl = Object.values(gus?.cities ?? {})
+  .map((source) => ({ ...source, name: withoutPeriod(source.name) }))
   .map((city) => {
     const key = normalise(city.name);
+    const region = gus.voivodeships?.[city.voivodeship] ?? null;
     const uaCode = euByName.get(key) ?? null;
     const ua = uaCode ? eurostat.cities[uaCode].values : {};
     const air = giosByName.get(key);
@@ -66,21 +69,25 @@ const pl = Object.values(gus?.cities ?? {})
       values: {
         pay: latest(city.values.wage),
         housing: latest(city.values.housingPrice),
-        air: latest(air?.pm25),
+        air: latest(air?.pm10),
         age: latest(city.values.postWorkingShare),
         climate: fromEu(ua.EN1002V),
         size: latest(city.values.population),
         jobs: latest(city.values.unemployment),
         commute: null,
+        cost: latest(region?.values.spending),
       },
       details: {
         density: latest(city.values.density),
         dwellings: latest(city.values.dwellings),
-        wageHistory: (city.values.wage ?? []).map((v) => [v.value, v.year]),
-        priceHistory: (city.values.housingPrice ?? []).map((v) => [v.value, v.year]),
-        pm10: latest(air?.pm10),
+        wageHistory: history(city.values.wage),
+        priceHistory: history(city.values.housingPrice),
+        pm25: latest(air?.pm25),
         no2: latest(air?.no2),
-        pm25Stations: air?.pm25?.at(-1)?.stations ?? null,
+        airStations: air?.pm10?.at(-1)?.stations ?? null,
+        voivodeship: region?.name ?? null,
+        petrol: latest(region?.values.petrol),
+        busTicket: latest(region?.values.busTicket),
         medianAge: fromEu(ua.DE1073V),
         warmest: fromEu(ua.EN1003V),
         coldest: fromEu(ua.EN1004V),
@@ -118,6 +125,7 @@ const eu = Object.entries(eurostat?.cities ?? {})
         size: fromEu(v.DE1001V),
         jobs: fromEu(v.EC1020I),
         commute: fromEu(v.TT1019V),
+        cost: priceLevelOf(city.country),
       },
       details: {
         warmest: fromEu(v.EN1003V),
@@ -126,7 +134,11 @@ const eu = Object.entries(eurostat?.cities ?? {})
       },
     };
   })
-  .filter((city) => city.values.size && Object.values(city.values).filter(Boolean).length >= 3)
+  .filter(
+    (city) =>
+      city.values.size &&
+      Object.entries(city.values).filter(([key, value]) => key !== 'cost' && value).length >= 3,
+  )
   .sort((a, b) => a.name.localeCompare(b.name, 'en'));
 
 const seen = new Set();
@@ -136,12 +148,18 @@ for (const city of [...pl, ...eu]) {
 }
 
 const sources = {
-  gus: gus ? { fetchedAt: gus.fetchedAt, variables: gus.variables } : null,
+  gus: gus
+    ? {
+        fetchedAt: gus.fetchedAt,
+        variables: gus.variables,
+        voivodeshipVariables: gus.voivodeshipVariables ?? null,
+      }
+    : null,
   eurostat: eurostat ? { fetchedAt: eurostat.fetchedAt, tables: eurostat.tables } : null,
   nbp: nbp
     ? { fetchedAt: nbp.fetchedAt, publishedAt: nbp.publishedAt, latestQuarter: nbp.latestQuarter }
     : null,
-  gios: gios ? { fetchedAt: gios.fetchedAt } : null,
+  gios: gios ? { fetchedAt: gios.fetchedAt, latestYear: gios.latestYear ?? null } : null,
 };
 
 const output = { generatedAt: new Date().toISOString(), sources, pl, eu };
@@ -158,6 +176,7 @@ writeFileSync(
 
 console.log(
   `[cities] ${pl.length} Polish cities (${pl.filter((c) => c.uaCode).length} matched to Urban Audit, ` +
-    `${pl.filter((c) => c.details.nbp).length} with NBP prices, ${pl.filter((c) => c.values.air).length} with GIOŚ PM2.5), ` +
+    `${pl.filter((c) => c.details.nbp).length} with NBP prices, ${pl.filter((c) => c.values.air).length} with GIOŚ PM10, ` +
+    `${pl.filter((c) => c.values.cost).length} with voivodeship costs), ` +
     `${eu.length} European cities`,
 );

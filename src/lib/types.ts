@@ -7,7 +7,7 @@
  */
 
 export type CriterionKey =
-  'pay' | 'housing' | 'air' | 'age' | 'climate' | 'size' | 'jobs' | 'commute';
+  'pay' | 'housing' | 'air' | 'age' | 'climate' | 'size' | 'jobs' | 'commute' | 'cost';
 
 export type Scope = 'pl' | 'eu';
 
@@ -29,9 +29,12 @@ export type PlDetails = {
   dwellings: Value | null;
   wageHistory: Value[];
   priceHistory: Value[];
-  pm10: Value | null;
+  pm25: Value | null;
   no2: Value | null;
-  pm25Stations: number | null;
+  airStations: number | null;
+  voivodeship: string | null;
+  petrol: Value | null;
+  busTicket: Value | null;
   medianAge: Value | null;
   warmest: Value | null;
   coldest: Value | null;
@@ -42,6 +45,12 @@ export type EuDetails = {
   warmest: Value | null;
   coldest: Value | null;
   no2: Value | null;
+};
+
+export type CostDetails = {
+  voivodeship?: string | null;
+  petrol?: Value | null;
+  busTicket?: Value | null;
 };
 
 export type PlCity = {
@@ -68,13 +77,18 @@ export type CompactCity = {
   country: string;
   plSlug: string | null;
   values: CityValues;
+  costs?: CostDetails;
 };
 
 export type SourceMeta = {
-  gus: { fetchedAt: string; variables: Record<string, { id: number; years: number[] }> } | null;
+  gus: {
+    fetchedAt: string;
+    variables: Record<string, { id: number; years: number[] }>;
+    voivodeshipVariables: Record<string, { id: number; years: number[] }> | null;
+  } | null;
   eurostat: { fetchedAt: string; tables: Record<string, { updated: string | null }> } | null;
   nbp: { fetchedAt: string; publishedAt: string | null; latestQuarter: string | null } | null;
-  gios: { fetchedAt: string } | null;
+  gios: { fetchedAt: string; latestYear: Record<string, number> | null } | null;
 };
 
 export type CitiesFile = {

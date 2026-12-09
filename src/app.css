@@ -47,6 +47,7 @@
   --p-size: #f8d7e1;
   --p-jobs: #dde9cc;
   --p-commute: #cfefeb;
+  --p-cost: #efe2cf;
   --gold: #f3d46e;
   --silver: #dde3e9;
   --bronze: #efc19f;
@@ -84,6 +85,7 @@
     --p-size: #44222e;
     --p-jobs: #2c3820;
     --p-commute: #17393a;
+    --p-cost: #3a2f20;
     --gold: #6b5717;
     --silver: #3d4a56;
     --bronze: #6a3f24;
@@ -113,6 +115,7 @@
   --p-size: #44222e;
   --p-jobs: #2c3820;
   --p-commute: #17393a;
+  --p-cost: #3a2f20;
   --gold: #6b5717;
   --silver: #3d4a56;
   --bronze: #6a3f24;
@@ -140,6 +143,7 @@
   --color-p-size: var(--p-size);
   --color-p-jobs: var(--p-jobs);
   --color-p-commute: var(--p-commute);
+  --color-p-cost: var(--p-cost);
 }
 
 html {
@@ -525,6 +529,10 @@ input[type='checkbox'] {
 
 .key.bg-p-commute {
   background: #2ab0a8;
+}
+
+.key.bg-p-cost {
+  background: #a8743a;
 }
 
 .weight-row + .weight-row {

@@ -3,8 +3,9 @@
  *
  * A Polish city shows the GUS, GIOŚ and NBP numbers and, when Eurostat's
  * Urban Audit covers it, its climate and median age. A European city shows its
- * Urban Audit numbers. Prices over time are drawn with ECharts next to a table
- * holding the same values.
+ * Urban Audit numbers. A Polish city also shows its voivodeship's living
+ * costs, labelled as the voivodeship's values. Prices over time are drawn
+ * with ECharts next to a table holding the same values.
  */
 
 import { data, Link } from 'react-router';
@@ -168,11 +169,11 @@ function PolishExtras({ city }: { city: PlCity }) {
             period={d.dwellings?.[1] ?? null}
           />
           <StatCard
-            title={t('extra.pm10.name')}
-            measure={t('extra.pm10.measure')}
-            value={d.pm10 ? `${fmt(lang, d.pm10, 1)} µg/m³` : null}
+            title={t('extra.pm25.name')}
+            measure={t('extra.pm25.measure')}
+            value={d.pm25 ? `${fmt(lang, d.pm25, 1)} µg/m³` : null}
             source="GIOŚ"
-            period={d.pm10?.[1] ?? null}
+            period={d.pm25?.[1] ?? null}
             pastel="bg-p-air"
           />
           <StatCard
@@ -212,8 +213,56 @@ function PolishExtras({ city }: { city: PlCity }) {
         </div>
         {!wage || !price ? <p className="mt-3 text-sm text-ink-soft">{t('sqm.missing')}</p> : null}
       </section>
+      <PolishCosts city={city} />
       {d.nbp ? <NbpSection city={city} /> : null}
     </>
+  );
+}
+
+function PolishCosts({ city }: { city: PlCity }) {
+  const { lang, t } = useLang();
+  const d = city.details;
+  const spending = city.values.cost;
+  return (
+    <section aria-labelledby="costs-title" className="mt-10">
+      <h2 id="costs-title" className="section-title text-2xl font-extrabold">
+        {t('costs.title')}
+      </h2>
+      <p className="mt-1 max-w-prose text-ink-soft">
+        {t('costs.leadPl', { voivodeship: d.voivodeship ?? '' })}
+      </p>
+      <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <StatCard
+          title={t('costs.spending.name')}
+          measure={t('costs.spending.measure')}
+          value={spending ? valueText(t, lang, 'pl', 'cost', spending[0]) : null}
+          source="GUS BDL"
+          period={spending?.[1] ?? null}
+          pastel="bg-p-cost"
+        />
+        <StatCard
+          title={t('costs.petrol.name')}
+          measure={t('costs.petrol.measure')}
+          value={d.petrol ? t('costs.petrol.unit', { value: fmt(lang, d.petrol, 2) ?? '' }) : null}
+          source="GUS BDL"
+          period={d.petrol?.[1] ?? null}
+          pastel="bg-p-cost"
+        />
+        <StatCard
+          title={t('costs.busTicket.name')}
+          measure={t('costs.busTicket.measure')}
+          value={
+            d.busTicket
+              ? t('costs.busTicket.unit', { value: fmt(lang, d.busTicket, 2) ?? '' })
+              : null
+          }
+          source="GUS BDL"
+          period={d.busTicket?.[1] ?? null}
+          pastel="bg-p-cost"
+        />
+      </div>
+      <p className="mt-3 max-w-prose text-sm text-ink-soft">{t('costs.fuelNote')}</p>
+    </section>
   );
 }
 

@@ -1,6 +1,6 @@
 # Citymatch
 
-> Citymatch is a free site, in Polish and English, by Dawid Olko, that ranks cities by what matters to the reader: pay, flat prices, air quality, the age of residents, sunshine, city size, jobs and commuting. Polish cities use data from Statistics Poland (GUS BDL), the National Bank of Poland (NBP) and the Chief Inspectorate of Environmental Protection (GIOŚ); European cities use Eurostat's Urban Audit. Every number is shown with its source and year.
+> Citymatch is a free site, in Polish and English, by Dawid Olko, that ranks cities by what matters to the reader: pay, flat prices, air quality, the age of residents, sunshine, city size, jobs, commuting and living costs. Polish cities use data from Statistics Poland (GUS BDL, living costs per voivodeship), the National Bank of Poland (NBP) and the Chief Inspectorate of Environmental Protection (GIOŚ); European cities use Eurostat's Urban Audit and Eurostat's country price levels. Every number is shown with its source and year.
 
 ## Tools
 

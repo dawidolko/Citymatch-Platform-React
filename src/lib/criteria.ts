@@ -5,6 +5,9 @@
  * GUS average gross wage in Poland and the Eurostat median disposable household
  * income in Europe. The two are never mixed in one ranking: a scope ranks only
  * its own cities on its own measures, and every label names its measure.
+ * Living costs exist only above city level (the voivodeship in Poland, the
+ * country in Europe), so that criterion starts at weight 0 and its labels say
+ * whose value it is.
  */
 
 import type { CriterionKey, Scope } from './types';
@@ -67,6 +70,12 @@ export const CRITERIA: Criterion[] = [
     source: { pl: null, eu: 'eurostat' },
     decimals: { pl: 0, eu: 0 },
   },
+  {
+    key: 'cost',
+    direction: 'lower',
+    source: { pl: 'gus', eu: 'eurostat' },
+    decimals: { pl: 0, eu: 1 },
+  },
 ];
 
 export const CRITERION_KEYS = CRITERIA.map((c) => c.key);
@@ -88,4 +97,5 @@ export const DEFAULT_WEIGHTS: Weights = {
   size: 1,
   jobs: 2,
   commute: 1,
+  cost: 0,
 };

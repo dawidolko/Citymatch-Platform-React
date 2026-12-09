@@ -28,6 +28,7 @@ const PASTEL: Record<CriterionKey, string> = {
   size: 'bg-p-size',
   jobs: 'bg-p-jobs',
   commute: 'bg-p-commute',
+  cost: 'bg-p-cost',
 };
 
 export const pastelClass = (key: CriterionKey) => PASTEL[key];

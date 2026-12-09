@@ -4,6 +4,8 @@
  * Polish cities are compared on the Polish measures. As soon as a European
  * city joins, every city is shown on the Eurostat Urban Audit measures,
  * Polish ones included, so the numbers in one row always mean the same thing.
+ * On the Polish scale, rows with the voivodeship prices of petrol and a city
+ * bus ticket follow the criteria.
  * The chosen cities live in the address (?c=krakow,leipzig-de).
  */
 
@@ -16,11 +18,11 @@ import { SourceNote } from '../components/SourceNote';
 import { pastelClass } from '../components/WeightPanel';
 import { criteriaFor } from '../lib/criteria';
 import { compactPl, loadCities } from '../lib/data.server';
-import { countryName } from '../lib/format';
 import { translator } from '../lib/i18n';
 import { seo } from '../lib/seo';
 import { cityPath, langFromPath, PAGES } from '../lib/site';
-import type { CityValues, CompactCity, Scope } from '../lib/types';
+import { countryName, formatNumber } from '../lib/format';
+import type { CityValues, CompactCity, CostDetails, Scope } from '../lib/types';
 import { useEurope } from '../lib/use-europe';
 import { useLang } from '../lib/use-lang';
 import { valueText } from '../lib/values';
@@ -48,6 +50,18 @@ const QUICK_PICKS = [
   ['krakow', 'praha-cz'],
 ];
 
+type CostRow = { key: 'petrol' | 'busTicket'; decimals: number };
+
+const COST_ROWS: Record<Scope, CostRow[]> = {
+  pl: [
+    { key: 'petrol', decimals: 2 },
+    { key: 'busTicket', decimals: 2 },
+  ],
+  eu: [],
+};
+
+const costOf = (costs: CostDetails | undefined, key: CostRow['key']) => costs?.[key] ?? null;
+
 const EMPTY_VALUES: CityValues = {
   pay: null,
   housing: null,
@@ -57,6 +71,7 @@ const EMPTY_VALUES: CityValues = {
   size: null,
   jobs: null,
   commute: null,
+  cost: null,
 };
 
 export default function Compare({ loaderData }: Route.ComponentProps) {
@@ -103,7 +118,7 @@ export default function Compare({ loaderData }: Route.ComponentProps) {
       if (scope === 'pl') return pl ? { link: slug, city: pl } : null;
       const eu = pl ? euByPl.get(slug) : euBySlug.get(slug);
       if (eu) return { link: slug, city: eu };
-      return pl ? { link: slug, city: { ...pl, values: EMPTY_VALUES } } : null;
+      return pl ? { link: slug, city: { ...pl, values: EMPTY_VALUES, costs: {} } } : null;
     })
     .filter((c): c is { link: string; city: CompactCity } => c !== null);
 
@@ -260,6 +275,45 @@ export default function Compare({ loaderData }: Route.ComponentProps) {
                     </tr>
                   );
                 })}
+                {COST_ROWS[scope].length ? (
+                  <tr className="border-b-2 border-[var(--rule-strong)]">
+                    <th scope="colgroup" colSpan={columns.length + 1} className="p-3 pt-6">
+                      <span className="flex items-center gap-2 font-display text-lg font-bold">
+                        <span className="key bg-p-cost" aria-hidden="true" />
+                        {t('compare.costsTitle')}
+                      </span>
+                    </th>
+                  </tr>
+                ) : null}
+                {COST_ROWS[scope].map((row) => (
+                  <tr key={row.key} className="border-b border-rule align-top">
+                    <th scope="row" className="p-3">
+                      <span className="block font-bold">{t(`costs.${row.key}.name`)}</span>
+                      <span className="mt-1 block text-sm font-normal text-ink-soft">
+                        {t(`costs.${row.key}.measure`)}
+                      </span>
+                    </th>
+                    {columns.map(({ link, city }) => {
+                      const value = costOf(city.costs, row.key);
+                      return (
+                        <td key={link} className="tabular p-3" data-label={city.name}>
+                          {value ? (
+                            <>
+                              <span className="text-lg font-bold">
+                                {t(`costs.${row.key}.unit`, {
+                                  value: formatNumber(lang, value[0], row.decimals),
+                                })}
+                              </span>
+                              <span className="block text-xs text-ink-soft">{value[1]}</span>
+                            </>
+                          ) : (
+                            t('city.noDataShort')
+                          )}
+                        </td>
+                      );
+                    })}
+                  </tr>
+                ))}
               </tbody>
             </table>
           </div>
