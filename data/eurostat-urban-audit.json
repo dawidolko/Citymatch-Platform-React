@@ -2,7 +2,7 @@
  "source": "Eurostat, Urban Audit (cities and greater cities)",
  "sourceUrl": "https://ec.europa.eu/eurostat/web/cities/database",
  "licence": "Eurostat reuse policy, attribution required",
- "fetchedAt": "2026-12-04T14:03:31.945Z",
+ "fetchedAt": "2026-12-09T23:36:38.534Z",
  "tables": {
   "urb_cpop1": {
    "updated": "2026-11-12T23:00:00+0100"
@@ -21,6 +21,9 @@
   },
   "urb_clivcon": {
    "updated": "2026-11-12T23:00:00+0100"
+  },
+  "prc_ppp_ind": {
+   "updated": "2025-07-10T11:00:00+0200"
   }
  },
  "indicators": {
@@ -71,6 +74,168 @@
   "EC3039V": {
    "label": "Median disposable annual household income - EUR",
    "table": "urb_clivcon"
+  }
+ },
+ "priceLevel": {
+  "label": "Price level index, actual individual consumption (EU27_2020 = 100)",
+  "table": "prc_ppp_ind",
+  "countries": {
+   "BE": {
+    "value": 118.7,
+    "year": 2024
+   },
+   "BG": {
+    "value": 56.9,
+    "year": 2024
+   },
+   "CZ": {
+    "value": 80.2,
+    "year": 2024
+   },
+   "DK": {
+    "value": 142.8,
+    "year": 2024
+   },
+   "DE": {
+    "value": 109.1,
+    "year": 2024
+   },
+   "EE": {
+    "value": 96.5,
+    "year": 2024
+   },
+   "IE": {
+    "value": 141.2,
+    "year": 2024
+   },
+   "EL": {
+    "value": 83,
+    "year": 2024
+   },
+   "ES": {
+    "value": 90.7,
+    "year": 2024
+   },
+   "FR": {
+    "value": 107.9,
+    "year": 2024
+   },
+   "HR": {
+    "value": 73.3,
+    "year": 2024
+   },
+   "IT": {
+    "value": 98.1,
+    "year": 2024
+   },
+   "CY": {
+    "value": 95.1,
+    "year": 2024
+   },
+   "LV": {
+    "value": 77.2,
+    "year": 2024
+   },
+   "LT": {
+    "value": 78.2,
+    "year": 2024
+   },
+   "LU": {
+    "value": 150.7,
+    "year": 2024
+   },
+   "HU": {
+    "value": 68.3,
+    "year": 2024
+   },
+   "MT": {
+    "value": 93.1,
+    "year": 2024
+   },
+   "NL": {
+    "value": 121,
+    "year": 2024
+   },
+   "AT": {
+    "value": 119.7,
+    "year": 2024
+   },
+   "PL": {
+    "value": 70.2,
+    "year": 2024
+   },
+   "PT": {
+    "value": 85,
+    "year": 2024
+   },
+   "RO": {
+    "value": 57.4,
+    "year": 2024
+   },
+   "SI": {
+    "value": 91,
+    "year": 2024
+   },
+   "SK": {
+    "value": 81.1,
+    "year": 2024
+   },
+   "FI": {
+    "value": 127.2,
+    "year": 2024
+   },
+   "SE": {
+    "value": 123,
+    "year": 2024
+   },
+   "IS": {
+    "value": 172.7,
+    "year": 2024
+   },
+   "NO": {
+    "value": 134.1,
+    "year": 2024
+   },
+   "CH": {
+    "value": 184.3,
+    "year": 2024
+   },
+   "UK": {
+    "value": 129.1,
+    "year": 2024
+   },
+   "BA": {
+    "value": 59.7,
+    "year": 2024
+   },
+   "ME": {
+    "value": 57.9,
+    "year": 2024
+   },
+   "MK": {
+    "value": 49.6,
+    "year": 2024
+   },
+   "AL": {
+    "value": 62.9,
+    "year": 2024
+   },
+   "RS": {
+    "value": 61.4,
+    "year": 2024
+   },
+   "TR": {
+    "value": 46.8,
+    "year": 2024
+   },
+   "US": {
+    "value": 149.2,
+    "year": 2024
+   },
+   "JP": {
+    "value": 89,
+    "year": 2024
+   }
   }
  },
  "cities": {
