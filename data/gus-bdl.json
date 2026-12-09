@@ -2,7 +2,7 @@
  "source": "Główny Urząd Statystyczny, Bank Danych Lokalnych",
  "sourceUrl": "https://bdl.stat.gov.pl/",
  "licence": "GUS open data, attribution required",
- "fetchedAt": "2026-12-04T14:03:22.681Z",
+ "fetchedAt": "2026-12-09T23:04:51.782Z",
  "variables": {
   "wage": {
    "id": 64428,
@@ -69,6 +69,41 @@
    "label": "Median price per m² of flats sold in market transactions",
    "unit": "PLN/m²",
    "detail": "ogółem / ogółem",
+   "years": [
+    2023,
+    2024,
+    2025
+   ]
+  }
+ },
+ "voivodeshipVariables": {
+  "spending": {
+   "id": 7737,
+   "label": "Average monthly household expenditure per person (Household Budget Survey)",
+   "unit": "PLN",
+   "level": "voivodeship",
+   "years": [
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "petrol": {
+   "id": 196398,
+   "label": "Average retail price of unleaded petrol 95, per litre",
+   "unit": "PLN",
+   "level": "voivodeship",
+   "years": [
+    2023,
+    2024,
+    2025
+   ]
+  },
+  "busTicket": {
+   "id": 5081,
+   "label": "Average retail price of a single standard city bus ticket",
+   "unit": "PLN",
+   "level": "voivodeship",
    "years": [
     2023,
     2024,
@@ -178,7 +213,8 @@
       "value": 14561
      }
     ]
-   }
+   },
+   "voivodeship": "011200000000"
   },
   "011212262000": {
    "name": "Nowy Sącz",
@@ -281,7 +317,8 @@
       "value": 6697
      }
     ]
-   }
+   },
+   "voivodeship": "011200000000"
   },
   "011212463000": {
    "name": "Tarnów",
@@ -384,7 +421,8 @@
       "value": 7753
      }
     ]
-   }
+   },
+   "voivodeship": "011200000000"
   },
   "012414461000": {
    "name": "Bielsko-Biała",
@@ -487,7 +525,8 @@
       "value": 8709
      }
     ]
-   }
+   },
+   "voivodeship": "012400000000"
   },
   "012414562000": {
    "name": "Bytom",
@@ -590,7 +629,8 @@
       "value": 4391
      }
     ]
-   }
+   },
+   "voivodeship": "012400000000"
   },
   "012414571000": {
    "name": "Piekary Śląskie",
@@ -693,7 +733,8 @@
       "value": 5108
      }
     ]
-   }
+   },
+   "voivodeship": "012400000000"
   },
   "012414664000": {
    "name": "Częstochowa",
@@ -796,7 +837,8 @@
       "value": 7126
      }
     ]
-   }
+   },
+   "voivodeship": "012400000000"
   },
   "012414766000": {
    "name": "Gliwice",
@@ -899,7 +941,8 @@
       "value": 7381
      }
     ]
-   }
+   },
+   "voivodeship": "012400000000"
   },
   "012414778000": {
    "name": "Zabrze",
@@ -1002,7 +1045,8 @@
       "value": 5479
      }
     ]
-   }
+   },
+   "voivodeship": "012400000000"
   },
   "012414863000": {
    "name": "Chorzów",
@@ -1105,7 +1149,8 @@
       "value": 6027
      }
     ]
-   }
+   },
+   "voivodeship": "012400000000"
   },
   "012414869000": {
    "name": "Katowice",
@@ -1208,7 +1253,8 @@
       "value": 9604
      }
     ]
-   }
+   },
+   "voivodeship": "012400000000"
   },
   "012414870000": {
    "name": "Mysłowice",
@@ -1311,7 +1357,8 @@
       "value": 5777
      }
     ]
-   }
+   },
+   "voivodeship": "012400000000"
   },
   "012414872000": {
    "name": "Ruda Śląska",
@@ -1414,7 +1461,8 @@
       "value": 5041
      }
     ]
-   }
+   },
+   "voivodeship": "012400000000"
   },
   "012414874000": {
    "name": "Siemianowice Śląskie",
@@ -1517,7 +1565,8 @@
       "value": 6429
      }
     ]
-   }
+   },
+   "voivodeship": "012400000000"
   },
   "012414876000": {
    "name": "Świętochłowice",
@@ -1620,7 +1669,8 @@
       "value": 5263
      }
     ]
-   }
+   },
+   "voivodeship": "012400000000"
   },
   "012414967000": {
    "name": "Jastrzębie-Zdrój",
@@ -1628,7 +1678,7 @@
     "wage": [
      {
       "year": 2023,
-      "value": 0
+      "value": null
      },
      {
       "year": 2024,
@@ -1723,7 +1773,8 @@
       "value": 4458
      }
     ]
-   }
+   },
+   "voivodeship": "012400000000"
   },
   "012414973000": {
    "name": "Rybnik",
@@ -1826,7 +1877,8 @@
       "value": 5877
      }
     ]
-   }
+   },
+   "voivodeship": "012400000000"
   },
   "012414979000": {
    "name": "Żory",
@@ -1929,7 +1981,8 @@
       "value": 7788
      }
     ]
-   }
+   },
+   "voivodeship": "012400000000"
   },
   "012415065000": {
    "name": "Dąbrowa Górnicza",
@@ -2032,7 +2085,8 @@
       "value": 5737
      }
     ]
-   }
+   },
+   "voivodeship": "012400000000"
   },
   "012415068000": {
    "name": "Jaworzno",
@@ -2135,7 +2189,8 @@
       "value": 6528
      }
     ]
-   }
+   },
+   "voivodeship": "012400000000"
   },
   "012415075000": {
    "name": "Sosnowiec",
@@ -2238,7 +2293,8 @@
       "value": 5920
      }
     ]
-   }
+   },
+   "voivodeship": "012400000000"
   },
   "012415177000": {
    "name": "Tychy",
@@ -2341,7 +2397,8 @@
       "value": 7934
      }
     ]
-   }
+   },
+   "voivodeship": "012400000000"
   },
   "020811361000": {
    "name": "Gorzów Wielkopolski",
@@ -2444,7 +2501,8 @@
       "value": 7084
      }
     ]
-   }
+   },
+   "voivodeship": "020800000000"
   },
   "020811462000": {
    "name": "Zielona Góra",
@@ -2547,7 +2605,8 @@
       "value": 8206
      }
     ]
-   }
+   },
+   "voivodeship": "020800000000"
   },
   "023015761000": {
    "name": "Kalisz",
@@ -2650,7 +2709,8 @@
       "value": 7200
      }
     ]
-   }
+   },
+   "voivodeship": "023000000000"
   },
   "023015862000": {
    "name": "Konin",
@@ -2753,7 +2813,8 @@
       "value": 5867
      }
     ]
-   }
+   },
+   "voivodeship": "023000000000"
   },
   "023015963000": {
    "name": "Leszno",
@@ -2856,7 +2917,8 @@
       "value": 7645
      }
     ]
-   }
+   },
+   "voivodeship": "023000000000"
   },
   "023016264000": {
    "name": "Poznań",
@@ -2959,7 +3021,8 @@
       "value": 11291
      }
     ]
-   }
+   },
+   "voivodeship": "023000000000"
   },
   "023216361000": {
    "name": "Koszalin",
@@ -3062,7 +3125,8 @@
       "value": 7499
      }
     ]
-   }
+   },
+   "voivodeship": "023200000000"
   },
   "023216562000": {
    "name": "Szczecin",
@@ -3165,7 +3229,8 @@
       "value": 10049
      }
     ]
-   }
+   },
+   "voivodeship": "023200000000"
   },
   "023216663000": {
    "name": "Świnoujście",
@@ -3268,7 +3333,8 @@
       "value": 11680
      }
     ]
-   }
+   },
+   "voivodeship": "023200000000"
   },
   "030210161000": {
    "name": "Jelenia Góra",
@@ -3371,7 +3437,8 @@
       "value": 6889
      }
     ]
-   }
+   },
+   "voivodeship": "030200000000"
   },
   "030210262000": {
    "name": "Legnica",
@@ -3474,7 +3541,8 @@
       "value": 6250
      }
     ]
-   }
+   },
+   "voivodeship": "030200000000"
   },
   "030210365000": {
    "name": "Wałbrzych od 2013",
@@ -3577,7 +3645,8 @@
       "value": 4698
      }
     ]
-   }
+   },
+   "voivodeship": "030200000000"
   },
   "030210564000": {
    "name": "Wrocław",
@@ -3680,7 +3749,8 @@
       "value": 12426
      }
     ]
-   }
+   },
+   "voivodeship": "030200000000"
   },
   "031613261000": {
    "name": "Opole",
@@ -3783,7 +3853,8 @@
       "value": 9224
      }
     ]
-   }
+   },
+   "voivodeship": "031600000000"
   },
   "040410661000": {
    "name": "Bydgoszcz",
@@ -3886,7 +3957,8 @@
       "value": 8303
      }
     ]
-   }
+   },
+   "voivodeship": "040400000000"
   },
   "040410663000": {
    "name": "Toruń",
@@ -3989,7 +4061,8 @@
       "value": 9258
      }
     ]
-   }
+   },
+   "voivodeship": "040400000000"
   },
   "040410762000": {
    "name": "Grudziądz",
@@ -4092,7 +4165,8 @@
       "value": 5104
      }
     ]
-   }
+   },
+   "voivodeship": "040400000000"
   },
   "040410864000": {
    "name": "Włocławek",
@@ -4195,7 +4269,8 @@
       "value": 5753
      }
     ]
-   }
+   },
+   "voivodeship": "040400000000"
   },
   "042214163000": {
    "name": "Słupsk",
@@ -4298,7 +4373,8 @@
       "value": 7490
      }
     ]
-   }
+   },
+   "voivodeship": "042200000000"
   },
   "042214361000": {
    "name": "Gdańsk",
@@ -4401,7 +4477,8 @@
       "value": 12523
      }
     ]
-   }
+   },
+   "voivodeship": "042200000000"
   },
   "042214362000": {
    "name": "Gdynia",
@@ -4504,7 +4581,8 @@
       "value": 11659
      }
     ]
-   }
+   },
+   "voivodeship": "042200000000"
   },
   "042214364000": {
    "name": "Sopot",
@@ -4607,7 +4685,8 @@
       "value": 19384
      }
     ]
-   }
+   },
+   "voivodeship": "042200000000"
   },
   "042815461000": {
    "name": "Elbląg",
@@ -4710,7 +4789,8 @@
       "value": 7003
      }
     ]
-   }
+   },
+   "voivodeship": "042800000000"
   },
   "042815662000": {
    "name": "Olsztyn",
@@ -4813,7 +4893,8 @@
       "value": 8874
      }
     ]
-   }
+   },
+   "voivodeship": "042800000000"
   },
   "051011661000": {
    "name": "Łódź",
@@ -4916,7 +4997,8 @@
       "value": 8735
      }
     ]
-   }
+   },
+   "voivodeship": "051000000000"
   },
   "051011762000": {
    "name": "Piotrków Trybunalski",
@@ -5019,7 +5101,8 @@
       "value": 7002
      }
     ]
-   }
+   },
+   "voivodeship": "051000000000"
   },
   "051011963000": {
    "name": "Skierniewice",
@@ -5122,7 +5205,8 @@
       "value": 8082
      }
     ]
-   }
+   },
+   "voivodeship": "051000000000"
   },
   "052615261000": {
    "name": "Kielce",
@@ -5225,7 +5309,8 @@
       "value": 9140
      }
     ]
-   }
+   },
+   "voivodeship": "052600000000"
   },
   "060610961000": {
    "name": "Biała Podlaska",
@@ -5328,7 +5413,8 @@
       "value": 6680
      }
     ]
-   }
+   },
+   "voivodeship": "060600000000"
   },
   "060611062000": {
    "name": "Chełm",
@@ -5431,7 +5517,8 @@
       "value": 6061
      }
     ]
-   }
+   },
+   "voivodeship": "060600000000"
   },
   "060611064000": {
    "name": "Zamość",
@@ -5534,7 +5621,8 @@
       "value": 6796
      }
     ]
-   }
+   },
+   "voivodeship": "060600000000"
   },
   "060611163000": {
    "name": "Lublin",
@@ -5637,7 +5725,8 @@
       "value": 10253
      }
     ]
-   }
+   },
+   "voivodeship": "060600000000"
   },
   "061813361000": {
    "name": "Krosno",
@@ -5740,7 +5829,8 @@
       "value": 6000
      }
     ]
-   }
+   },
+   "voivodeship": "061800000000"
   },
   "061813462000": {
    "name": "Przemyśl",
@@ -5843,7 +5933,8 @@
       "value": 6404
      }
     ]
-   }
+   },
+   "voivodeship": "061800000000"
   },
   "061813563000": {
    "name": "Rzeszów",
@@ -5946,7 +6037,8 @@
       "value": 9747
      }
     ]
-   }
+   },
+   "voivodeship": "061800000000"
   },
   "061813664000": {
    "name": "Tarnobrzeg",
@@ -6049,7 +6141,8 @@
       "value": 5433
      }
     ]
-   }
+   },
+   "voivodeship": "061800000000"
   },
   "062013761000": {
    "name": "Białystok",
@@ -6152,7 +6245,8 @@
       "value": 9562
      }
     ]
-   }
+   },
+   "voivodeship": "062000000000"
   },
   "062013862000": {
    "name": "Łomża",
@@ -6255,7 +6349,8 @@
       "value": 7499
      }
     ]
-   }
+   },
+   "voivodeship": "062000000000"
   },
   "062013963000": {
    "name": "Suwałki",
@@ -6358,7 +6453,8 @@
       "value": 7693
      }
     ]
-   }
+   },
+   "voivodeship": "062000000000"
   },
   "071412865000": {
    "name": "Warszawa",
@@ -6461,7 +6557,8 @@
       "value": 15449
      }
     ]
-   }
+   },
+   "voivodeship": "071400000000"
   },
   "071422661000": {
    "name": "Ostrołęka",
@@ -6564,7 +6661,8 @@
       "value": 7295
      }
     ]
-   }
+   },
+   "voivodeship": "071400000000"
   },
   "071422763000": {
    "name": "Radom",
@@ -6667,7 +6765,8 @@
       "value": 6941
      }
     ]
-   }
+   },
+   "voivodeship": "071400000000"
   },
   "071427062000": {
    "name": "Płock",
@@ -6770,7 +6869,8 @@
       "value": 8008
      }
     ]
-   }
+   },
+   "voivodeship": "071400000000"
   },
   "071427164000": {
    "name": "Siedlce",
@@ -6871,6 +6971,761 @@
      {
       "year": 2025,
       "value": 9133
+     }
+    ]
+   },
+   "voivodeship": "071400000000"
+  }
+ },
+ "voivodeships": {
+  "011200000000": {
+   "name": "małopolskie",
+   "values": {
+    "spending": [
+     {
+      "year": 2023,
+      "value": 1435.47
+     },
+     {
+      "year": 2024,
+      "value": 1659
+     },
+     {
+      "year": 2025,
+      "value": 1828.35
+     }
+    ],
+    "petrol": [
+     {
+      "year": 2023,
+      "value": 6.57
+     },
+     {
+      "year": 2024,
+      "value": 6.36
+     },
+     {
+      "year": 2025,
+      "value": 5.98
+     }
+    ],
+    "busTicket": [
+     {
+      "year": 2023,
+      "value": 4.2
+     },
+     {
+      "year": 2024,
+      "value": 4.3
+     },
+     {
+      "year": 2025,
+      "value": 4.45
+     }
+    ]
+   }
+  },
+  "012400000000": {
+   "name": "śląskie",
+   "values": {
+    "spending": [
+     {
+      "year": 2023,
+      "value": 1702.49
+     },
+     {
+      "year": 2024,
+      "value": 1988.8
+     },
+     {
+      "year": 2025,
+      "value": 2180.75
+     }
+    ],
+    "petrol": [
+     {
+      "year": 2023,
+      "value": 6.53
+     },
+     {
+      "year": 2024,
+      "value": 6.38
+     },
+     {
+      "year": 2025,
+      "value": 5.94
+     }
+    ],
+    "busTicket": [
+     {
+      "year": 2023,
+      "value": 4.2
+     },
+     {
+      "year": 2024,
+      "value": 4.45
+     },
+     {
+      "year": 2025,
+      "value": 4.63
+     }
+    ]
+   }
+  },
+  "020800000000": {
+   "name": "lubuskie",
+   "values": {
+    "spending": [
+     {
+      "year": 2023,
+      "value": 1600.89
+     },
+     {
+      "year": 2024,
+      "value": 1747.1
+     },
+     {
+      "year": 2025,
+      "value": 2012.42
+     }
+    ],
+    "petrol": [
+     {
+      "year": 2023,
+      "value": 6.67
+     },
+     {
+      "year": 2024,
+      "value": 6.48
+     },
+     {
+      "year": 2025,
+      "value": 6.06
+     }
+    ],
+    "busTicket": [
+     {
+      "year": 2023,
+      "value": 3.05
+     },
+     {
+      "year": 2024,
+      "value": 3.05
+     },
+     {
+      "year": 2025,
+      "value": 3.18
+     }
+    ]
+   }
+  },
+  "023000000000": {
+   "name": "wielkopolskie",
+   "values": {
+    "spending": [
+     {
+      "year": 2023,
+      "value": 1597.97
+     },
+     {
+      "year": 2024,
+      "value": 1815.8
+     },
+     {
+      "year": 2025,
+      "value": 1889.31
+     }
+    ],
+    "petrol": [
+     {
+      "year": 2023,
+      "value": 6.57
+     },
+     {
+      "year": 2024,
+      "value": 6.47
+     },
+     {
+      "year": 2025,
+      "value": 6.06
+     }
+    ],
+    "busTicket": [
+     {
+      "year": 2023,
+      "value": 4.08
+     },
+     {
+      "year": 2024,
+      "value": 4.11
+     },
+     {
+      "year": 2025,
+      "value": 4.22
+     }
+    ]
+   }
+  },
+  "023200000000": {
+   "name": "zachodniopomorskie",
+   "values": {
+    "spending": [
+     {
+      "year": 2023,
+      "value": 1619.92
+     },
+     {
+      "year": 2024,
+      "value": 1908.3
+     },
+     {
+      "year": 2025,
+      "value": 2027.11
+     }
+    ],
+    "petrol": [
+     {
+      "year": 2023,
+      "value": 6.63
+     },
+     {
+      "year": 2024,
+      "value": 6.52
+     },
+     {
+      "year": 2025,
+      "value": 6.1
+     }
+    ],
+    "busTicket": [
+     {
+      "year": 2023,
+      "value": 2.85
+     },
+     {
+      "year": 2024,
+      "value": 2.94
+     },
+     {
+      "year": 2025,
+      "value": 3.39
+     }
+    ]
+   }
+  },
+  "030200000000": {
+   "name": "dolnośląskie",
+   "values": {
+    "spending": [
+     {
+      "year": 2023,
+      "value": 1849.29
+     },
+     {
+      "year": 2024,
+      "value": 2149.9
+     },
+     {
+      "year": 2025,
+      "value": 2303.16
+     }
+    ],
+    "petrol": [
+     {
+      "year": 2023,
+      "value": 6.65
+     },
+     {
+      "year": 2024,
+      "value": 6.45
+     },
+     {
+      "year": 2025,
+      "value": 6.02
+     }
+    ],
+    "busTicket": [
+     {
+      "year": 2023,
+      "value": 3.63
+     },
+     {
+      "year": 2024,
+      "value": 3.76
+     },
+     {
+      "year": 2025,
+      "value": 3.87
+     }
+    ]
+   }
+  },
+  "031600000000": {
+   "name": "opolskie",
+   "values": {
+    "spending": [
+     {
+      "year": 2023,
+      "value": 1699.17
+     },
+     {
+      "year": 2024,
+      "value": 1889.1
+     },
+     {
+      "year": 2025,
+      "value": 1869.76
+     }
+    ],
+    "petrol": [
+     {
+      "year": 2023,
+      "value": 6.54
+     },
+     {
+      "year": 2024,
+      "value": 6.4
+     },
+     {
+      "year": 2025,
+      "value": 6.1
+     }
+    ],
+    "busTicket": [
+     {
+      "year": 2023,
+      "value": 3.3
+     },
+     {
+      "year": 2024,
+      "value": 3.42
+     },
+     {
+      "year": 2025,
+      "value": 3.51
+     }
+    ]
+   }
+  },
+  "040400000000": {
+   "name": "kujawsko-pomorskie",
+   "values": {
+    "spending": [
+     {
+      "year": 2023,
+      "value": 1631.42
+     },
+     {
+      "year": 2024,
+      "value": 1923.5
+     },
+     {
+      "year": 2025,
+      "value": 2086.21
+     }
+    ],
+    "petrol": [
+     {
+      "year": 2023,
+      "value": 6.62
+     },
+     {
+      "year": 2024,
+      "value": 6.52
+     },
+     {
+      "year": 2025,
+      "value": 6.13
+     }
+    ],
+    "busTicket": [
+     {
+      "year": 2023,
+      "value": 3.44
+     },
+     {
+      "year": 2024,
+      "value": 3.44
+     },
+     {
+      "year": 2025,
+      "value": 3.5
+     }
+    ]
+   }
+  },
+  "042200000000": {
+   "name": "pomorskie",
+   "values": {
+    "spending": [
+     {
+      "year": 2023,
+      "value": 1776.65
+     },
+     {
+      "year": 2024,
+      "value": 2017.9
+     },
+     {
+      "year": 2025,
+      "value": 2113.7
+     }
+    ],
+    "petrol": [
+     {
+      "year": 2023,
+      "value": 6.56
+     },
+     {
+      "year": 2024,
+      "value": 6.42
+     },
+     {
+      "year": 2025,
+      "value": 6
+     }
+    ],
+    "busTicket": [
+     {
+      "year": 2023,
+      "value": 4.09
+     },
+     {
+      "year": 2024,
+      "value": 4.13
+     },
+     {
+      "year": 2025,
+      "value": 4.27
+     }
+    ]
+   }
+  },
+  "042800000000": {
+   "name": "warmińsko-mazurskie",
+   "values": {
+    "spending": [
+     {
+      "year": 2023,
+      "value": 1340.05
+     },
+     {
+      "year": 2024,
+      "value": 1559.8
+     },
+     {
+      "year": 2025,
+      "value": 1704.01
+     }
+    ],
+    "petrol": [
+     {
+      "year": 2023,
+      "value": 6.56
+     },
+     {
+      "year": 2024,
+      "value": 6.4
+     },
+     {
+      "year": 2025,
+      "value": 6.11
+     }
+    ],
+    "busTicket": [
+     {
+      "year": 2023,
+      "value": 2.79
+     },
+     {
+      "year": 2024,
+      "value": 3.03
+     },
+     {
+      "year": 2025,
+      "value": 3.21
+     }
+    ]
+   }
+  },
+  "051000000000": {
+   "name": "łódzkie",
+   "values": {
+    "spending": [
+     {
+      "year": 2023,
+      "value": 1774.58
+     },
+     {
+      "year": 2024,
+      "value": 1899.1
+     },
+     {
+      "year": 2025,
+      "value": 2063.2
+     }
+    ],
+    "petrol": [
+     {
+      "year": 2023,
+      "value": 6.56
+     },
+     {
+      "year": 2024,
+      "value": 6.41
+     },
+     {
+      "year": 2025,
+      "value": 6
+     }
+    ],
+    "busTicket": [
+     {
+      "year": 2023,
+      "value": 3.41
+     },
+     {
+      "year": 2024,
+      "value": 3.42
+     },
+     {
+      "year": 2025,
+      "value": 3.42
+     }
+    ]
+   }
+  },
+  "052600000000": {
+   "name": "świętokrzyskie",
+   "values": {
+    "spending": [
+     {
+      "year": 2023,
+      "value": 1457.42
+     },
+     {
+      "year": 2024,
+      "value": 1596
+     },
+     {
+      "year": 2025,
+      "value": 1548.97
+     }
+    ],
+    "petrol": [
+     {
+      "year": 2023,
+      "value": 6.56
+     },
+     {
+      "year": 2024,
+      "value": 6.36
+     },
+     {
+      "year": 2025,
+      "value": 6.04
+     }
+    ],
+    "busTicket": [
+     {
+      "year": 2023,
+      "value": 3.1
+     },
+     {
+      "year": 2024,
+      "value": 3.33
+     },
+     {
+      "year": 2025,
+      "value": 3.33
+     }
+    ]
+   }
+  },
+  "060600000000": {
+   "name": "lubelskie",
+   "values": {
+    "spending": [
+     {
+      "year": 2023,
+      "value": 1558.16
+     },
+     {
+      "year": 2024,
+      "value": 1754.5
+     },
+     {
+      "year": 2025,
+      "value": 2032.59
+     }
+    ],
+    "petrol": [
+     {
+      "year": 2023,
+      "value": 6.6
+     },
+     {
+      "year": 2024,
+      "value": 6.41
+     },
+     {
+      "year": 2025,
+      "value": 6.08
+     }
+    ],
+    "busTicket": [
+     {
+      "year": 2023,
+      "value": 3.3
+     },
+     {
+      "year": 2024,
+      "value": 3.31
+     },
+     {
+      "year": 2025,
+      "value": 3.52
+     }
+    ]
+   }
+  },
+  "061800000000": {
+   "name": "podkarpackie",
+   "values": {
+    "spending": [
+     {
+      "year": 2023,
+      "value": 1320.27
+     },
+     {
+      "year": 2024,
+      "value": 1548.8
+     },
+     {
+      "year": 2025,
+      "value": 1679.72
+     }
+    ],
+    "petrol": [
+     {
+      "year": 2023,
+      "value": 6.56
+     },
+     {
+      "year": 2024,
+      "value": 6.42
+     },
+     {
+      "year": 2025,
+      "value": 6.02
+     }
+    ],
+    "busTicket": [
+     {
+      "year": 2023,
+      "value": 3.33
+     },
+     {
+      "year": 2024,
+      "value": 3.41
+     },
+     {
+      "year": 2025,
+      "value": 3.62
+     }
+    ]
+   }
+  },
+  "062000000000": {
+   "name": "podlaskie",
+   "values": {
+    "spending": [
+     {
+      "year": 2023,
+      "value": 1324.01
+     },
+     {
+      "year": 2024,
+      "value": 1652.3
+     },
+     {
+      "year": 2025,
+      "value": 1733.58
+     }
+    ],
+    "petrol": [
+     {
+      "year": 2023,
+      "value": 6.56
+     },
+     {
+      "year": 2024,
+      "value": 6.46
+     },
+     {
+      "year": 2025,
+      "value": 6.04
+     }
+    ],
+    "busTicket": [
+     {
+      "year": 2023,
+      "value": 3.49
+     },
+     {
+      "year": 2024,
+      "value": 3.55
+     },
+     {
+      "year": 2025,
+      "value": 3.93
+     }
+    ]
+   }
+  },
+  "071400000000": {
+   "name": "mazowieckie",
+   "values": {
+    "spending": [
+     {
+      "year": 2023,
+      "value": 1849.11
+     },
+     {
+      "year": 2024,
+      "value": 2155.1
+     },
+     {
+      "year": 2025,
+      "value": 2259.85
+     }
+    ],
+    "petrol": [
+     {
+      "year": 2023,
+      "value": 6.59
+     },
+     {
+      "year": 2024,
+      "value": 6.52
+     },
+     {
+      "year": 2025,
+      "value": 6.16
+     }
+    ],
+    "busTicket": [
+     {
+      "year": 2023,
+      "value": 3.56
+     },
+     {
+      "year": 2024,
+      "value": 3.58
+     },
+     {
+      "year": 2025,
+      "value": 3.61
      }
     ]
    }

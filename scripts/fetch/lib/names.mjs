@@ -1,7 +1,14 @@
 /*
  * Name matching shared by the city builder and the tests: folds Polish letters,
- * accents and punctuation so one city is recognised across the sources.
+ * accents and punctuation so one city is recognised across the sources, and
+ * drops the period GUS appends to a unit whose borders changed ("Wałbrzych od
+ * 2013").
  */
+
+export const withoutPeriod = (name) =>
+  String(name)
+    .replace(/\s+(od|do)\s+\d{4}$/i, '')
+    .trim();
 
 export const normalise = (name) =>
   String(name)
