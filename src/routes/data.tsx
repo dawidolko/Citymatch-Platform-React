@@ -27,6 +27,7 @@ export const loader = () => {
       eu: eu.length,
       nbp: pl.filter((c) => c.details.nbp).length,
       gios: pl.filter((c) => c.values.air).length,
+      costs: pl.filter((c) => c.values.cost).length,
     },
   };
 };
@@ -49,6 +50,8 @@ const DATASETS = [
     publisher: 'Główny Inspektorat Ochrony Środowiska',
   },
 ] as const;
+
+const MISSING = ['commute', 'tickets', 'diesel', 'rent'] as const;
 
 export const meta: Route.MetaFunction = ({ location }) => {
   const lang = langFromPath(location.pathname);
@@ -133,8 +136,26 @@ export default function Data({ loaderData }: Route.ComponentProps) {
         ))}
       </div>
       <p className="mt-4 text-sm text-ink-soft">
-        {t('data.counts', { pl: counts.pl, eu: counts.eu, nbp: counts.nbp, gios: counts.gios })}
+        {t('data.counts', {
+          pl: counts.pl,
+          eu: counts.eu,
+          nbp: counts.nbp,
+          gios: counts.gios,
+          costs: counts.costs,
+        })}
       </p>
+
+      <section aria-labelledby="missing-title" className="mt-10 max-w-3xl">
+        <h2 id="missing-title" className="section-title text-2xl font-extrabold">
+          {t('data.missing.title')}
+        </h2>
+        <p className="mt-2">{t('data.missing.lead')}</p>
+        <ul className="mt-3 list-disc space-y-2 pl-6">
+          {MISSING.map((key) => (
+            <li key={key}>{t(`data.missing.${key}`)}</li>
+          ))}
+        </ul>
+      </section>
 
       <section aria-labelledby="method-title" className="mt-10 max-w-3xl">
         <h2 id="method-title" className="section-title text-2xl font-extrabold">
@@ -151,6 +172,7 @@ export default function Data({ loaderData }: Route.ComponentProps) {
           <li>{t('method.limit1')}</li>
           <li>{t('method.limit2')}</li>
           <li>{t('method.limit3')}</li>
+          <li>{t('method.limit4')}</li>
         </ul>
       </section>
       <section aria-labelledby="credits-title" className="mt-10 max-w-3xl">

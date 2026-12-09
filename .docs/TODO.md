@@ -2,9 +2,9 @@
 
 Work list for any coding agent or person. Read `AGENTS.md`, the README, [architecture](architecture.md), [data sources](data-sources.md) and [roadmap](roadmap.md) first. Tick a task only after its check passes.
 
-## State (2026-12-01)
+## State (2026-12-10)
 
-v1.0.0 is built, tested and published on GitHub Pages. Open items are the unticked boxes below.
+v1.2.0 is built, tested and published on GitHub Pages. Open items are the unticked boxes below.
 
 ## Rules
 
@@ -24,7 +24,8 @@ v1.0.0 is built, tested and published on GitHub Pages. Open items are the untick
 
 ### 1. Application
 
-- [ ] **Data jobs** for GUS BDL (done — 66 Polish cities, 2023–2025 committed), Eurostat Urban Audit, NBP housing prices and air quality (GIOŚ snapshot still waits for a run past `api.gios.gov.pl` HTTP 429 rate limits), each number with its year.
+- [x] **Data jobs** for GUS BDL (66 Polish cities and 16 voivodeships), Eurostat Urban Audit and price levels, NBP housing prices and GIOŚ air quality (connected 2026-12-10 at two requests a minute), each number with its year.
+- [x] **Living costs** from official sources only: GUS voivodeship spending, petrol and bus ticket prices; Eurostat country price level. Rejected sources and the reasons are in [data sources](data-sources.md).
 - [x] **Screens:** weight sliders with a live ranking in the URL, city cards with sources, head-to-head comparison, salary to square metres.
 
 ### 2. Quality

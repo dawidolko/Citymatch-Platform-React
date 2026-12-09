@@ -27,6 +27,11 @@ export const compactPl = (city: PlCity): CompactCity => ({
   country: 'PL',
   plSlug: city.slug,
   values: city.values,
+  costs: {
+    voivodeship: city.details.voivodeship,
+    petrol: city.details.petrol,
+    busTicket: city.details.busTicket,
+  },
 });
 
 export const compactEu = (city: EuCity): CompactCity => ({

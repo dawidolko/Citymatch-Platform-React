@@ -24,9 +24,9 @@ There is no backend and no tracking. The site is prerendered to files and served
 
 ## Features
 
-- **Your weights**: sliders for pay, housing, air, age, climate, size, jobs and commute, and a ranking that updates as you move them
+- **Your weights**: sliders for pay, housing, air, age, climate, size, jobs, commute and living costs, and a ranking that updates as you move them
 - **Podium and full list**: the three best-fitting cities with a line-art skyline each, then every city with its strengths and how much of your weights its data covers
-- **City cards**: the key numbers of a city, each with its source and year
+- **City cards**: the key numbers of a city, each with its source and year, and, for Polish cities, a living-costs block labelled as the voivodeship's values
 - **Head to head**: two or three cities side by side
 - **Salary to square metres**: how many square metres of a flat a year of average pay buys
 - **Shareable result**: your weights and scope live in the URL
@@ -48,12 +48,16 @@ There is no backend and no tracking. The site is prerendered to files and served
 
 ## Data sources
 
-| Source                                                                                 | What it gives                                                   | Access                                | State                                                                          |
-| -------------------------------------------------------------------------------------- | --------------------------------------------------------------- | ------------------------------------- | ------------------------------------------------------------------------------ |
-| [GUS BDL](https://bdl.stat.gov.pl/) (Statistics Poland)                                | Pay, population, age, unemployment, flat prices per Polish city | Public, no key (anonymous rate limit) | Connected when the monthly job succeeds; the anonymous rate limit can delay it |
-| [Eurostat Urban Audit](https://ec.europa.eu/eurostat/web/cities/database)              | European cities: population, income, climate, air, transport    | Public, no key                        | Connected                                                                      |
-| [NBP housing prices](https://nbp.pl/statystyka-i-sprawozdawczosc/rynek-nieruchomosci/) | Flat prices per m² in Polish cities, quarterly                  | Public download                       | Connected                                                                      |
-| [GIOŚ](https://powietrze.gios.gov.pl/)                                                 | Yearly air quality per Polish city                              | Public, rate limited                  | Connected when the monthly job succeeds                                        |
+| Source                                                                                           | What it gives                                                                                                       | Level       | Access                                | State     |
+| ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------- | ----------- | ------------------------------------- | --------- |
+| [GUS BDL](https://bdl.stat.gov.pl/) (Statistics Poland)                                          | Pay, population, age, unemployment, new dwellings, flat prices                                                      | Polish city | Public, no key (anonymous rate limit) | Connected |
+| [GUS BDL](https://bdl.stat.gov.pl/) (Statistics Poland)                                          | Household spending per person (Household Budget Survey), yearly average price of petrol 95 and of a city bus ticket | Voivodeship | Public, no key                        | Connected |
+| [Eurostat Urban Audit](https://ec.europa.eu/eurostat/web/cities/database)                        | European cities: population, income, flat prices, climate, air, commuting time                                      | City        | Public, no key                        | Connected |
+| [Eurostat prc_ppp_ind](https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind/default/table) | Price level index of household consumption, EU27 = 100                                                              | Country     | Public, no key                        | Connected |
+| [NBP housing prices](https://nbp.pl/statystyka-i-sprawozdawczosc/rynek-nieruchomosci/)           | Flat prices per m² in 17 Polish cities, quarterly                                                                   | City        | Public download                       | Connected |
+| [GIOŚ](https://powietrze.gios.gov.pl/)                                                           | Annual mean PM10, PM2.5 and NO₂ per Polish town                                                                     | City        | Public, 2 requests a minute           | Connected |
+
+Not connected yet, because no open, comparable source with a stable access method exists: journey time to work in Polish cities, monthly public transport tickets and rents per city (the Urban Audit items mix units between countries), diesel (GUS has monthly prices only).
 
 A source that is not connected yet is hidden or labelled "not connected yet" in the app; numbers are never invented. Terms and attribution are in [`.docs/data-sources.md`](.docs/data-sources.md). Jobs send the User-Agent `Citymatch/1.0 (+https://github.com/dawidolko/Citymatch-Platform-React)`.
 

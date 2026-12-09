@@ -4,8 +4,10 @@
  * Reads the Urban Audit city tables (urb_cpop1, urb_cpopstr, urb_clma, urb_cenv,
  * urb_ctran, urb_clivcon) from the keyless Eurostat dissemination API, keeps
  * cities only (codes such as PL001C, not greater cities or functional urban
- * areas) and stores, for each indicator, the newest value with its year. One
- * request per table, six in total, far inside the API's limits.
+ * areas) and stores, for each indicator, the newest value with its year. It
+ * also reads the price level index of actual individual consumption per
+ * country (prc_ppp_ind, EU27_2020 = 100), the country-level measure of living
+ * costs. One request per table, seven in total, far inside the API's limits.
  *
  * Output: data/eurostat-urban-audit.json. Source: Eurostat, reuse with
  * attribution under the Commission's reuse policy.
@@ -24,6 +26,8 @@ export const TABLES = {
   urb_ctran: ['TT1019V'],
   urb_clivcon: ['SA1053V', 'EC3039V'],
 };
+
+const PRICE_LEVEL = 'prc_ppp_ind?na_item=PLI_EU27_2020&ppp_cat=A01';
 
 const CITY_CODE = /^[A-Z]{2}\d{3}C\d?$/;
 
@@ -49,6 +53,28 @@ export const parseJsonStat = (doc) => {
     indicatorLabels: doc.dimension.indic_ur.category.label,
     updated: doc.updated ?? null,
   };
+};
+
+export const parsePriceLevels = (doc) => {
+  assertShape(Array.isArray(doc.id) && doc.id.includes('geo'), 'prc_ppp_ind dimensions changed');
+  const categories = doc.id.map((dim) => {
+    const index = doc.dimension[dim].category.index;
+    return Object.keys(index).sort((a, b) => index[a] - index[b]);
+  });
+  const strides = doc.size.map((_, i) => doc.size.slice(i + 1).reduce((a, b) => a * b, 1));
+  const pos = Object.fromEntries(doc.id.map((dim, i) => [dim, i]));
+  const countries = {};
+  for (const [flat, value] of Object.entries(doc.value ?? {})) {
+    if (value === null || !Number.isFinite(value)) continue;
+    const key = Number(flat);
+    const at = (dim) =>
+      categories[pos[dim]][Math.floor(key / strides[pos[dim]]) % doc.size[pos[dim]]];
+    const geo = at('geo');
+    const year = Number(at('time'));
+    if (!/^[A-Z]{2}$/.test(geo)) continue;
+    if (!countries[geo] || year > countries[geo].year) countries[geo] = { value, year };
+  }
+  return countries;
 };
 
 const main = async () => {
@@ -81,6 +107,19 @@ const main = async () => {
   }
   const count = Object.keys(cities).length;
   assertShape(count > 500, `only ${count} cities came back`);
+  log(JOB, 'reading prc_ppp_ind (price level index, actual individual consumption)');
+  const levelDoc = await fetchJson(
+    `${BASE}/${PRICE_LEVEL}&format=JSON&lang=EN&sinceTimePeriod=2015`,
+    {
+      job: JOB,
+    },
+  );
+  const priceLevels = parsePriceLevels(levelDoc);
+  assertShape(
+    Object.keys(priceLevels).length >= 27,
+    'price level index missing for most countries',
+  );
+  tables.prc_ppp_ind = { updated: levelDoc.updated ?? null };
   const file = writeSnapshot('eurostat-urban-audit', {
     source: 'Eurostat, Urban Audit (cities and greater cities)',
     sourceUrl: 'https://ec.europa.eu/eurostat/web/cities/database',
@@ -88,6 +127,11 @@ const main = async () => {
     fetchedAt: new Date().toISOString(),
     tables,
     indicators,
+    priceLevel: {
+      label: 'Price level index, actual individual consumption (EU27_2020 = 100)',
+      table: 'prc_ppp_ind',
+      countries: priceLevels,
+    },
     cities,
   });
   log(JOB, `wrote ${count} cities to ${file}`);

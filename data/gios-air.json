@@ -1,0 +1,8553 @@
+{
+ "source": "Główny Inspektorat Ochrony Środowiska, Państwowy Monitoring Środowiska",
+ "sourceUrl": "https://powietrze.gios.gov.pl/",
+ "api": "https://api.gios.gov.pl/pjp-api/v1/rest/statistics/getStatisticsForPollutants",
+ "licence": "GIOŚ public data, attribution required",
+ "unit": "µg/m³",
+ "method": "Annual mean per station (series with the best completeness, at least 75 %), averaged over the stations of a town",
+ "fetchedAt": "2026-12-09T23:31:26.399Z",
+ "latestYear": {
+  "pm10": 2024,
+  "pm25": 2024,
+  "no2": 2024
+ },
+ "towns": {
+  "Wrocław": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 24.2,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 20.1,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 23,
+     "stations": 2
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 17.3,
+     "stations": 3
+    },
+    {
+     "year": 2023,
+     "value": 14.8,
+     "stations": 3
+    },
+    {
+     "year": 2024,
+     "value": 15.5,
+     "stations": 3
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 24.9,
+     "stations": 3
+    },
+    {
+     "year": 2023,
+     "value": 23.2,
+     "stations": 3
+    },
+    {
+     "year": 2024,
+     "value": 21.6,
+     "stations": 3
+    }
+   ]
+  },
+  "Wałbrzych": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 24.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 19.8,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 22.1,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 17.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 13.9,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 13.8,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 12.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 10.8,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 11,
+     "stations": 1
+    }
+   ]
+  },
+  "Działoszyn": {
+   "pm10": [
+    {
+     "year": 2020,
+     "value": 17.4,
+     "stations": 1
+    },
+    {
+     "year": 2021,
+     "value": 20.6,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 17.1,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 7.9,
+     "stations": 1
+    }
+   ]
+  },
+  "Dzierżoniów": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 22.8,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 18.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 17.8,
+     "stations": 1
+    }
+   ]
+  },
+  "Głogów": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 23,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 19.4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 21.6,
+     "stations": 1
+    }
+   ]
+  },
+  "Jelenia Góra": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 19.6,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 17,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 18.6,
+     "stations": 2
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 18.2,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 14,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 14.4,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 10.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 9.4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 8.7,
+     "stations": 1
+    }
+   ]
+  },
+  "Kamienna Góra": {
+   "pm10": [
+    {
+     "year": 2020,
+     "value": 19.9,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2020,
+     "value": 16.6,
+     "stations": 1
+    }
+   ]
+  },
+  "Kłodzko": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 27.8,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 20.7,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 23.1,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 23.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 16.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 17,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 12.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 11.4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 11.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Legnica": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 28.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 22.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 24.8,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 17.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 14.5,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 15.1,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 17.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 15.5,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 14.2,
+     "stations": 1
+    }
+   ]
+  },
+  "Lubań": {
+   "pm10": [
+    {
+     "year": 2020,
+     "value": 26.2,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2020,
+     "value": 10.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Nowa Ruda": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 37.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 31.5,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 34.1,
+     "stations": 1
+    }
+   ]
+  },
+  "Oława": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 23.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 17.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 22.3,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 13.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 12.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 12.3,
+     "stations": 1
+    }
+   ]
+  },
+  "Oleśnica": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 21.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 18.9,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 20.4,
+     "stations": 1
+    }
+   ]
+  },
+  "Osieczów": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 17.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 16,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 14.3,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 12.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 11.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 9.7,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 6.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 5.4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 5.3,
+     "stations": 1
+    }
+   ]
+  },
+  "Polkowice": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 20.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 16.7,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 19,
+     "stations": 1
+    }
+   ]
+  },
+  "Środa Śląska": {
+   "pm10": [
+    {
+     "year": 2020,
+     "value": 24,
+     "stations": 1
+    },
+    {
+     "year": 2021,
+     "value": 27.2,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2020,
+     "value": 19,
+     "stations": 1
+    },
+    {
+     "year": 2021,
+     "value": 23.2,
+     "stations": 1
+    }
+   ]
+  },
+  "Świdnica": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 21.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 18.4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 21.4,
+     "stations": 1
+    }
+   ]
+  },
+  "Szczawno-Zdrój": {
+   "pm10": [
+    {
+     "year": 2021,
+     "value": 21.9,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 21,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 19.1,
+     "stations": 1
+    }
+   ]
+  },
+  "Ząbkowice Śląskie": {
+   "pm10": [
+    {
+     "year": 2020,
+     "value": 17.2,
+     "stations": 1
+    }
+   ]
+  },
+  "Zgorzelec": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 21.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 18.9,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 20.7,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 15.8,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 13.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 14.6,
+     "stations": 1
+    }
+   ]
+  },
+  "Bydgoszcz": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 24.4,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 21.3,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 20.7,
+     "stations": 2
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 13.1,
+     "stations": 3
+    },
+    {
+     "year": 2023,
+     "value": 13.3,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 13.4,
+     "stations": 3
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 20.1,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 20.8,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 14.5,
+     "stations": 3
+    }
+   ]
+  },
+  "Toruń": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 23.6,
+     "stations": 3
+    },
+    {
+     "year": 2023,
+     "value": 19.7,
+     "stations": 3
+    },
+    {
+     "year": 2024,
+     "value": 20.5,
+     "stations": 3
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 16.2,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 13.8,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 14,
+     "stations": 2
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 14.9,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 14.8,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 14.6,
+     "stations": 2
+    }
+   ]
+  },
+  "Włocławek": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 23,
+     "stations": 3
+    },
+    {
+     "year": 2023,
+     "value": 20.1,
+     "stations": 3
+    },
+    {
+     "year": 2024,
+     "value": 20.2,
+     "stations": 3
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 17.5,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 17.7,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 17,
+     "stations": 2
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 16.4,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 16,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 15.8,
+     "stations": 2
+    }
+   ]
+  },
+  "Brodnica": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 23.8,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 21.8,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 21.3,
+     "stations": 1
+    }
+   ]
+  },
+  "Chełmno": {
+   "pm10": [
+    {
+     "year": 2020,
+     "value": 18.5,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2020,
+     "value": 14.6,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2020,
+     "value": 9.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Ciechocinek": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 20.2,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 17.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 18.1,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2021,
+     "value": 10.6,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 8.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 8.6,
+     "stations": 1
+    }
+   ]
+  },
+  "Grudziądz": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 29.3,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 24,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 24.6,
+     "stations": 2
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 17.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 15.4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 15.2,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2021,
+     "value": 15.6,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 15,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 18.1,
+     "stations": 1
+    }
+   ]
+  },
+  "Inowrocław": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 20.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 19.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 18.9,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2021,
+     "value": 12.6,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 15.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 12.6,
+     "stations": 1
+    }
+   ]
+  },
+  "Koniczynka": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 23.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 20.8,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 20.8,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 7.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 7.9,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 7.4,
+     "stations": 1
+    }
+   ]
+  },
+  "Wieniec-Zdrój": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 19.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 17.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 16.3,
+     "stations": 1
+    }
+   ]
+  },
+  "Zielonka": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 13.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 12.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 11.9,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 8.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 8.4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 8.1,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 4.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 4.9,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 4.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Lublin": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 22.5,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 20.8,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 22,
+     "stations": 2
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 17,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 15,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 15.5,
+     "stations": 2
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 17.2,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 18.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 19.8,
+     "stations": 1
+    }
+   ]
+  },
+  "Biała Podlaska": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 26.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 21.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 22.7,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 19.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 16.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 16.3,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2021,
+     "value": 13.7,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 15.4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 13.3,
+     "stations": 1
+    }
+   ]
+  },
+  "Florianka": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 14.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 13.7,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 16,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 3.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 2.8,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 3.2,
+     "stations": 1
+    }
+   ]
+  },
+  "Kraśnik": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 24.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 19.7,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 22.3,
+     "stations": 1
+    }
+   ]
+  },
+  "Krasnobród": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 19.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 16.7,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 20,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2020,
+     "value": 12.4,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2020,
+     "value": 3.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Puławy": {
+   "pm10": [
+    {
+     "year": 2020,
+     "value": 21.3,
+     "stations": 1
+    },
+    {
+     "year": 2021,
+     "value": 23,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2020,
+     "value": 12.5,
+     "stations": 1
+    },
+    {
+     "year": 2021,
+     "value": 11.7,
+     "stations": 1
+    }
+   ]
+  },
+  "Radzyń Podlaski": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 23.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 20.9,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 23.9,
+     "stations": 1
+    }
+   ]
+  },
+  "Zamość": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 21.2,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 19.7,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 22.1,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 16.2,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 14.5,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 16.4,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 12.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 13.4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 11.6,
+     "stations": 1
+    }
+   ]
+  },
+  "Gorzów Wielkopolski": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 20.1,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 18.8,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 21.4,
+     "stations": 2
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 13.9,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 12.8,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 14.1,
+     "stations": 2
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 19.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 15.4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 17.4,
+     "stations": 1
+    }
+   ]
+  },
+  "Zielona Góra": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 18.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 16,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 20.7,
+     "stations": 2
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 10.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 10.7,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 14,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 10.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 10.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 11.4,
+     "stations": 1
+    }
+   ]
+  },
+  "Smolary Bytnickie": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 16.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 15.4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 17.3,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 4.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 3.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 3.7,
+     "stations": 1
+    }
+   ]
+  },
+  "Sulęcin": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 24.2,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 21,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 23.7,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 8.2,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 5.9,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 6.1,
+     "stations": 1
+    }
+   ]
+  },
+  "Świebodzin": {
+   "pm10": [
+    {
+     "year": 2020,
+     "value": 20.8,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2020,
+     "value": 16.1,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2020,
+     "value": 5.2,
+     "stations": 1
+    }
+   ]
+  },
+  "Wschowa": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 23.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 20.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 21.5,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 18.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 15.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 12.8,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 12.8,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 12.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 10.6,
+     "stations": 1
+    }
+   ]
+  },
+  "Żary": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 18.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 15.8,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 21,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 10.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 9.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 12.6,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 13.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 12.5,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 12.2,
+     "stations": 1
+    }
+   ]
+  },
+  "Łódź": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 28.2,
+     "stations": 4
+    },
+    {
+     "year": 2023,
+     "value": 23.4,
+     "stations": 4
+    },
+    {
+     "year": 2024,
+     "value": 21.9,
+     "stations": 3
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 17.7,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 15,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 13.3,
+     "stations": 2
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 23.1,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 18.3,
+     "stations": 3
+    },
+    {
+     "year": 2024,
+     "value": 17.2,
+     "stations": 3
+    }
+   ]
+  },
+  "Pabianice": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 29.6,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 25.5,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 27.7,
+     "stations": 2
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 16.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 16.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 13.8,
+     "stations": 1
+    }
+   ]
+  },
+  "Zgierz": {
+   "pm10": [
+    {
+     "year": 2020,
+     "value": 32.6,
+     "stations": 1
+    },
+    {
+     "year": 2021,
+     "value": 38.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 28.1,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2020,
+     "value": 23.3,
+     "stations": 1
+    },
+    {
+     "year": 2021,
+     "value": 21.4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 20.6,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 13.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 13.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 13.1,
+     "stations": 1
+    }
+   ]
+  },
+  "Brzeziny": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 30.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 28.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 27.9,
+     "stations": 1
+    }
+   ]
+  },
+  "Gajew": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 23.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 20.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 19.5,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 8.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 8.9,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 8.1,
+     "stations": 1
+    }
+   ]
+  },
+  "Kutno": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 25.2,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 22.8,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 24.3,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 17,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 16,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 18.6,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2021,
+     "value": 16.5,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 14.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 14.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Łowicz": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 28,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 26.7,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 28.3,
+     "stations": 1
+    }
+   ]
+  },
+  "Parzniewice": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 20.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 21.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 22.6,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 9.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 9.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 8.6,
+     "stations": 1
+    }
+   ]
+  },
+  "Piotrków Trybunalski": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 27.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 27.9,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 29.5,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 20.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 17.7,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 21.4,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 16.8,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 14.9,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 15.2,
+     "stations": 1
+    }
+   ]
+  },
+  "Radomsko": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 32,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 29.5,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 31.4,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 23.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 19.8,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 17.4,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 16.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 15.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 14.1,
+     "stations": 1
+    }
+   ]
+  },
+  "Rawa Mazowiecka": {
+   "pm10": [
+    {
+     "year": 2021,
+     "value": 30.1,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 28.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 25.8,
+     "stations": 1
+    }
+   ]
+  },
+  "Sieradz": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 26.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 25.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 27.1,
+     "stations": 1
+    }
+   ]
+  },
+  "Skierniewice": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 27.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 27.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 27.3,
+     "stations": 1
+    }
+   ]
+  },
+  "Tomaszów Mazowiecki": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 27.2,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 26.4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 26.4,
+     "stations": 1
+    }
+   ]
+  },
+  "Zduńska Wola": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 31.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 29.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 30.2,
+     "stations": 1
+    }
+   ]
+  },
+  "Kraków": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 28.3,
+     "stations": 7
+    },
+    {
+     "year": 2023,
+     "value": 25.2,
+     "stations": 8
+    },
+    {
+     "year": 2024,
+     "value": 26.3,
+     "stations": 7
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 18.9,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 17.1,
+     "stations": 3
+    },
+    {
+     "year": 2024,
+     "value": 17.5,
+     "stations": 3
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 26.3,
+     "stations": 3
+    },
+    {
+     "year": 2023,
+     "value": 29,
+     "stations": 4
+    },
+    {
+     "year": 2024,
+     "value": 30.3,
+     "stations": 3
+    }
+   ]
+  },
+  "Tarnów": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 24.1,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 21.8,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 21.5,
+     "stations": 2
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 18.1,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 14.5,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 14.5,
+     "stations": 2
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 22.3,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 21.6,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 21.6,
+     "stations": 2
+    }
+   ]
+  },
+  "Bochnia": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 25.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 21.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 23.7,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 19.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 17,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 17.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Gorlice": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 21.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 19.4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 20.7,
+     "stations": 1
+    }
+   ]
+  },
+  "Krynica-Zdrój": {
+   "pm10": [
+    {
+     "year": 2020,
+     "value": 17,
+     "stations": 1
+    }
+   ]
+  },
+  "Niepołomice": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 26.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 21.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 21.9,
+     "stations": 1
+    }
+   ]
+  },
+  "Nowy Sącz": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 30.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 26,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 26.2,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 24,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 20.4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 18.8,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2020,
+     "value": 15.9,
+     "stations": 1
+    },
+    {
+     "year": 2021,
+     "value": 16.1,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 21.6,
+     "stations": 1
+    }
+   ]
+  },
+  "Nowy Targ": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 33.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 27.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 28.7,
+     "stations": 1
+    }
+   ]
+  },
+  "Olkusz": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 24.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 20.7,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 22.2,
+     "stations": 1
+    }
+   ]
+  },
+  "Oświęcim": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 30.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 23.7,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 26.9,
+     "stations": 1
+    }
+   ]
+  },
+  "Rabka-Zdrój": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 23.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 19.5,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 20,
+     "stations": 1
+    }
+   ]
+  },
+  "Skawina": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 28.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 20.8,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 22.2,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 17.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 16.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 15.6,
+     "stations": 1
+    }
+   ]
+  },
+  "Sucha Beskidzka": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 37,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 28.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 26.8,
+     "stations": 1
+    }
+   ]
+  },
+  "Szymbark": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 18.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 13.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 13.6,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 4.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 3.9,
+     "stations": 1
+    }
+   ]
+  },
+  "Trzebinia": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 23.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 20.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 21.5,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 18.2,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 15.4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 15.6,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2021,
+     "value": 16.9,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 14,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 12.9,
+     "stations": 1
+    }
+   ]
+  },
+  "Tuchów": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 28.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 25.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 26.3,
+     "stations": 1
+    }
+   ]
+  },
+  "Zabierzów": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 30.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 25.9,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 29.3,
+     "stations": 1
+    }
+   ]
+  },
+  "Zakopane": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 23.8,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 20.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 20.1,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 19.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 14.4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 14.3,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 17.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 16.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 17.4,
+     "stations": 1
+    }
+   ]
+  },
+  "Warszawa": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 24.8,
+     "stations": 6
+    },
+    {
+     "year": 2023,
+     "value": 22.2,
+     "stations": 6
+    },
+    {
+     "year": 2024,
+     "value": 23.2,
+     "stations": 7
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 15.1,
+     "stations": 5
+    },
+    {
+     "year": 2023,
+     "value": 15.6,
+     "stations": 5
+    },
+    {
+     "year": 2024,
+     "value": 14.7,
+     "stations": 6
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 27.3,
+     "stations": 3
+    },
+    {
+     "year": 2023,
+     "value": 24.9,
+     "stations": 4
+    },
+    {
+     "year": 2024,
+     "value": 23.3,
+     "stations": 4
+    }
+   ]
+  },
+  "Płock": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 21.8,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 18.6,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 21.8,
+     "stations": 2
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 15,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 13.2,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 14.8,
+     "stations": 2
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 12.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 14.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 12.1,
+     "stations": 1
+    }
+   ]
+  },
+  "Radom": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 26.2,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 21.7,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 24.9,
+     "stations": 2
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 18.1,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 16.4,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 17.1,
+     "stations": 2
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 18,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 18.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 16.4,
+     "stations": 1
+    }
+   ]
+  },
+  "Guty Duże": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 16.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 11.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 17.9,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2020,
+     "value": 12.9,
+     "stations": 1
+    },
+    {
+     "year": 2021,
+     "value": 13.1,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 11.5,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 4.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 4.8,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 4.8,
+     "stations": 1
+    }
+   ]
+  },
+  "Legionowo": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 23.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 19.8,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 20.7,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 18.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 16.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 14.2,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 12.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 13.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 12,
+     "stations": 1
+    }
+   ]
+  },
+  "Mińsk Mazowiecki": {
+   "pm10": [
+    {
+     "year": 2020,
+     "value": 24.1,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2020,
+     "value": 19.3,
+     "stations": 1
+    }
+   ]
+  },
+  "Ostrołęka": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 22.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 19.7,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 21.7,
+     "stations": 1
+    }
+   ]
+  },
+  "Otwock": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 26.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 22.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 21.8,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 18.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 19.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 15.8,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 13.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 12.9,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 12.6,
+     "stations": 1
+    }
+   ]
+  },
+  "Piastów": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 23,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 21.5,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 22,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 16.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 16.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 14.1,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 18.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 18,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 19.2,
+     "stations": 1
+    }
+   ]
+  },
+  "Siedlce": {
+   "pm10": [
+    {
+     "year": 2021,
+     "value": 26.1,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 25.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 22.5,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2021,
+     "value": 19.7,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 16.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 16.2,
+     "stations": 1
+    }
+   ]
+  },
+  "Żyrardów": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 24.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 20.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 21.8,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 17.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 15.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 15.3,
+     "stations": 1
+    }
+   ]
+  },
+  "Opole": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 19.8,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 18.7,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 23.5,
+     "stations": 2
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 15.3,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 14,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 15.8,
+     "stations": 2
+    }
+   ],
+   "no2": [
+    {
+     "year": 2020,
+     "value": 13.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 10.5,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 13.2,
+     "stations": 1
+    }
+   ]
+  },
+  "Głubczyce": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 23.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 19.8,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 30,
+     "stations": 1
+    }
+   ]
+  },
+  "Kędzierzyn-Koźle": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 21.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 19.9,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 21.8,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 16.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 14.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 14.6,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 13.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 12.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 13.2,
+     "stations": 1
+    }
+   ]
+  },
+  "Kluczbork": {
+   "pm10": [
+    {
+     "year": 2021,
+     "value": 25,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 23.4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 21.5,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 15.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 14.7,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 14.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Nysa": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 28.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 22,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 25.1,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2021,
+     "value": 21,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 20.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 15.3,
+     "stations": 1
+    }
+   ]
+  },
+  "Olesno": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 27.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 23.4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 27.3,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 16.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 12.9,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 11.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Prudnik": {
+   "pm10": [
+    {
+     "year": 2020,
+     "value": 26.2,
+     "stations": 1
+    }
+   ]
+  },
+  "Zdzieszowice": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 31.8,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 26.5,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 30.1,
+     "stations": 1
+    }
+   ]
+  },
+  "Rzeszów": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 27.1,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 21.4,
+     "stations": 4
+    },
+    {
+     "year": 2024,
+     "value": 21.8,
+     "stations": 4
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 17.5,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 15.4,
+     "stations": 4
+    },
+    {
+     "year": 2024,
+     "value": 15.2,
+     "stations": 4
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 20,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 18.9,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 18.7,
+     "stations": 2
+    }
+   ]
+  },
+  "Dębica": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 27.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 22.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 26.5,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 18.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 17.4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 19.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Iwonicz-Zdrój": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 15.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 15.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 17.3,
+     "stations": 1
+    }
+   ]
+  },
+  "Jarosław": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 23.2,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 20.9,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 23.6,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 16.2,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 14.7,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 15.4,
+     "stations": 1
+    }
+   ]
+  },
+  "Jasło": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 20.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 18,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 20.6,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 13,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 11.9,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 12.5,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 9.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 8.8,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 10.8,
+     "stations": 1
+    }
+   ]
+  },
+  "Krosno": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 22.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 19.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 23.8,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 12.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 11.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 10.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Mielec": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 25.8,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 21,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 24.5,
+     "stations": 2
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 16.2,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 15.8,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 17.7,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 11.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 10.7,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 11.2,
+     "stations": 1
+    }
+   ]
+  },
+  "Nisko": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 23.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 19.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 22.6,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 17.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 15.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 16.6,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 8.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 8.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 8.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Polańczyk": {
+   "pm10": [
+    {
+     "year": 2020,
+     "value": 12.5,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2020,
+     "value": 8.8,
+     "stations": 1
+    }
+   ]
+  },
+  "Przemyśl": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 21.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 17.8,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 22.2,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 12.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 12.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 16.9,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 10.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 8.8,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 9.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Rymanów-Zdrój": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 15.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 15,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 14.3,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 8.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 8.4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 9.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Sanok": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 21.2,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 18,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 21.7,
+     "stations": 1
+    }
+   ]
+  },
+  "Stalowa Wola": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 22.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 20.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 22,
+     "stations": 1
+    }
+   ]
+  },
+  "Tarnobrzeg": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 22.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 21,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 23.8,
+     "stations": 1
+    }
+   ]
+  },
+  "Białystok": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 19.3,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 17.5,
+     "stations": 3
+    },
+    {
+     "year": 2024,
+     "value": 19.6,
+     "stations": 3
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 13.4,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 11.9,
+     "stations": 4
+    },
+    {
+     "year": 2024,
+     "value": 12.8,
+     "stations": 4
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 12.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 13.9,
+     "stations": 3
+    },
+    {
+     "year": 2024,
+     "value": 16.3,
+     "stations": 2
+    }
+   ]
+  },
+  "Borsukowizna": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 8.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 7.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 8.9,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 6.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 5.9,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 6.8,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 2.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 2.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 2.7,
+     "stations": 1
+    }
+   ]
+  },
+  "Grajewo": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 20.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 19.4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 17.3,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 15.8,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 13.9,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 12.4,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 10.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 10.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 10.3,
+     "stations": 1
+    }
+   ]
+  },
+  "Łomża": {
+   "pm10": [
+    {
+     "year": 2021,
+     "value": 30.8,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 30.8,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 24.4,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2021,
+     "value": 24.6,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 20,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 16.7,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2021,
+     "value": 12.9,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 11.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 10.9,
+     "stations": 1
+    }
+   ]
+  },
+  "Słupsk": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 17.2,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 14.7,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 15.2,
+     "stations": 1
+    }
+   ]
+  },
+  "Gliwice": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 27.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 22,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 29,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 19.8,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 17.8,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 21.2,
+     "stations": 1
+    }
+   ]
+  },
+  "Katowice": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 29.9,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 26.7,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 30,
+     "stations": 2
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 20.2,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 18.4,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 19.8,
+     "stations": 2
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 34.7,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 35.6,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 35.4,
+     "stations": 2
+    }
+   ]
+  },
+  "Sosnowiec": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 24.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 23.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 25.7,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 18.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 16.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 17.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Tychy": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 24.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 21,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 27,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 18.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 17,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 17.8,
+     "stations": 1
+    }
+   ]
+  },
+  "Zabrze": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 27.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 21.7,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 25,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 18.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 18.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 18.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Rybnik": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 29.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 24.5,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 25.7,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 20.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 19.7,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 19.8,
+     "stations": 1
+    }
+   ]
+  },
+  "Żory": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 29.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 26.4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 28.4,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 21.8,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 19.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 20.1,
+     "stations": 1
+    }
+   ]
+  },
+  "Bielsko-Biała": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 22.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 17.7,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 19.2,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 20.3,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 16.8,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 17.6,
+     "stations": 2
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 25,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 18.9,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 19.5,
+     "stations": 2
+    }
+   ]
+  },
+  "Częstochowa": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 27.5,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 24.1,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 25.6,
+     "stations": 2
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2021,
+     "value": 21.1,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 21.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 19.2,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 22.2,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 22,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 20.6,
+     "stations": 2
+    }
+   ]
+  },
+  "Goczałkowice-Zdrój": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 26.8,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 19.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 22.5,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 23.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 15.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 17.7,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 14,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 12.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 12.2,
+     "stations": 1
+    }
+   ]
+  },
+  "Godów": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 28.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 22.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 25.8,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 22.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 16.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 18.8,
+     "stations": 1
+    }
+   ]
+  },
+  "Knurów": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 29.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 24.8,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 28.7,
+     "stations": 1
+    }
+   ]
+  },
+  "Lubliniec": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 25.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 20.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 22.8,
+     "stations": 1
+    }
+   ]
+  },
+  "Myszków": {
+   "pm10": [
+    {
+     "year": 2021,
+     "value": 37,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 26,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 26,
+     "stations": 1
+    }
+   ]
+  },
+  "Pszczyna": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 37.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 27.9,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 30.7,
+     "stations": 1
+    }
+   ]
+  },
+  "Racibórz": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 28.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 23.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 28,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 23.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 19.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 19,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2020,
+     "value": 17.6,
+     "stations": 1
+    },
+    {
+     "year": 2021,
+     "value": 18.1,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 16.8,
+     "stations": 1
+    }
+   ]
+  },
+  "Tarnowskie Góry": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 25.2,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 21.5,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 23.2,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2020,
+     "value": 19.6,
+     "stations": 1
+    },
+    {
+     "year": 2021,
+     "value": 20.9,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 17.6,
+     "stations": 1
+    }
+   ]
+  },
+  "Ustroń": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 16.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 14.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 15.1,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 11,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 10,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 10.1,
+     "stations": 1
+    }
+   ]
+  },
+  "Wodzisław Śląski": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 31.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 27.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 25.5,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 17.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 15.8,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 15.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Zawiercie": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 30.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 28.4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 29.8,
+     "stations": 1
+    }
+   ]
+  },
+  "Złoty Potok": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 19.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 17.5,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 22.2,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 13.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 12.7,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 14,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 7.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 6.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 6.4,
+     "stations": 1
+    }
+   ]
+  },
+  "Żywiec": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 32.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 27.5,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 28.8,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2024,
+     "value": 18.8,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 14.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 13.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 12.8,
+     "stations": 1
+    }
+   ]
+  },
+  "Kielce": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 24.5,
+     "stations": 3
+    },
+    {
+     "year": 2023,
+     "value": 22,
+     "stations": 3
+    },
+    {
+     "year": 2024,
+     "value": 23,
+     "stations": 3
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 17,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 16,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 15.4,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 25.7,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 23,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 19,
+     "stations": 2
+    }
+   ]
+  },
+  "Busko-Zdrój": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 21.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 18.8,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 22.5,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 16.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 14.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 15.9,
+     "stations": 1
+    }
+   ]
+  },
+  "Gołuchów": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 19,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 15.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 18.4,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 7.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 6.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 6.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Jędrzejów": {
+   "pm10": [
+    {
+     "year": 2020,
+     "value": 28.2,
+     "stations": 1
+    }
+   ]
+  },
+  "Małogoszcz": {
+   "pm10": [
+    {
+     "year": 2020,
+     "value": 29.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 25.8,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 27.1,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2020,
+     "value": 10.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Ostrowiec Świętokrzyski": {
+   "pm10": [
+    {
+     "year": 2020,
+     "value": 23.5,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2020,
+     "value": 17.4,
+     "stations": 1
+    }
+   ]
+  },
+  "Ożarów": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 24.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 22.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 20.2,
+     "stations": 1
+    }
+   ]
+  },
+  "Połaniec": {
+   "pm10": [
+    {
+     "year": 2021,
+     "value": 28.1,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 23.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 24.2,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2024,
+     "value": 18.2,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2020,
+     "value": 12.9,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 11.7,
+     "stations": 1
+    }
+   ]
+  },
+  "Solec Zdrój": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 16.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 14.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 17.7,
+     "stations": 1
+    }
+   ]
+  },
+  "Starachowice": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 23.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 19.7,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 23.5,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 20.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 14.7,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 16.6,
+     "stations": 1
+    }
+   ]
+  },
+  "Olsztyn": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 16.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 16.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 19.7,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 11.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 12.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 14.7,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 11.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 10.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 10.6,
+     "stations": 1
+    }
+   ]
+  },
+  "Elbląg": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 20.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 17,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 19.7,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 13.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 11.4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 12.8,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 10.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 10.4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 9.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Biskupiec": {
+   "pm10": [
+    {
+     "year": 2020,
+     "value": 20.8,
+     "stations": 1
+    },
+    {
+     "year": 2021,
+     "value": 20.9,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2020,
+     "value": 16.1,
+     "stations": 1
+    },
+    {
+     "year": 2021,
+     "value": 17.6,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2020,
+     "value": 10,
+     "stations": 1
+    },
+    {
+     "year": 2021,
+     "value": 9.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Ełk": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 19.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 17,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 17.2,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 12.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 12.8,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 13.5,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 9.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 9.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 8.6,
+     "stations": 1
+    }
+   ]
+  },
+  "Glitajny": {
+   "pm10": [
+    {
+     "year": 2020,
+     "value": 17.3,
+     "stations": 1
+    }
+   ]
+  },
+  "Gołdap": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 20.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 18.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 18.9,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2020,
+     "value": 7.3,
+     "stations": 1
+    },
+    {
+     "year": 2021,
+     "value": 8.4,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 11.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Iława": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 22.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 19,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 21.3,
+     "stations": 1
+    }
+   ]
+  },
+  "Nidzica": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 22.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 20.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 22.3,
+     "stations": 1
+    }
+   ]
+  },
+  "Ostróda": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 19.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 21.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 19.3,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 14,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 12.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 13.5,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 11.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 10.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 12,
+     "stations": 1
+    }
+   ]
+  },
+  "Diabla Góra": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 13.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 11.8,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 13.7,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 9.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 8.7,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 9.7,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 3.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 3.4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 2.9,
+     "stations": 1
+    }
+   ]
+  },
+  "Poznań": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 23.3,
+     "stations": 3
+    },
+    {
+     "year": 2023,
+     "value": 20.1,
+     "stations": 3
+    },
+    {
+     "year": 2024,
+     "value": 21.4,
+     "stations": 4
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 16,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 13.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 15.8,
+     "stations": 2
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 26.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 15.5,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 15.4,
+     "stations": 2
+    }
+   ]
+  },
+  "Kalisz": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 26.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 23.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 23.4,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 18.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 16.9,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 18.2,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 13.8,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 13.5,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 12.3,
+     "stations": 1
+    }
+   ]
+  },
+  "Borówiec": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 24.8,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 22.8,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 23.4,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 10.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 10.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 9.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Gniezno": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 24.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 22.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 23.7,
+     "stations": 1
+    }
+   ]
+  },
+  "Konin": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 25.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 24.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 25.7,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 13.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 13.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 11.2,
+     "stations": 1
+    }
+   ]
+  },
+  "Koziegłowy": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 24.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 21.5,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 21.9,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 13.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 13.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 12.8,
+     "stations": 1
+    }
+   ]
+  },
+  "Leszno": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 23,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 19.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 22.2,
+     "stations": 1
+    }
+   ]
+  },
+  "Nowy Tomyśl": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 28.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 25.5,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 24.2,
+     "stations": 1
+    }
+   ]
+  },
+  "Ostrów Wielkopolski": {
+   "pm10": [
+    {
+     "year": 2021,
+     "value": 30.5,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 28.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 23.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Piła": {
+   "pm10": [
+    {
+     "year": 2021,
+     "value": 22.8,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 22.7,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 18.4,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2021,
+     "value": 13.1,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 12.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 9.6,
+     "stations": 1
+    }
+   ]
+  },
+  "Pleszew": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 30.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 31.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 26.6,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 20.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 19.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 18.2,
+     "stations": 1
+    }
+   ]
+  },
+  "Tarnowo Podgórne": {
+   "pm10": [
+    {
+     "year": 2020,
+     "value": 20,
+     "stations": 1
+    },
+    {
+     "year": 2021,
+     "value": 22.8,
+     "stations": 1
+    }
+   ]
+  },
+  "Wągrowiec": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 27.8,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 23.5,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 23.3,
+     "stations": 1
+    }
+   ]
+  },
+  "Koszalin": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 17.8,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 16.8,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 16.2,
+     "stations": 2
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 10.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 11.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 9.7,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 14.6,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 13.5,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 13.4,
+     "stations": 2
+    }
+   ]
+  },
+  "Kołobrzeg": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 16.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 17.9,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 16.9,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2021,
+     "value": 10.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 10.1,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2021,
+     "value": 8.8,
+     "stations": 1
+    }
+   ]
+  },
+  "Myślibórz": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 19.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 21.5,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 21.5,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 14.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 15,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 15.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Połczyn-Zdrój": {
+   "pm10": [
+    {
+     "year": 2020,
+     "value": 12.3,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2020,
+     "value": 9,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2020,
+     "value": 2.8,
+     "stations": 1
+    }
+   ]
+  },
+  "Szczecinek": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 19.1,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 18.5,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 18.6,
+     "stations": 2
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 11.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 12.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 13,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 11.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 10.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 13.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Kostrza": {
+   "pm10": [
+    {
+     "year": 2021,
+     "value": 27.6,
+     "stations": 1
+    }
+   ]
+  },
+  "Milicz": {
+   "pm10": [
+    {
+     "year": 2021,
+     "value": 24.1,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2021,
+     "value": 20.8,
+     "stations": 1
+    }
+   ]
+  },
+  "Trzebnica": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 22.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 15.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 16.3,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 11.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 9.8,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 9.6,
+     "stations": 1
+    }
+   ]
+  },
+  "Nakło nad Notecią": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 25.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 21.9,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 21.4,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 17.8,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 16.7,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 15.8,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 12.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 12.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 12.6,
+     "stations": 1
+    }
+   ]
+  },
+  "Solec Kujawski": {
+   "pm10": [
+    {
+     "year": 2021,
+     "value": 25.1,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 23.9,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2021,
+     "value": 20.9,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 19.1,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2021,
+     "value": 11.7,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 11.3,
+     "stations": 1
+    }
+   ]
+  },
+  "Chełm": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 20.2,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 19.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 20.7,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 15.2,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 14.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 14.6,
+     "stations": 1
+    }
+   ]
+  },
+  "Nałęczów": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 20.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 18.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 20.2,
+     "stations": 1
+    }
+   ]
+  },
+  "Gubin": {
+   "pm10": [
+    {
+     "year": 2021,
+     "value": 20.2,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2021,
+     "value": 16.8,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2021,
+     "value": 6.8,
+     "stations": 1
+    }
+   ]
+  },
+  "Nowa Sól": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 22.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 18.8,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 25.7,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 16.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 17.4,
+     "stations": 1
+    }
+   ]
+  },
+  "Bełchatów": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 22.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 22.5,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 24.2,
+     "stations": 1
+    }
+   ]
+  },
+  "Łask": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 26.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 25.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 27.2,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 20.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 17.7,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 18.3,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2021,
+     "value": 15.1,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 13.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Opoczno": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 27.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 25.7,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 26.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Uniejów": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 22.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 23.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 23.8,
+     "stations": 1
+    }
+   ]
+  },
+  "Wieluń": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 24.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 23.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 25.3,
+     "stations": 1
+    }
+   ]
+  },
+  "Mszana Dolna": {
+   "pm10": [
+    {
+     "year": 2021,
+     "value": 28.8,
+     "stations": 1
+    }
+   ]
+  },
+  "Belsk Duży": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 19,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 18.5,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 18.9,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 8.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 6.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 8.4,
+     "stations": 1
+    }
+   ]
+  },
+  "Biała": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 21.8,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 20.9,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 23.6,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2023,
+     "value": 14.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 14.4,
+     "stations": 1
+    }
+   ]
+  },
+  "Konstancin-Jeziorna": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 20.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 17.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 19.1,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 14.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 12.9,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 12.6,
+     "stations": 1
+    }
+   ]
+  },
+  "Sierpc": {
+   "pm10": [
+    {
+     "year": 2021,
+     "value": 27.4,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 23.9,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2021,
+     "value": 22.2,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 18.1,
+     "stations": 1
+    }
+   ]
+  },
+  "Brzeg": {
+   "pm10": [
+    {
+     "year": 2021,
+     "value": 24.8,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 21.8,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 20.3,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2021,
+     "value": 19,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2021,
+     "value": 14.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Latoszyn": {
+   "pm10": [
+    {
+     "year": 2021,
+     "value": 21.5,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2021,
+     "value": 15.9,
+     "stations": 1
+    }
+   ]
+  },
+  "Augustów": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 20.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 18.5,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 20.8,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 16.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 14.7,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 16.6,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 7.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 8.4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 8.2,
+     "stations": 1
+    }
+   ]
+  },
+  "Suwałki": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 17.2,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 15.8,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 15.7,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 12,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 8.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 10.8,
+     "stations": 1
+    }
+   ]
+  },
+  "Gdańsk": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 19.7,
+     "stations": 3
+    },
+    {
+     "year": 2023,
+     "value": 15.1,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 17.2,
+     "stations": 2
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 13.8,
+     "stations": 4
+    },
+    {
+     "year": 2023,
+     "value": 11.1,
+     "stations": 3
+    },
+    {
+     "year": 2024,
+     "value": 12.7,
+     "stations": 3
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 16.7,
+     "stations": 3
+    },
+    {
+     "year": 2023,
+     "value": 16.4,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 15.6,
+     "stations": 2
+    }
+   ]
+  },
+  "Gdynia": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 18.7,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 16.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 18.2,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 14.2,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 12.9,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 14.7,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 11.3,
+     "stations": 2
+    },
+    {
+     "year": 2023,
+     "value": 11,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 11.6,
+     "stations": 1
+    }
+   ]
+  },
+  "Sopot": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 16.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 14.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 17,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 12.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 11.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 13.2,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 14.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 13.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 13.4,
+     "stations": 1
+    }
+   ]
+  },
+  "Chojnice": {
+   "pm10": [
+    {
+     "year": 2021,
+     "value": 22.6,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 21.6,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2021,
+     "value": 13.1,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 11.6,
+     "stations": 1
+    }
+   ]
+  },
+  "Kościerzyna": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 22.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 17.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 20.5,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 13.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 12.5,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 13.3,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 13.4,
+     "stations": 1
+    }
+   ]
+  },
+  "Kwidzyn": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 19.3,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 16.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 18.8,
+     "stations": 1
+    }
+   ]
+  },
+  "Lębork": {
+   "pm10": [
+    {
+     "year": 2021,
+     "value": 24.2,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 23.2,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 20,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2021,
+     "value": 16,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 19.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 14.9,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2023,
+     "value": 9.9,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 11.7,
+     "stations": 1
+    }
+   ]
+  },
+  "Malbork": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 19.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 15.4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 14.8,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 12.8,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 11.4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 12.1,
+     "stations": 1
+    }
+   ]
+  },
+  "Dąbrowa Górnicza": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 26.8,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 22.7,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 26.2,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2021,
+     "value": 21.8,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 19.2,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 18.3,
+     "stations": 1
+    }
+   ]
+  },
+  "Cieszyn": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 28,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 22.8,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 25,
+     "stations": 1
+    }
+   ]
+  },
+  "Nowiny": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 28.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 27.8,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 29.9,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 14.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 14.5,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 14.6,
+     "stations": 1
+    }
+   ]
+  },
+  "Opatów": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 29.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 26.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 30.6,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2021,
+     "value": 25.3,
+     "stations": 1
+    }
+   ]
+  },
+  "Sandomierz": {
+   "pm10": [
+    {
+     "year": 2021,
+     "value": 23.6,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2021,
+     "value": 20,
+     "stations": 1
+    }
+   ]
+  },
+  "Mosina": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 30,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 26.5,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 25.4,
+     "stations": 1
+    }
+   ]
+  },
+  "Szamotuły": {
+   "pm10": [
+    {
+     "year": 2021,
+     "value": 27.7,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 25,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2021,
+     "value": 21.8,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 20.4,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2021,
+     "value": 10.7,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 11.7,
+     "stations": 1
+    }
+   ]
+  },
+  "Szczecin": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 17.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 18.6,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 20.1,
+     "stations": 2
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 12.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 12.6,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 13,
+     "stations": 2
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 13,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 15.9,
+     "stations": 2
+    },
+    {
+     "year": 2024,
+     "value": 14.6,
+     "stations": 2
+    }
+   ]
+  },
+  "Jedlina-Zdrój": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 19.9,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 17.6,
+     "stations": 1
+    }
+   ]
+  },
+  "Lwówek Śląski": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 29.6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 23.8,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 25.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 19.7,
+     "stations": 1
+    }
+   ]
+  },
+  "Janów Lubelski": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 25.8,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 21.7,
+     "stations": 1
+    }
+   ]
+  },
+  "Żagań": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 16.7,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 7.6,
+     "stations": 1
+    }
+   ]
+  },
+  "Myślenice": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 22.8,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 18.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 20.3,
+     "stations": 1
+    }
+   ]
+  },
+  "Szczawnica": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 26.1,
+     "stations": 1
+    }
+   ]
+  },
+  "Wadowice": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 27.2,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 21.9,
+     "stations": 1
+    }
+   ]
+  },
+  "Rudnik nad Sanem": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 26.7,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 19.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Wejherowo": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 21,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 17.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 17,
+     "stations": 1
+    }
+   ]
+  },
+  "Kazimierza Wielka": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 24.9,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 20.3,
+     "stations": 1
+    }
+   ]
+  },
+  "Pińczów": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 28.7,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 23.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Nowe Miasto Lubawskie": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 32.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 26.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 28,
+     "stations": 1
+    }
+   ]
+  },
+  "Szczytno": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 22.4,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 17.7,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 9.4,
+     "stations": 1
+    }
+   ]
+  },
+  "Kamień Pomorski": {
+   "pm10": [
+    {
+     "year": 2022,
+     "value": 14.1,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 11.2,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 6.8,
+     "stations": 1
+    }
+   ]
+  },
+  "Czerniawa": {
+   "pm10": [
+    {
+     "year": 2023,
+     "value": 11,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 13.8,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 4.2,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 3.9,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 3.7,
+     "stations": 1
+    }
+   ]
+  },
+  "Polanica-Zdrój": {
+   "pm10": [
+    {
+     "year": 2023,
+     "value": 16.9,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2023,
+     "value": 11,
+     "stations": 1
+    }
+   ]
+  },
+  "Strzegom": {
+   "pm10": [
+    {
+     "year": 2023,
+     "value": 20.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 23.9,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2023,
+     "value": 10.5,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 10.6,
+     "stations": 1
+    }
+   ]
+  },
+  "Świecie": {
+   "pm10": [
+    {
+     "year": 2023,
+     "value": 15.8,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 16.8,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2023,
+     "value": 12.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 12.6,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2023,
+     "value": 12,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 7.9,
+     "stations": 1
+    }
+   ]
+  },
+  "Łuków": {
+   "pm10": [
+    {
+     "year": 2023,
+     "value": 18.7,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 19.6,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2023,
+     "value": 16,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 15.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Międzyrzecz": {
+   "pm10": [
+    {
+     "year": 2023,
+     "value": 16.8,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2023,
+     "value": 12.5,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2023,
+     "value": 8.2,
+     "stations": 1
+    }
+   ]
+  },
+  "Muszyna": {
+   "pm10": [
+    {
+     "year": 2023,
+     "value": 16.5,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 17.9,
+     "stations": 1
+    }
+   ]
+  },
+  "Pułtusk": {
+   "pm10": [
+    {
+     "year": 2023,
+     "value": 18.7,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 22.5,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2023,
+     "value": 13.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 14.8,
+     "stations": 1
+    }
+   ]
+  },
+  "Krapkowice": {
+   "pm10": [
+    {
+     "year": 2023,
+     "value": 21,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2023,
+     "value": 15.6,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2023,
+     "value": 14.4,
+     "stations": 1
+    }
+   ]
+  },
+  "Jedlicze": {
+   "pm10": [
+    {
+     "year": 2023,
+     "value": 17.5,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2023,
+     "value": 14.1,
+     "stations": 1
+    }
+   ]
+  },
+  "Ustka": {
+   "pm10": [
+    {
+     "year": 2023,
+     "value": 12.8,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2023,
+     "value": 10.8,
+     "stations": 1
+    }
+   ]
+  },
+  "Łagów": {
+   "pm10": [
+    {
+     "year": 2023,
+     "value": 21.8,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 23.6,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2023,
+     "value": 15.5,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 15.1,
+     "stations": 1
+    }
+   ]
+  },
+  "Włoszczowa": {
+   "pm10": [
+    {
+     "year": 2023,
+     "value": 20.7,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2023,
+     "value": 15.2,
+     "stations": 1
+    }
+   ]
+  },
+  "Kętrzyn": {
+   "pm10": [
+    {
+     "year": 2023,
+     "value": 16.5,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2023,
+     "value": 13,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2023,
+     "value": 7.4,
+     "stations": 1
+    }
+   ]
+  },
+  "Kościan": {
+   "pm10": [
+    {
+     "year": 2023,
+     "value": 22.2,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 23.7,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2023,
+     "value": 17.9,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 17.1,
+     "stations": 1
+    }
+   ]
+  },
+  "Świnoujście": {
+   "pm10": [
+    {
+     "year": 2023,
+     "value": 13.8,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2023,
+     "value": 10.9,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2023,
+     "value": 10,
+     "stations": 1
+    }
+   ]
+  },
+  "Chojnów": {
+   "pm10": [
+    {
+     "year": 2024,
+     "value": 23.5,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2024,
+     "value": 19.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Kudowa-Zdrój": {
+   "pm10": [
+    {
+     "year": 2024,
+     "value": 17.3,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2024,
+     "value": 13.2,
+     "stations": 1
+    }
+   ]
+  },
+  "Lubsko": {
+   "pm10": [
+    {
+     "year": 2024,
+     "value": 16.4,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2024,
+     "value": 11.9,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2024,
+     "value": 5,
+     "stations": 1
+    }
+   ]
+  },
+  "Uście Gorlickie Wysowa": {
+   "pm10": [
+    {
+     "year": 2024,
+     "value": 12.7,
+     "stations": 1
+    }
+   ]
+  },
+  "Strzelce Opolskie": {
+   "pm10": [
+    {
+     "year": 2024,
+     "value": 20.6,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2024,
+     "value": 13.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Boguchwała": {
+   "pm10": [
+    {
+     "year": 2024,
+     "value": 20.5,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2024,
+     "value": 14.3,
+     "stations": 1
+    }
+   ]
+  },
+  "Bytów": {
+   "pm10": [
+    {
+     "year": 2024,
+     "value": 14.6,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2024,
+     "value": 11.3,
+     "stations": 1
+    }
+   ]
+  },
+  "Skarżysko-Kamienna": {
+   "pm10": [
+    {
+     "year": 2024,
+     "value": 26,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2024,
+     "value": 20,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2024,
+     "value": 11.9,
+     "stations": 1
+    }
+   ]
+  },
+  "Działdowo": {
+   "pm10": [
+    {
+     "year": 2024,
+     "value": 25.1,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2024,
+     "value": 18.7,
+     "stations": 1
+    }
+   ]
+  },
+  "Kępno": {
+   "pm10": [
+    {
+     "year": 2024,
+     "value": 24.4,
+     "stations": 1
+    }
+   ]
+  },
+  "Dąbki": {
+   "pm10": [
+    {
+     "year": 2024,
+     "value": 17.1,
+     "stations": 1
+    }
+   ],
+   "pm25": [
+    {
+     "year": 2024,
+     "value": 12.1,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2024,
+     "value": 2.8,
+     "stations": 1
+    }
+   ]
+  },
+  "Jastrzębie-Zdrój": {
+   "pm25": [
+    {
+     "year": 2022,
+     "value": 22.1,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 19.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 20.2,
+     "stations": 1
+    }
+   ],
+   "no2": [
+    {
+     "year": 2022,
+     "value": 23.2,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 22.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 20.5,
+     "stations": 1
+    }
+   ]
+  },
+  "Karpacz": {
+   "no2": [
+    {
+     "year": 2020,
+     "value": 3.5,
+     "stations": 1
+    },
+    {
+     "year": 2022,
+     "value": 4.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 4.1,
+     "stations": 1
+    }
+   ]
+  },
+  "Jarczew": {
+   "no2": [
+    {
+     "year": 2022,
+     "value": 7.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 7.5,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 7.6,
+     "stations": 1
+    }
+   ]
+  },
+  "Kaszów": {
+   "no2": [
+    {
+     "year": 2022,
+     "value": 13.5,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 11.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 12.4,
+     "stations": 1
+    }
+   ]
+  },
+  "Szarów": {
+   "no2": [
+    {
+     "year": 2022,
+     "value": 14.4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 12.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 12.6,
+     "stations": 1
+    }
+   ]
+  },
+  "Granica": {
+   "no2": [
+    {
+     "year": 2022,
+     "value": 5.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 7.1,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 6.8,
+     "stations": 1
+    }
+   ]
+  },
+  "Krempna": {
+   "no2": [
+    {
+     "year": 2022,
+     "value": 4,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 3.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 3.6,
+     "stations": 1
+    }
+   ]
+  },
+  "Święty Krzyż": {
+   "no2": [
+    {
+     "year": 2020,
+     "value": 3.6,
+     "stations": 1
+    }
+   ]
+  },
+  "Krzyżówka": {
+   "no2": [
+    {
+     "year": 2022,
+     "value": 6.7,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 7.3,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 6.9,
+     "stations": 1
+    }
+   ]
+  },
+  "Widuchowa": {
+   "no2": [
+    {
+     "year": 2022,
+     "value": 6,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 5,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 5.2,
+     "stations": 1
+    }
+   ]
+  },
+  "Łeba": {
+   "no2": [
+    {
+     "year": 2022,
+     "value": 3.8,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 3.6,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 3.7,
+     "stations": 1
+    }
+   ]
+  },
+  "Liniewko Kościerskie": {
+   "no2": [
+    {
+     "year": 2022,
+     "value": 5.9,
+     "stations": 1
+    },
+    {
+     "year": 2023,
+     "value": 5.4,
+     "stations": 1
+    },
+    {
+     "year": 2024,
+     "value": 8.7,
+     "stations": 1
+    }
+   ]
+  }
+ }
+}

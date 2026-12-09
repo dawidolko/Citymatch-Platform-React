@@ -3,7 +3,8 @@
 #
 # Each job in scripts/fetch/ reads one source and writes one JSON file. A job
 # that fails (rate limit, changed shape, source down) keeps its previous
-# snapshot, and the run continues with the others. When anything changed, the
+# snapshot, and the run continues with the others. GIOŚ allows two requests a
+# minute, so its job alone takes about twenty minutes. When anything changed, the
 # snapshots are committed and the deploy workflow is started, because a push
 # made with GITHUB_TOKEN does not start other workflows by itself.
 # =============================================================================
@@ -27,7 +28,7 @@ jobs:
   fetch:
     name: Fetch and commit snapshots
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
 
