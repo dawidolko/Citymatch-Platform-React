@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.2.0 (2026-12-10)
+
+### 2026-12-10: air for Polish cities, living costs, no false zeros
+
+- Fixed: GUS calls Wałbrzych "Wałbrzych od 2013"; the suffix is dropped, so the city now joins its Urban Audit and GIOŚ records, and its old addresses redirect to `/city/walbrzych/`.
+- Fixed: a year GUS marks as "no data" was stored as 0 (Jastrzębie-Zdrój's 2023 wage). BDL sends `val: 0` with a no-data attribute (`attrId` 0, 4, 14, 15, 50 or 91); the job now keeps such years as null, the builder skips them, and a test fails if a zero ever reaches the city data where the source means "no data".
+- GIOŚ air quality is connected. The job follows GIOŚ's documented limit of two requests a minute (35 s between requests, a week-long page cache in `data/.cache/`), reads the `PM2,5` indicator with its comma, and computes each town's annual mean from the station series with at least 75 % completeness. The Polish air criterion is now annual PM10, the same measure as the European one; PM2.5 and NO₂ are on the city card.
+- New criterion "Living costs", off by default (weight 0): in Poland the average monthly household spending per person of the city's voivodeship (GUS Household Budget Survey), in Europe the country's price level of household consumption (Eurostat `prc_ppp_ind`, EU = 100). Both labels say the value is not the city's own.
+- Polish city cards have a living-costs block: household spending and the yearly average prices of petrol 95 and of a city bus ticket, from GUS per voivodeship (named on the card). The compare table has rows for the two prices.
+- The commute criterion for Polish cities now says why it is not connected: GUS commuting data counts people, not minutes. The Data page lists what was looked for and not connected (Polish commute times, monthly tickets, rents, diesel) and why; the Urban Audit ticket and rent items were left out because their units differ between countries.
+- FAQ, "How it works", the Data page, the README source table and `.docs/data-sources.md` describe the new sources, levels and method. The monthly fetch workflow has 50 minutes, because GIOŚ alone takes about twenty.
+
 ## 1.1.0 (2026-12-07)
 
 ### 2026-12-07: support placements and an installable app
