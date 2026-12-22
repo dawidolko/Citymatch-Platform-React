@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- The update notice fits a phone: the words and the close button on one row, "Refresh" over the full width below, so nothing runs out of the box at 320 px.
+
 ## 1.2.0 (2026-12-10)
 
 ### 2026-12-10: air for Polish cities, living costs, no false zeros
