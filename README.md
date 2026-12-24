@@ -18,9 +18,7 @@ There is no backend and no tracking. The site is prerendered to files and served
 ![WCAG](https://img.shields.io/badge/WCAG_2.2-AA-16A34A)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-**[Live site](https://citymatch.dawidolko.pl)** · [Screenshots](#-screenshots) · [Getting started](#-getting-started)
-
----
+**[Live site](https://citymatch.dawidolko.pl)** · [Screenshots](#screenshots) · [Getting started](#getting-started)
 
 ## Features
 
@@ -46,7 +44,7 @@ There is no backend and no tracking. The site is prerendered to files and served
 | ----------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------ |
 | ![City card](docs/screenshots/city-desktop-light.png) | ![Pay to square metres](docs/screenshots/square-metres-desktop-light.png) | ![Compare](docs/screenshots/compare-desktop-light.png) |
 
-## Data sources
+## Data Sources
 
 | Source                                                                                           | What it gives                                                                                                       | Level       | Access                                | State     |
 | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------- | ----------- | ------------------------------------- | --------- |
@@ -61,11 +59,11 @@ Not connected yet, because no open, comparable source with a stable access metho
 
 A source that is not connected yet is hidden or labelled "not connected yet" in the app; numbers are never invented. Terms and attribution are in [`.docs/data-sources.md`](.docs/data-sources.md). Jobs send the User-Agent `Citymatch/1.0 (+https://github.com/dawidolko/Citymatch-Platform-React)`.
 
-## Image credits
+## Image Credits
 
 The home page photograph is "A Warsaw skyline at dusk" by Simon Jowett, released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) ([source](https://commons.wikimedia.org/wiki/File:A_Warsaw_skyline_at_dusk_3345h5u5.jpg)). It is resized to AVIF, WebP and JPEG in three widths; the record is in `public/credits.json` and the live Data page lists it.
 
-## Technology stack
+## Technology Stack
 
 | Area      | Choice                                                              |
 | --------- | ------------------------------------------------------------------- |
@@ -84,7 +82,7 @@ Built for WCAG 2.2 level AA: landmarks, one `h1`, a skip link, visible focus, ke
 
 No secrets in the repository (`npm run check:secrets`), a strict Content-Security-Policy and referrer policy set by meta tags with a hash for each inline script, no third-party scripts, external links with `rel="noopener noreferrer"`, and data jobs that fail on a changed source shape instead of publishing it.
 
-## Getting started
+## Getting Started
 
 ```bash
 nvm use 24
@@ -98,7 +96,7 @@ npm run fetch:all    # refresh data/ from the sources
 
 Keys are read from the environment only; the names are in `.env.example`.
 
-## Project structure
+## Project Structure
 
 ```
 Citymatch-Platform-React/
@@ -118,19 +116,21 @@ Citymatch-Platform-React/
 
 Every push to `main` runs the quality gates (secrets, typecheck, lint, format, unit tests, build, browser tests) and publishes `build/client` to GitHub Pages at [citymatch.dawidolko.pl](https://citymatch.dawidolko.pl). The monthly fetch workflow commits fresh snapshots and starts the deploy.
 
-## Support
-
-Citymatch is free, without ads and without tracking. If you want to help keep it running, you can support the work through [GitHub Sponsors](https://github.com/sponsors/dawidolko) or [Buy Coffee](https://buycoffee.to/dawidolko).
-
-## Related projects
+## Related Projects
 
 - **[Airwise](https://airwise.dawidolko.pl)**: air quality where you are
 - **[Ratepulse](https://ratepulse.dawidolko.pl)**: currencies and gold
 
+## Support
+
+Citymatch is free, without ads and without tracking. If you want to help keep it running, you can support the work through [GitHub Sponsors](https://github.com/sponsors/dawidolko) or [Buy Coffee](https://buycoffee.to/dawidolko).
+
 ## License
 
-MIT, see [LICENSE](LICENSE). The data belongs to its sources and is used under their terms.
+[MIT](LICENSE) © [Dawid Olko](https://dawidolko.pl). The data belongs to its sources and is used under their terms.
 
 ## Author
 
-**Dawid Olko**: [dawidolko.pl](https://dawidolko.pl) · [GitHub](https://github.com/dawidolko)
+**Dawid Olko**, Fullstack / AI Developer
+
+[Website](https://dawidolko.pl) · [Portfolio](https://olkodawid.dawidolko.pl) · [CV](https://cv.dawidolko.pl) · [LinkedIn](https://www.linkedin.com/in/dawidolko/) · [GitHub](https://github.com/dawidolko)
