@@ -1,7 +1,10 @@
 /*
  * Renders the raster brand images from public/favicon.svg and an inline
  * poster: favicon.ico, favicon-96.png, apple-touch-icon.png, icon-192.png,
- * icon-512.png, og-default.png (1200 x 630) and the README banner.
+ * icon-512.png and the README banner.
+ *
+ * The picture of shared links (public/og-default.png) is not drawn here: standard/share in
+ * github.com/dawidolko/dawidolko photographs the site and adds the band.
  *
  *   node .tools/scripts/make-brand-images.mjs
  *
@@ -58,12 +61,6 @@ writeFileSync('public/favicon-96.png', await png(96));
 writeFileSync('public/apple-touch-icon.png', await png(180));
 writeFileSync('public/icon-192.png', await png(192));
 writeFileSync('public/icon-512.png', await png(512));
-writeFileSync(
-  'public/og-default.png',
-  await sharp(Buffer.from(poster(1200, 630)))
-    .png({ compressionLevel: 9 })
-    .toBuffer(),
-);
 mkdirSync('docs/readme', { recursive: true });
 writeFileSync(
   'docs/readme/banner.webp',

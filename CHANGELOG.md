@@ -3,6 +3,7 @@
 ## Unreleased
 
 - Dates are shown as the day in Warsaw everywhere, so the page a reader opens matches the one that was built.
+- Shared links have a new picture: the page itself above a band with the logo, the name and the address.
 
 ## 1.2.1 (2026-12-25)
 

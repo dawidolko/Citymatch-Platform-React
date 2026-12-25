@@ -52,7 +52,10 @@ export const seo = ({ lang, title, description, paths, noindex }: SeoInput): Met
     { property: 'og:image:height', content: '630' },
     {
       property: 'og:image:alt',
-      content: lang === 'pl' ? 'Citymatch: ranking miast' : 'Citymatch: a city ranking',
+      content:
+        lang === 'pl'
+          ? 'Strona główna Citymatch: ranking miast na tle zachodu słońca nad Warszawą'
+          : 'The home page of Citymatch in Polish: a city ranking over a sunset in Warsaw',
     },
     { property: 'og:locale', content: lang === 'pl' ? 'pl_PL' : 'en_GB' },
     { property: 'og:locale:alternate', content: lang === 'pl' ? 'en_GB' : 'pl_PL' },
