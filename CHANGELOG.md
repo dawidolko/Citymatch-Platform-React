@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Dates are shown as the day in Warsaw everywhere, so the page a reader opens matches the one that was built.
+
 ## 1.2.1 (2026-12-25)
 
 Small fixes.
