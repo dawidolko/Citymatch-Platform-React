@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## 1.2.2 (2026-12-26)
+
+Dates of the day in Warsaw everywhere, and new pictures for shared links.
 
 - Dates are shown as the day in Warsaw everywhere, so the page a reader opens matches the one that was built.
 - Shared links have a new picture: the page itself above a band with the logo, the name and the address.
