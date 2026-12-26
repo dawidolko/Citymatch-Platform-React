@@ -17,6 +17,15 @@
  *          #1a2731 8.8:1; accent #5fd3c6 on surface 9.4:1, paper on accent 10:1.
  * Dark values apply when the reader's system asks for them and no explicit
  * light choice was made, or when the theme toggle chose dark.
+ * @font-face: Metric-matched local fallbacks, measured against the web fonts, so the swap does not move the
+ * layout.
+ * .nav-support: Support placements and the installable app: the header pill with its panel, the support
+ * section at the end of the menu drawer, the footer support block and install button, and the update notice
+ * of public/pwa.js. They reuse the outlined buttons, the hairline rules and the civic teal. The floating
+ * support and accessibility buttons sit in the bottom-right corner, so the footer keeps room for them up to
+ * 1360 px and the notice leaves that corner free.
+ * @media (max-width: 34rem): On a phone the notice is two rows: the words with the close button, then the
+ * action over the full width.
  */
 
 @import 'tailwindcss';
@@ -337,7 +346,6 @@ input[type='checkbox'] {
   }
 }
 
-/* Metric-matched local fallbacks, measured against the web fonts, so the swap does not move the layout. */
 @font-face {
   font-family: 'Newsreader Fallback';
   src: local('Georgia'), local('Gelasio');
@@ -775,15 +783,6 @@ details[open] > .faq-summary::after {
   font-weight: 700;
 }
 
-/*
- * Support placements and the installable app: the header pill with its panel,
- * the support section at the end of the menu drawer, the footer support block
- * and install button, and the update notice of public/pwa.js. They reuse the
- * outlined buttons, the hairline rules and the civic teal. The floating
- * support and accessibility buttons sit in the bottom-right corner, so the
- * footer keeps room for them up to 1360 px and the notice leaves that corner
- * free.
- */
 .nav-support {
   position: relative;
 }
@@ -1030,7 +1029,6 @@ html[data-pwa] .site-footer .footer-install {
   filter: brightness(1.08);
 }
 
-/* On a phone the notice is two rows: the words with the close button, then the action over the full width. */
 @media (max-width: 34rem) {
   .pwa-toast {
     display: grid;
