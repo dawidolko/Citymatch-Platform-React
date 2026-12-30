@@ -1,7 +1,7 @@
 /*
  * Takes the README screenshots from a served build with Playwright: the home
- * page, a city card and the pay-to-square-metres page, on desktop and on a
- * phone, in the light and the dark theme, into docs/screenshots/.
+ * page, a city card, the pay-to-square-metres page and a comparison, on desktop
+ * and on a phone, in the light and the dark theme, into docs/screenshots/.
  *
  *   npm run build && npm run serve   (in another terminal)
  *   node .tools/scripts/take-screenshots.mjs
@@ -15,7 +15,7 @@ const SHOTS = [
   ['home', '/en/'],
   ['city', '/en/city/leipzig-de/'],
   ['square-metres', '/en/square-metres/'],
-  ['compare', '/en/compare/'],
+  ['compare', '/en/compare/?c=krakow,wroclaw,gdansk'],
 ];
 const SIZES = { desktop: { width: 1440, height: 900 }, mobile: { width: 390, height: 844 } };
 
