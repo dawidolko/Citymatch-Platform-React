@@ -2,9 +2,9 @@
 
 Work list for any coding agent or person. Read `AGENTS.md`, the README, [architecture](architecture.md), [data sources](data-sources.md) and [roadmap](roadmap.md) first. Tick a task only after its check passes.
 
-## State (2026-12-10)
+## State (2026-12-30)
 
-v1.2.0 is built, tested and published on GitHub Pages. Open items are the unticked boxes below.
+v1.3.0 puts the controls on Base UI. v1.2.2 is published on GitHub Pages; v1.3.0 follows once it is merged to `main`. Open items are the unticked boxes below.
 
 ## Rules
 
