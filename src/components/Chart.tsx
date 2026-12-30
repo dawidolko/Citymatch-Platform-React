@@ -5,11 +5,14 @@
  * its modular core with the SVG renderer and the two chart types the site
  * uses. The chart is an image for assistive technology (role img with a
  * summary label); every chart on the site also has a table with the same
- * numbers next to it. Colours come from the theme tokens and the chart redraws
- * when the theme changes.
+ * numbers next to it or in the tab beside it. Colours come from the theme
+ * tokens, and the chart redraws when the theme or its own size changes, also
+ * when a tab shows it again.
  */
 
 import { useEffect, useRef } from 'react';
+import { formatNumber } from '../lib/format';
+import { useLang } from '../lib/use-lang';
 
 export type ChartSeries = { name: string; values: number[] };
 
@@ -21,6 +24,7 @@ type Props = {
   horizontal?: boolean;
   height?: number;
   unit?: string;
+  max?: number;
 };
 
 const token = (name: string) =>
@@ -34,7 +38,9 @@ export function Chart({
   horizontal = false,
   height = 320,
   unit = '',
+  max,
 }: Props) {
+  const { lang } = useLang();
   const ref = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -68,9 +74,14 @@ export function Chart({
         };
         const valueAxis = {
           type: 'value' as const,
-          axisLabel: { color: ink, formatter: `{value}${unit}` },
+          axisLabel: {
+            color: ink,
+            hideOverlap: true,
+            formatter: (value: number) => `${formatNumber(lang, value)}${unit}`,
+          },
           splitLine: { lineStyle: { color: rule } },
           scale: kind === 'line',
+          max,
         };
         chart.setOption(
           {
@@ -102,11 +113,13 @@ export function Chart({
         attributes: true,
         attributeFilter: ['data-theme'],
       });
-      const resize = () => chart.resize();
-      window.addEventListener('resize', resize);
+      const resizer = new ResizeObserver(() => {
+        if (ref.current?.clientWidth) chart.resize();
+      });
+      resizer.observe(ref.current);
       dispose = () => {
         observer.disconnect();
-        window.removeEventListener('resize', resize);
+        resizer.disconnect();
         chart.dispose();
       };
     };
@@ -115,7 +128,7 @@ export function Chart({
       disposed = true;
       dispose?.();
     };
-  }, [kind, categories, series, horizontal, unit]);
+  }, [kind, categories, series, horizontal, unit, max, lang]);
 
   return <div ref={ref} role="img" aria-label={label} style={{ height }} className="w-full" />;
 }

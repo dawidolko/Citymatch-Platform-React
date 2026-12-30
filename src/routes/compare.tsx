@@ -1,7 +1,7 @@
 /*
  * Head to head: two or three cities side by side, criterion by criterion.
  *
- * Polish cities are compared on the Polish measures. As soon as a European
+ * Each city comes from a picker that searches by name. Polish cities are compared on the Polish measures. As soon as a European
  * city joins, every city is shown on the Eurostat Urban Audit measures,
  * Polish ones included, so the numbers in one row always mean the same thing.
  * On the Polish scale, rows with the voivodeship prices of petrol and a city
@@ -15,13 +15,14 @@ import { PageHead } from '../components/PageHead';
 import { pageTrail } from '../lib/breadcrumbs';
 import { Skyline } from '../components/Skyline';
 import { SourceNote } from '../components/SourceNote';
+import { CityPicker, type CityOption } from '../components/ui/CityPicker';
 import { pastelClass } from '../components/WeightPanel';
 import { criteriaFor } from '../lib/criteria';
 import { compactPl, loadCities } from '../lib/data.server';
 import { translator } from '../lib/i18n';
 import { seo } from '../lib/seo';
 import { cityPath, langFromPath, PAGES } from '../lib/site';
-import { countryName, formatNumber } from '../lib/format';
+import { formatNumber } from '../lib/format';
 import type { CityValues, CompactCity, CostDetails, Scope } from '../lib/types';
 import { useEurope } from '../lib/use-europe';
 import { useLang } from '../lib/use-lang';
@@ -74,6 +75,16 @@ const EMPTY_VALUES: CityValues = {
   cost: null,
 };
 
+function CompareValue({ text, year, best }: { text: string; year: number; best: string | null }) {
+  return (
+    <span className="compare-value">
+      <span className="text-lg font-bold whitespace-nowrap">{text}</span>
+      {best ? <span className="compare-best">{best}</span> : null}
+      <span className="compare-year">{year}</span>
+    </span>
+  );
+}
+
 export default function Compare({ loaderData }: Route.ComponentProps) {
   const { lang, t } = useLang();
   const europe = useEurope(true);
@@ -82,7 +93,7 @@ export default function Compare({ loaderData }: Route.ComponentProps) {
   useEffect(() => {
     const list =
       new URLSearchParams(window.location.search).get('c')?.split(',').filter(Boolean) ?? [];
-    if (list.length) setChosen([...list, '', '', ''].slice(0, SLOTS));
+    if (list.length) setChosen([...new Set(list), '', '', ''].slice(0, SLOTS));
   }, []);
 
   const apply = (next: string[]) => {
@@ -98,14 +109,10 @@ export default function Compare({ loaderData }: Route.ComponentProps) {
   const choose = (index: number, slug: string) =>
     apply(chosen.map((value, i) => (i === index ? slug : value)));
 
-  const euList = useMemo(() => (europe.cities ?? []).filter((c) => !c.plSlug), [europe.cities]);
-  const euGroups = useMemo(() => {
-    const map = new Map<string, CompactCity[]>();
-    for (const city of euList) map.set(city.country, [...(map.get(city.country) ?? []), city]);
-    return [...map.entries()]
-      .map(([code, list]) => ({ code, name: countryName(lang, code), list }))
-      .sort((a, b) => a.name.localeCompare(b.name, lang));
-  }, [euList, lang]);
+  const everyCity = useMemo<CityOption[]>(
+    () => [...loaderData.pl, ...(europe.cities ?? []).filter((c) => !c.plSlug)],
+    [loaderData.pl, europe.cities],
+  );
 
   const plBySlug = new Map(loaderData.pl.map((c) => [c.slug, c]));
   const euBySlug = new Map((europe.cities ?? []).map((c) => [c.slug, c]));
@@ -131,57 +138,33 @@ export default function Compare({ loaderData }: Route.ComponentProps) {
     <>
       <PageHead
         trail={pageTrail(lang, 'compare')}
-        eyebrow={t('compare.eyebrow')}
         title={t('compare.title')}
         lead={t('compare.lead')}
         seed="compare-postcards"
       />
 
-      <form className="mt-8 grid gap-3 sm:grid-cols-3" onSubmit={(event) => event.preventDefault()}>
+      <form className="mt-8 grid gap-4 sm:grid-cols-3" onSubmit={(event) => event.preventDefault()}>
         {Array.from({ length: SLOTS }, (_, index) => (
-          <div key={index} className="slot">
-            <label htmlFor={`city-${index}`} className="field-label flex items-center">
-              <span className="slot-number" aria-hidden="true">
-                {index + 1}
-              </span>
-              {t('compare.slot', { number: index + 1 })}
-            </label>
-            <select
-              id={`city-${index}`}
-              className="w-full"
-              value={chosen[index]}
-              onChange={(event) => choose(index, event.target.value)}
-            >
-              <option value="">{t('compare.none')}</option>
-              <optgroup label={countryName(lang, 'PL')}>
-                {loaderData.pl.map((city) => (
-                  <option key={city.slug} value={city.slug}>
-                    {city.name}
-                  </option>
-                ))}
-              </optgroup>
-              {euGroups.map((group) => (
-                <optgroup key={group.code} label={group.name}>
-                  {group.list.map((city) => (
-                    <option key={city.slug} value={city.slug}>
-                      {city.name}
-                    </option>
-                  ))}
-                </optgroup>
-              ))}
-            </select>
-            {chosen[index] ? <Skyline slug={chosen[index]} className="mt-3 h-14 w-full" /> : null}
-          </div>
+          <CityPicker
+            key={index}
+            id={`city-${index}`}
+            label={t(index < 2 ? 'compare.slot' : 'compare.slotOptional', { number: index + 1 })}
+            cities={everyCity.filter(
+              (city) => city.slug === chosen[index] || !chosen.includes(city.slug),
+            )}
+            value={chosen[index] ?? ''}
+            onChange={(slug) => choose(index, slug)}
+          />
         ))}
       </form>
       {europe.status === 'loading' ? <p className="mt-2 text-sm">{t('scope.loading')}</p> : null}
 
       {columns.length < 2 ? (
-        <section aria-labelledby="picks-title" className="card mt-8 p-5 sm:p-6">
-          <h2 id="picks-title" className="section-title text-xl font-extrabold">
+        <section aria-labelledby="picks-title" className="mt-10">
+          <h2 id="picks-title" className="text-2xl font-extrabold">
             {t('compare.picksTitle')}
           </h2>
-          <p className="mt-1 max-w-prose">{t('compare.pick')}</p>
+          <p className="mt-1 max-w-prose text-ink-soft">{t('compare.pick')}</p>
           {picks.length ? (
             <ul className="mt-4 flex flex-wrap gap-2">
               {picks.map((pick) => (
@@ -200,21 +183,20 @@ export default function Compare({ loaderData }: Route.ComponentProps) {
         </section>
       ) : (
         <section aria-labelledby="table-title" className="mt-8">
-          <h2 id="table-title" className="section-title text-2xl font-extrabold">
+          <h2 id="table-title" className="text-2xl font-extrabold">
             {t(scope === 'pl' ? 'compare.scalePl' : 'compare.scaleEu')}
           </h2>
           <div className="card mt-3 overflow-x-auto">
-            <table
-              className={`compare-table compare-cols-${columns.length} w-full text-left sm:min-w-[36rem]`}
-            >
+            <table className={`compare-table compare-cols-${columns.length} w-full text-left`}>
               <caption className="sr-only">{t('compare.caption')}</caption>
               <thead>
                 <tr className="border-b-2 border-[var(--rule-strong)]">
-                  <th scope="col" className="p-3">
+                  <th scope="col" className="p-3 align-bottom">
                     {t('compare.criterion')}
                   </th>
                   {columns.map(({ link, city }) => (
-                    <th key={link} scope="col" className="p-3">
+                    <th key={link} scope="col" className="p-3 align-bottom">
+                      <Skyline slug={link} className="compare-skyline" />
                       <Link
                         to={cityPath(lang, link)}
                         className="font-display text-lg font-bold underline"
@@ -236,7 +218,10 @@ export default function Compare({ loaderData }: Route.ComponentProps) {
                         ? Math.max(...present)
                         : Math.min(...present);
                   return (
-                    <tr key={criterion.key} className="border-b border-rule align-top">
+                    <tr
+                      key={criterion.key}
+                      className="border-b border-rule align-top last:border-b-0"
+                    >
                       <th scope="row" className="p-3">
                         <span className="flex items-center gap-2 font-bold">
                           <span
@@ -255,17 +240,11 @@ export default function Compare({ loaderData }: Route.ComponentProps) {
                         return (
                           <td key={link} className="tabular p-3" data-label={city.name}>
                             {value ? (
-                              <>
-                                <span className="text-lg font-bold">
-                                  {valueText(t, lang, scope, criterion.key, value[0])}
-                                </span>
-                                <span className="block text-xs text-ink-soft">{value[1]}</span>
-                                {isBest ? (
-                                  <span className="mt-1 inline-block rounded-md bg-accent px-2 text-sm font-bold text-accent-ink">
-                                    {t('compare.best')}
-                                  </span>
-                                ) : null}
-                              </>
+                              <CompareValue
+                                text={valueText(t, lang, scope, criterion.key, value[0])}
+                                year={value[1]}
+                                best={isBest ? t('compare.best') : null}
+                              />
                             ) : (
                               t('city.noDataShort')
                             )}
@@ -286,7 +265,7 @@ export default function Compare({ loaderData }: Route.ComponentProps) {
                   </tr>
                 ) : null}
                 {COST_ROWS[scope].map((row) => (
-                  <tr key={row.key} className="border-b border-rule align-top">
+                  <tr key={row.key} className="border-b border-rule align-top last:border-b-0">
                     <th scope="row" className="p-3">
                       <span className="block font-bold">{t(`costs.${row.key}.name`)}</span>
                       <span className="mt-1 block text-sm font-normal text-ink-soft">
@@ -298,14 +277,13 @@ export default function Compare({ loaderData }: Route.ComponentProps) {
                       return (
                         <td key={link} className="tabular p-3" data-label={city.name}>
                           {value ? (
-                            <>
-                              <span className="text-lg font-bold">
-                                {t(`costs.${row.key}.unit`, {
-                                  value: formatNumber(lang, value[0], row.decimals),
-                                })}
-                              </span>
-                              <span className="block text-xs text-ink-soft">{value[1]}</span>
-                            </>
+                            <CompareValue
+                              text={t(`costs.${row.key}.unit`, {
+                                value: formatNumber(lang, value[0], row.decimals),
+                              })}
+                              year={value[1]}
+                              best={null}
+                            />
                           ) : (
                             t('city.noDataShort')
                           )}

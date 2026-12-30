@@ -76,11 +76,7 @@ export function Hero({ summary }: { summary: HeroSummary }) {
       </picture>
       <div className="hero-scrim absolute inset-0 -z-10" />
       <div className="mx-auto w-full max-w-6xl px-4 pb-8 pt-10 text-white sm:px-6 sm:pt-14">
-        <p className="text-base font-bold text-[#9ff0e5]">{t('hero.eyebrow')}</p>
-        <h1
-          id="hero-title"
-          className="mt-3 max-w-3xl text-5xl font-semibold sm:text-6xl lg:text-7xl"
-        >
+        <h1 id="hero-title" className="max-w-3xl text-5xl font-semibold sm:text-6xl lg:text-7xl">
           {t('home.title')}
         </h1>
         <p className="mt-4 max-w-xl text-lg">{t('home.lead')}</p>

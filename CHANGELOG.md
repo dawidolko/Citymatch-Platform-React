@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.3.0 (2026-12-30)
+
+Better controls on every page, a score you can check, and shorter pages. The colours, fonts and content stay as they were.
+
+- Every score in the ranking opens an explanation: the points of each criterion, your weight, and the value behind it with its year.
+- A button beside each criterion says what it measures, so all sliders fit on one screen. On a phone, scrolling past the sliders no longer changes a weight, and a bar at the bottom shows the city in first place while you move them.
+- The ranking has a search field that shows a city with its place. The city list and the comparison suggest cities as you type and ignore accents: "lodz" finds Łódź.
+- The city table and the square-metres tables sort from their column headers, or from a list on a phone.
+- The square-metres page shows a chart or its table, and the chart shows the top 15, the bottom 15 or all cities. The page is less than half as long.
+- A Polish city card switches between the Polish and the European measures in place of two long lists.
+- Countries on the city list and the questions on the home page open one by one; the browser's own search still finds the text inside.
+- The phone menu is a drawer that also closes with a swipe.
+- Fixed: the last row of the flat prices table on a city card is no longer cut off, and chart axes write numbers the way the page's language does.
+- Tidier pages: no small labels above headings, no coloured stripes, fewer boxes.
+- For developers: the controls use Base UI (`@base-ui/react`, MIT), with the shared ones in `src/components/ui/`.
+
 ## 1.2.2 (2026-12-26)
 
 Dates of the day in Warsaw everywhere, and new pictures for shared links.

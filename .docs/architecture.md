@@ -6,9 +6,21 @@ A monthly job gathers the indicators, aligns them to one city list and one year,
 
 - **Framework:** React Router 7 (framework mode, prerendered), React 19, TypeScript
 - **Styling:** Tailwind CSS 4
+- **Controls:** Base UI (`@base-ui/react`), unstyled components with the app's own CSS
 - **Charts:** Apache ECharts
 - **Data jobs:** Node 24 scripts, scheduled GitHub Actions
 - **Hosting:** GitHub Pages
+
+## Controls
+
+- **Where:** the shared controls live in `src/components/ui/`, one file per control: `SliderField`, `SegmentField` (a choice of two or three), `SelectField`, `CityPicker` (combobox), `CitySearch` (autocomplete), `HelpPopover`, `Disclosure`, `SortHeader` and `SortSelect`. A page imports these, not Base UI. The exceptions are controls used once: the menu drawer, the score popover, the tabs on the square-metres page and the accordions.
+- **Look:** Base UI ships no styles. The classes are in `src/app.css` and use the tokens of the two themes.
+- **Slider on a touch screen:** a press on the track counts as a tap or as a clear sideways move (`src/lib/touch-intent.ts`), so scrolling past the sliders does not change a weight.
+- **Search:** `src/lib/search.ts` folds accents (also Ł, which Unicode does not decompose) and puts names that start with the text first.
+- **Sorting:** `src/lib/sort.ts`. A row without a value stays last in both directions.
+- **Hidden text:** the FAQ and the country lists stay in the prerendered HTML and open when the browser's own search finds a word inside (`hiddenUntilFound`).
+- **CSP:** the root wraps the app in `CSPProvider` with `disableStyleElements`, so Base UI adds no `<style>` element of its own.
+- **Layers:** popups and the menu use `z-index` 2147483001, one above the floating support and accessibility buttons.
 
 ## Installable app
 

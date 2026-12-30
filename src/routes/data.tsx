@@ -1,14 +1,18 @@
 /*
  * Data and method: each source with what it gives, the exact measures used,
  * their years, the time of the last fetch and the attribution its terms ask
- * for, followed by how the ranking turns those numbers into a score.
+ * for, followed by how the ranking turns those numbers into a score. The exact
+ * tables and terms open on request.
  */
 
+import { Fragment } from 'react';
+import { Chapter } from '../components/Chapter';
 import { SourceNote } from '../components/SourceNote';
 import { loadCities, loadCredits } from '../lib/data.server';
 import { formatDate, formatQuarter } from '../lib/format';
 import { JsonLd } from '../components/JsonLd';
 import { PageHead } from '../components/PageHead';
+import { Disclosure } from '../components/ui/Disclosure';
 import { pageTrail } from '../lib/breadcrumbs';
 import { translator } from '../lib/i18n';
 import { absolute, seo } from '../lib/seo';
@@ -105,33 +109,37 @@ export default function Data({ loaderData }: Route.ComponentProps) {
       <JsonLd data={datasetsJsonLd(lang)} />
       <PageHead
         trail={pageTrail(lang, 'data')}
-        eyebrow={t('data.eyebrow')}
         title={t('data.title')}
         lead={t('data.lead')}
         seed="data-sources"
       />
-      <div className="mt-8 grid gap-4 md:grid-cols-2">
+      <div className="ruled card mt-8">
         {DATASETS.map((d) => (
-          <section key={d.key} aria-labelledby={`src-${d.key}`} className="card flex flex-col p-5">
-            <h2 id={`src-${d.key}`} className="text-xl font-extrabold">
-              {t(`data.${d.key}.name`)}
-            </h2>
-            <p className="mt-2">{t(`data.${d.key}.gives`)}</p>
-            <h3 className="mt-3 font-sans text-sm font-bold">{t('data.measures')}</h3>
-            <p className="text-sm">{t(`data.${d.key}.measures`)}</p>
-            <dl className="mt-3 grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 border-t border-rule pt-3 text-sm">
-              <dt className="font-semibold">{t('data.status')}</dt>
-              <dd>{status[d.key]}</dd>
-              <dt className="font-semibold">{t('data.access')}</dt>
-              <dd>{t(`data.${d.key}.access`)}</dd>
-              <dt className="font-semibold">{t('data.terms')}</dt>
-              <dd>{t(`data.${d.key}.terms`)}</dd>
-            </dl>
-            <p className="mt-auto pt-3 text-sm">
-              <a href={d.url} className="inline-flex min-h-6 items-center underline">
-                {t('data.visit', { name: d.publisher })}
-              </a>
-            </p>
+          <section key={d.key} aria-labelledby={`src-${d.key}`} className="source-row">
+            <div>
+              <h2 id={`src-${d.key}`} className="text-xl font-extrabold">
+                {t(`data.${d.key}.name`)}
+              </h2>
+              <p className="mt-2 text-sm text-ink-soft">{status[d.key]}</p>
+            </div>
+            <div className="min-w-0">
+              <p>{t(`data.${d.key}.gives`)}</p>
+              <p className="mt-1">
+                <a href={d.url} className="inline-flex min-h-11 items-center underline">
+                  {t('data.visit', { name: d.publisher })}
+                </a>
+              </p>
+              <Disclosure label={t('data.details')}>
+                <dl className="grid gap-x-6 gap-y-1 pt-1 pb-2 text-sm sm:grid-cols-[auto_1fr]">
+                  {(['measures', 'access', 'terms'] as const).map((key) => (
+                    <Fragment key={key}>
+                      <dt className="font-bold">{t(`data.${key}`)}</dt>
+                      <dd className="mb-2 max-w-prose break-words">{t(`data.${d.key}.${key}`)}</dd>
+                    </Fragment>
+                  ))}
+                </dl>
+              </Disclosure>
+            </div>
           </section>
         ))}
       </div>
@@ -145,41 +153,32 @@ export default function Data({ loaderData }: Route.ComponentProps) {
         })}
       </p>
 
-      <section aria-labelledby="missing-title" className="mt-10 max-w-3xl">
-        <h2 id="missing-title" className="section-title text-2xl font-extrabold">
-          {t('data.missing.title')}
-        </h2>
-        <p className="mt-2">{t('data.missing.lead')}</p>
-        <ul className="mt-3 list-disc space-y-2 pl-6">
-          {MISSING.map((key) => (
-            <li key={key}>{t(`data.missing.${key}`)}</li>
-          ))}
-        </ul>
-      </section>
-
-      <section aria-labelledby="method-title" className="mt-10 max-w-3xl">
-        <h2 id="method-title" className="section-title text-2xl font-extrabold">
-          {t('method.title')}
-        </h2>
-        <ol className="mt-3 list-decimal space-y-2 pl-6">
+      <Chapter id="method-title" title={t('method.title')}>
+        <ol className="list-decimal space-y-2 pl-6">
           <li>{t('method.step1')}</li>
           <li>{t('method.step2')}</li>
           <li>{t('method.step3')}</li>
           <li>{t('method.step4')}</li>
         </ol>
-        <h3 className="mt-6 font-display text-xl font-bold">{t('method.limitsTitle')}</h3>
-        <ul className="mt-2 list-disc space-y-2 pl-6">
+      </Chapter>
+      <Chapter id="limits-title" title={t('method.limitsTitle')}>
+        <ul className="list-disc space-y-2 pl-6">
           <li>{t('method.limit1')}</li>
           <li>{t('method.limit2')}</li>
           <li>{t('method.limit3')}</li>
           <li>{t('method.limit4')}</li>
         </ul>
-      </section>
-      <section aria-labelledby="credits-title" className="mt-10 max-w-3xl">
-        <h2 id="credits-title" className="section-title text-2xl font-extrabold">
-          {t('credits.title')}
-        </h2>
+      </Chapter>
+      <Chapter id="missing-title" title={t('data.missing.title')}>
+        <p>{t('data.missing.lead')}</p>
         <ul className="mt-3 list-disc space-y-2 pl-6">
+          {MISSING.map((key) => (
+            <li key={key}>{t(`data.missing.${key}`)}</li>
+          ))}
+        </ul>
+      </Chapter>
+      <Chapter id="credits-title" title={t('credits.title')}>
+        <ul className="list-disc space-y-2 pl-6">
           {credits.map((credit) => (
             <li key={credit.file}>
               {t('credits.text', {
@@ -197,7 +196,7 @@ export default function Data({ loaderData }: Route.ComponentProps) {
             </li>
           ))}
         </ul>
-      </section>
+      </Chapter>
       <SourceNote keys={['gus', 'eurostat', 'nbp', 'gios']} />
     </>
   );

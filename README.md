@@ -22,7 +22,10 @@ There is no backend and no tracking. The site is prerendered to files and served
 
 ## Features
 
-- **Your weights**: sliders for pay, housing, air, age, climate, size, jobs, commute and living costs, and a ranking that updates as you move them
+- **Your weights**: sliders for pay, housing, air, age, climate, size, jobs, commute and living costs, and a ranking that updates as you move them; a button beside each criterion says what it measures
+- **A score you can check**: every score opens the points, weight, value and year behind it
+- **Find a city**: search fields that ignore accents ("lodz" finds Łódź) in the ranking, the city list and the comparison
+- **Sortable tables**: sort from the column headers, or from a list on a phone
 - **Podium and full list**: the three best-fitting cities with a line-art skyline each, then every city with its strengths and how much of your weights its data covers
 - **City cards**: the key numbers of a city, each with its source and year, and, for Polish cities, a living-costs block labelled as the voivodeship's values
 - **Head to head**: two or three cities side by side
@@ -69,6 +72,7 @@ The home page photograph is "A Warsaw skyline at dusk" by Simon Jowett, released
 | --------- | ------------------------------------------------------------------- |
 | Framework | React Router 7 (framework mode, prerendered), React 19, TypeScript  |
 | Styling   | Tailwind CSS 4, Newsreader and Atkinson Hyperlegible Next (bundled) |
+| Controls  | [Base UI](https://base-ui.com) (MIT), styled with the app's own CSS |
 | Charts    | Apache ECharts                                                      |
 | Data jobs | Node 24 scripts in `scripts/fetch/`, scheduled GitHub Actions       |
 | Tests     | Vitest, Playwright with axe                                         |
@@ -76,7 +80,7 @@ The home page photograph is "A Warsaw skyline at dusk" by Simon Jowett, released
 
 ## Accessibility
 
-Built for WCAG 2.2 level AA: landmarks, one `h1`, a skip link, visible focus, keyboard use for every control, a table next to every chart, `prefers-reduced-motion`, a mobile menu that traps focus and closes on Escape, and light and dark themes. An axe suite runs on every main page in both themes. The shared accessibility panel in `public/a11y/` offers text size, spacing and contrast options; it does not make a site compliant, and neither do automated tests. See the [accessibility statement](https://citymatch.dawidolko.pl/en/accessibility/).
+Built for WCAG 2.2 level AA: landmarks, one `h1`, a skip link, visible focus, keyboard use for every control, a table beside every chart or one tab away, `prefers-reduced-motion`, a mobile menu that traps focus and closes on Escape, and light and dark themes. The interactive controls are Base UI components, so sliders, search fields, selects, tabs and popovers follow the ARIA patterns and return the focus when they close. An axe suite runs on every main page in both themes, and with the popups open. The shared accessibility panel in `public/a11y/` offers text size, spacing and contrast options; it does not make a site compliant, and neither do automated tests. See the [accessibility statement](https://citymatch.dawidolko.pl/en/accessibility/).
 
 ## Security
 
@@ -108,7 +112,7 @@ Citymatch-Platform-React/
 ├── lang/                  pl.json and en.json, every visible string
 ├── public/                Icons, Open Graph image, robots.txt, llms.txt, a11y panel
 ├── scripts/               fetch/ (one job per source), build-cities, postbuild
-├── src/                   routes, components and lib
+├── src/                   routes, components (the shared controls in components/ui) and lib
 └── tests/                 unit/ and the Playwright specs
 ```
 

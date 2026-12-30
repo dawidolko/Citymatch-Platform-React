@@ -1,6 +1,7 @@
 /*
  * One consistent set of line icons (24 px grid, 1.8 px round strokes) used by
- * the home sections. Decorative: the text beside each icon carries the meaning.
+ * the home sections and the controls. Decorative: the text beside each icon, or
+ * the label of its button, carries the meaning.
  */
 
 const PATHS = {
@@ -11,6 +12,12 @@ const PATHS = {
   home: 'M4 11l8-7 8 7M6 10v10h12V10M10 20v-5h4v5',
   leaf: 'M5 19c0-8 5-14 15-14 0 10-6 15-14 15M5 19c3-5 6-8 10-10',
   up: 'M12 19V5M5 12l7-7 7 7',
+  menu: 'M4 7h16M4 12h16M4 17h16',
+  close: 'M6 6l12 12M18 6L6 18',
+  chevron: 'M5 9l7 7 7-7',
+  check: 'M5 12.5l4.5 4.5L19 7.5',
+  search: 'M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 1 0 0-13M15.5 15.5L20 20',
+  info: 'M12 3.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 1 0 0-17M12 11v5.5M12 7.5v.2',
 } as const;
 
 export type IconName = keyof typeof PATHS;

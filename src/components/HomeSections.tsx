@@ -1,31 +1,39 @@
 /*
  * The sections under the ranking on the home page: how it works in three
- * steps, the state of each data source, who the site is for, a short FAQ and a
- * closing call to action with the support links. Alternating backgrounds give
- * the page a rhythm; every number here comes from the snapshots.
+ * steps, who the site is for (with a button that sets the matching weights or
+ * opens the matching page), the state of each data source, a short FAQ (Base UI
+ * accordion, its closed answers stay findable) and a closing call to action
+ * with the support links. Every number here comes from the snapshots.
  */
 
+import { Accordion } from '@base-ui/react/accordion';
 import { Link, useRouteLoaderData } from 'react-router';
 import { formatDate } from '../lib/format';
 import { FAQ_ITEMS } from '../lib/seo';
 import { GITHUB_SPONSORS_URL, PAGES, PATRONITE_URL } from '../lib/site';
-import type { SourceMeta } from '../lib/types';
+import type { CriterionKey, SourceMeta } from '../lib/types';
 import { useLang } from '../lib/use-lang';
 import { Icon, type IconName } from './Icon';
 
 const STEPS: IconName[] = ['sliders', 'podium', 'link'];
-const WHO: IconName[] = ['briefcase', 'home', 'leaf'];
+const WHO: { icon: IconName; focus?: CriterionKey[] }[] = [
+  { icon: 'briefcase', focus: ['pay', 'jobs'] },
+  { icon: 'home' },
+  { icon: 'leaf', focus: ['air', 'climate'] },
+];
 const SOURCES = ['gus', 'eurostat', 'nbp', 'gios'] as const;
 
 function Band({
   id,
   title,
   alt = false,
+  split = false,
   children,
 }: {
   id: string;
   title: string;
   alt?: boolean;
+  split?: boolean;
   children: React.ReactNode;
 }) {
   return (
@@ -33,7 +41,7 @@ function Band({
       aria-labelledby={id}
       className={`border-t border-rule py-12 ${alt ? 'bg-surface' : ''}`}
     >
-      <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
+      <div className={`mx-auto w-full max-w-6xl px-4 sm:px-6 ${split ? 'band-split' : ''}`}>
         <h2 id={id} className="text-3xl font-extrabold">
           {title}
         </h2>
@@ -43,43 +51,60 @@ function Band({
   );
 }
 
-export function HomeSections() {
+type Props = { onFocusOn: (keys: CriterionKey[]) => void };
+
+export function HomeSections({ onFocusOn }: Props) {
   const { lang, t } = useLang();
   const root = useRouteLoaderData('root') as { sources: SourceMeta } | undefined;
   return (
     <>
       <Band id="how-title" title={t('how.title')}>
-        <ol className="mt-6 grid grid-cols-[minmax(0,1fr)] gap-4 md:grid-cols-3">
+        <ol className="mt-6 grid grid-cols-[minmax(0,1fr)] gap-x-8 gap-y-6 md:grid-cols-3">
           {STEPS.map((icon, i) => (
-            <li key={icon} className="card p-5">
-              <span className="flex items-center gap-3 font-display text-xl font-semibold">
-                <span className="grid h-11 w-11 flex-none place-items-center rounded-md border border-rule bg-paper text-accent">
-                  <Icon name={icon} />
-                </span>
+            <li key={icon}>
+              <h3 className="flex items-center gap-3 text-xl font-semibold">
+                <Icon name={icon} className="h-6 w-6 flex-none text-accent" />
                 {i + 1}. {t(`how.${i + 1}.title`)}
-              </span>
-              <p className="mt-3 text-ink-soft">{t(`how.${i + 1}.text`)}</p>
+              </h3>
+              <p className="mt-2 text-ink-soft">{t(`how.${i + 1}.text`)}</p>
             </li>
           ))}
         </ol>
       </Band>
 
-      <Band id="status-title" title={t('status.title')} alt>
+      <Band id="who-title" title={t('who.title')} alt>
+        <ul className="ruled mt-4">
+          {WHO.map(({ icon, focus }, i) => (
+            <li key={icon} className="who-row">
+              <Icon name={icon} className="h-7 w-7 flex-none text-accent" />
+              <div className="min-w-0">
+                <h3 className="text-xl font-semibold">{t(`who.${i + 1}.title`)}</h3>
+                <p className="mt-1 text-ink-soft">{t(`who.${i + 1}.text`)}</p>
+              </div>
+              {focus ? (
+                <button type="button" className="btn" onClick={() => onFocusOn(focus)}>
+                  {t(`who.${i + 1}.action`)}
+                </button>
+              ) : (
+                <Link className="btn" to={PAGES.sqm[lang]}>
+                  {t(`who.${i + 1}.action`)}
+                </Link>
+              )}
+            </li>
+          ))}
+        </ul>
+      </Band>
+
+      <Band id="status-title" title={t('status.title')}>
         <p className="mt-2 max-w-2xl text-ink-soft">{t('status.lead')}</p>
-        <ul className="mt-6 grid grid-cols-[minmax(0,1fr)] gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="stat-sheet card mt-6">
           {SOURCES.map((key) => {
             const meta = root?.sources[key];
             return (
-              <li key={key} className="card flex flex-col items-start p-4">
+              <li key={key} className="status-cell">
                 <p className="font-bold">{t(`source.${key}`)}</p>
-                <p
-                  className={`mt-auto inline-block rounded-md border border-[var(--rule-strong)] px-2 py-0.5 text-sm font-bold ${
-                    meta ? 'bg-p-pay' : 'bg-p-housing'
-                  } text-ink`}
-                >
-                  {meta ? t('status.ok') : t('status.no')}
-                </p>
-                <p className="mt-2 w-full border-t border-rule pt-2 text-sm text-ink-soft">
+                <p className="text-sm text-ink-soft">
+                  <strong className="text-ink">{meta ? t('status.ok') : t('status.no')}.</strong>{' '}
                   {meta
                     ? t('status.fetched', { date: formatDate(lang, meta.fetchedAt) })
                     : t('status.waiting')}
@@ -90,29 +115,22 @@ export function HomeSections() {
         </ul>
       </Band>
 
-      <Band id="who-title" title={t('who.title')}>
-        <ul className="mt-6 grid grid-cols-[minmax(0,1fr)] gap-4 md:grid-cols-3">
-          {WHO.map((icon, i) => (
-            <li key={icon} className="card p-5">
-              <span className="grid h-11 w-11 place-items-center rounded-md border border-rule bg-paper text-accent">
-                <Icon name={icon} />
-              </span>
-              <h3 className="mt-3 font-display text-xl font-semibold">{t(`who.${i + 1}.title`)}</h3>
-              <p className="mt-1 text-ink-soft">{t(`who.${i + 1}.text`)}</p>
-            </li>
-          ))}
-        </ul>
-      </Band>
-
-      <Band id="faq-title" title={t('faq.title')} alt>
-        <div className="ruled card mt-6 max-w-3xl px-4">
+      <Band id="faq-title" title={t('faq.title')} alt split>
+        <Accordion.Root className="ruled faq" hiddenUntilFound>
           {FAQ_ITEMS.map((n) => (
-            <details key={n} className="py-3">
-              <summary className="faq-summary">{t(`faq.${n}.q`)}</summary>
-              <p className="mt-2 text-ink-soft">{t(`faq.${n}.a`)}</p>
-            </details>
+            <Accordion.Item key={n} value={n}>
+              <Accordion.Header>
+                <Accordion.Trigger className="accordion-trigger">
+                  <span>{t(`faq.${n}.q`)}</span>
+                  <Icon name="chevron" className="accordion-arrow h-4 w-4" />
+                </Accordion.Trigger>
+              </Accordion.Header>
+              <Accordion.Panel>
+                <p className="max-w-prose pb-4 text-ink-soft">{t(`faq.${n}.a`)}</p>
+              </Accordion.Panel>
+            </Accordion.Item>
           ))}
-        </div>
+        </Accordion.Root>
       </Band>
 
       <section

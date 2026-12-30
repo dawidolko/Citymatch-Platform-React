@@ -3,9 +3,11 @@
  *
  * The list is in rank order for screen readers and on narrow screens; from the
  * small breakpoint up, CSS order puts first place in the middle, second on the
- * left and third on the right, the way a podium stands.
+ * left and third on the right, the way a podium stands. On a phone each place
+ * is one row with its skyline at the side.
  */
 
+import type { CSSProperties } from 'react';
 import { Link } from 'react-router';
 import { formatNumber } from '../lib/format';
 import type { RankedCity } from '../lib/ranking';
@@ -29,26 +31,27 @@ export function Podium({ ranked }: { ranked: RankedCity<CompactCity>[] }) {
       <h2 id="podium-title" className="text-2xl font-extrabold">
         {t('podium.title')}
       </h2>
-      <ol className="mt-4 grid items-end gap-3 border-b-2 border-[var(--rule-strong)] sm:grid-cols-3">
+      <ol className="podium">
         {top.map((entry, index) => {
           const step = STEP[index] ?? STEP[2]!;
           const slug = entry.city.plSlug ?? entry.city.slug;
           return (
-            <li key={entry.city.slug} className={`flex flex-col ${step.order}`}>
+            <li
+              key={entry.city.slug}
+              className={`podium-step ${step.order}`}
+              style={{ '--step': step.fill } as CSSProperties}
+            >
               <Skyline
                 slug={entry.city.slug}
-                className="h-20 w-full sm:h-24"
+                className="podium-skyline"
                 animate
                 fill="var(--surface)"
               />
-              <div
-                className={`flex flex-col items-center justify-start gap-1 rounded-t-md border border-b-0 border-[var(--rule-strong)] px-2 py-3 text-center ${step.height}`}
-                style={{ background: step.fill }}
-              >
+              <div className={`podium-block ${step.height}`}>
                 <span className="text-sm font-bold">{t('podium.place', { place: index + 1 })}</span>
                 <Link
                   to={cityPath(lang, slug)}
-                  className="font-display text-2xl font-semibold leading-tight underline decoration-1 underline-offset-4"
+                  className="font-display text-xl font-semibold leading-tight underline sm:text-2xl decoration-1 underline-offset-4"
                 >
                   {entry.city.name}
                 </Link>

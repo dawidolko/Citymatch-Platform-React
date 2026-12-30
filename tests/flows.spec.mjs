@@ -1,6 +1,8 @@
 /*
  * Flow tests in a real browser: the hero shows a number with its date, the
- * weights re-rank and land in the URL, the mobile menu opens, traps focus and
+ * weights re-rank and land in the URL (also from the keyboard), a score opens
+ * its explanation, a city is found without its accents, tables sort from their
+ * headers, the chart has its table, the mobile menu opens, traps focus and
  * closes on Escape, no page scrolls sideways at six widths in either theme,
  * and nothing positioned absolutely or fixed sits outside the viewport.
  */
@@ -35,6 +37,64 @@ for (let i = 0; i < count; i += 1) await sliders.nth(i).fill(i === 0 ? '5' : '0'
 const after = await page.locator('#main ol li').first().innerText();
 check(page.url().includes('scope=eu') && page.url().includes('pay=5'), 'weights are in the URL');
 check(before.length > 0 && after.length > 0, 'ranking renders after the change');
+
+const pay = page.getByRole('slider', { name: 'Pay' });
+await pay.focus();
+await page.keyboard.press('ArrowLeft');
+await page.waitForURL(/pay=4/);
+check((await pay.getAttribute('aria-valuetext'))?.length > 0, 'a slider speaks its value in words');
+
+const focused = (locator) => locator.evaluate((el) => el === document.activeElement);
+const score = page.getByRole('button', { name: /Show how it adds up/ }).first();
+await score.click();
+const details = page.getByRole('dialog', { name: /of 100 points/ });
+await details.waitFor();
+check((await details.locator('li').count()) > 0, 'a score lists the criteria behind it');
+await page.keyboard.press('Escape');
+await details.waitFor({ state: 'detached' });
+check(await focused(score), 'focus returns to the score');
+
+await page.goto(BASE + '/en/compare/', { waitUntil: 'networkidle' });
+for (const [label, typed, name] of [
+  ['City 1', 'lodz', 'Łódź'],
+  ['City 2', 'munchen', 'München'],
+]) {
+  const field = page.getByRole('combobox', { name: label });
+  await field.fill(typed);
+  await page.getByRole('option').first().waitFor();
+  await page.keyboard.press('Enter');
+  check((await field.inputValue()) === name, `"${typed}" picks ${name}`);
+}
+await page.waitForURL(/lodz.*munchen/);
+check(await page.getByRole('table').isVisible(), 'two picked cities are compared');
+
+for (const key of ['Tab', 'Shift+Tab']) {
+  await page.getByRole('combobox', { name: 'City 3 (optional)' }).click();
+  await page.getByRole('listbox').waitFor();
+  await page.keyboard.press(key);
+  await page.getByRole('listbox').waitFor({ state: 'detached' });
+  check(
+    await page.evaluate(
+      () =>
+        document.activeElement !== document.body &&
+        !document.activeElement?.closest('[aria-hidden="true"], [inert]'),
+    ),
+    `${key} closes the list and reaches a visible control`,
+  );
+}
+
+await page.goto(BASE + '/en/cities/', { waitUntil: 'networkidle' });
+const payHead = page.getByRole('columnheader', { name: 'Pay' });
+await payHead.getByRole('button').click();
+check((await payHead.getAttribute('aria-sort')) === 'descending', 'a header sorts the table');
+await payHead.getByRole('button').click();
+check((await payHead.getAttribute('aria-sort')) === 'ascending', 'a second press turns it round');
+
+await page.goto(BASE + '/en/square-metres/', { waitUntil: 'networkidle' });
+await page.getByRole('tab', { name: 'Chart' }).first().focus();
+await page.keyboard.press('ArrowRight');
+await page.keyboard.press('Enter');
+check(await page.getByRole('table').first().isVisible(), 'the chart has its table one tab away');
 await context.close();
 
 const phone = await browser.newContext({ viewport: { width: 390, height: 800 } });
@@ -42,20 +102,23 @@ page = await phone.newPage();
 await page.goto(BASE + '/en/', { waitUntil: 'networkidle' });
 const opener = page.getByRole('button', { name: 'Open the menu' });
 await opener.click();
-check(await page.locator('dialog[open]').isVisible(), 'menu opens');
+const menu = page.getByRole('dialog', { name: 'Menu' });
+await menu.waitFor();
+check(await menu.isVisible(), 'menu opens');
 for (let i = 0; i < 12; i += 1) await page.keyboard.press('Tab');
 check(
-  await page.evaluate(() => Boolean(document.activeElement?.closest('dialog'))),
+  await page.evaluate(() => Boolean(document.activeElement?.closest('[role="dialog"]'))),
   'focus stays in the menu',
 );
 await page.keyboard.press('Escape');
-check((await page.locator('dialog[open]').count()) === 0, 'Escape closes the menu');
-check(await opener.evaluate((el) => el === document.activeElement), 'focus returns to the button');
+await menu.waitFor({ state: 'detached' });
+check((await menu.count()) === 0, 'Escape closes the menu');
+check(await focused(opener), 'focus returns to the button');
 await opener.click();
-await page.locator('dialog nav a').nth(1).click();
+await menu.locator('nav a').nth(1).click();
 await page.waitForURL(/\/en\/cities\//);
-await page.waitForFunction(() => !document.querySelector('dialog[open]'));
-check((await page.locator('dialog[open]').count()) === 0, 'menu closes on navigation');
+await menu.waitFor({ state: 'detached' });
+check((await menu.count()) === 0, 'menu closes on navigation');
 await phone.close();
 
 for (const scheme of ['light', 'dark']) {

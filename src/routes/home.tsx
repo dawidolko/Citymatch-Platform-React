@@ -1,7 +1,8 @@
 /*
  * Home: the ranking. The reader sets the weights, picks Poland or Europe, and
  * the podium and the list re-rank at once in the browser. Polish cities come
- * with the page; the European list loads on demand.
+ * with the page; the European list loads on demand. On a phone the leading city
+ * stays in view while the weights are set, because the list is further down.
  */
 
 import { useMemo, useState } from 'react';
@@ -13,14 +14,18 @@ import { translator } from '../lib/i18n';
 import { useEurope } from '../lib/use-europe';
 import { useLang } from '../lib/use-lang';
 import { useRankingState } from '../lib/use-ranking-state';
-import type { Scope } from '../lib/types';
+import { MAX_WEIGHT, type Weights } from '../lib/criteria';
+import { formatNumber } from '../lib/format';
+import type { CriterionKey } from '../lib/types';
 import { Freshness } from '../components/Freshness';
 import { Hero, HERO_IMAGE } from '../components/Hero';
 import { HomeSections } from '../components/HomeSections';
+import { Icon } from '../components/Icon';
 import { JsonLd } from '../components/JsonLd';
 import { Podium } from '../components/Podium';
 import { RankList } from '../components/RankList';
 import { SourceNote } from '../components/SourceNote';
+import { SegmentField } from '../components/ui/SegmentField';
 import { WeightPanel } from '../components/WeightPanel';
 import type { Route } from './+types/home';
 
@@ -72,7 +77,19 @@ export default function Home({ loaderData }: Route.ComponentProps) {
     }
   };
 
-  const scopes: Scope[] = ['pl', 'eu'];
+  const focusOn = (keys: CriterionKey[]) => {
+    update({
+      weights: {
+        ...state.weights,
+        ...(Object.fromEntries(keys.map((key) => [key, MAX_WEIGHT])) as Partial<Weights>),
+      },
+    });
+    const heading = document.getElementById('weights');
+    heading?.scrollIntoView({ block: 'start' });
+    heading?.focus({ preventScroll: true });
+  };
+
+  const leader = ranked[0]?.enoughData ? ranked[0] : null;
 
   return (
     <>
@@ -80,34 +97,24 @@ export default function Home({ loaderData }: Route.ComponentProps) {
       <Hero summary={loaderData.hero} />
 
       <div className="mx-auto w-full max-w-6xl px-4 pb-16 pt-10 sm:px-6">
-        <div id="weights" className="flex scroll-mt-4 flex-wrap items-end justify-between gap-4">
-          <h2 className="text-2xl font-extrabold">{t('ranking.heading')}</h2>
-          <fieldset className="flex rounded-md border border-line bg-surface p-0.5">
-            <legend className="sr-only">{t('scope.legend')}</legend>
-            {scopes.map((scope) => (
-              <label
-                key={scope}
-                className={`inline-flex min-h-10 min-w-24 cursor-pointer items-center justify-center rounded-[3px] px-4 font-bold has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-[var(--focus)] ${
-                  state.scope === scope ? 'bg-accent text-accent-ink' : ''
-                }`}
-              >
-                <input
-                  type="radio"
-                  name="scope"
-                  value={scope}
-                  checked={state.scope === scope}
-                  onChange={() => update({ scope })}
-                  className="sr-only"
-                />
-                {t(`scope.${scope}`)}
-              </label>
-            ))}
-          </fieldset>
+        <div className="flex flex-wrap items-center justify-between gap-4">
+          <h2 id="weights" tabIndex={-1} className="scroll-mt-4 text-3xl font-extrabold">
+            {t('ranking.heading')}
+          </h2>
+          <SegmentField
+            label={t('scope.legend')}
+            value={state.scope}
+            options={(['pl', 'eu'] as const).map((scope) => ({
+              value: scope,
+              label: t(`scope.${scope}`),
+            }))}
+            onChange={(scope) => update({ scope })}
+          />
         </div>
         <p className="mt-3 max-w-3xl text-sm text-ink-soft">{t(`scope.${state.scope}.note`)}</p>
 
         <div className="mt-6 grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[22rem_minmax(0,1fr)] lg:items-start">
-          <div className="lg:sticky lg:top-4">
+          <div className="weights-column">
             <WeightPanel
               scope={state.scope}
               weights={state.weights}
@@ -124,8 +131,20 @@ export default function Home({ loaderData }: Route.ComponentProps) {
                 {copied === 'done' ? t('share.done') : copied === 'failed' ? t('share.failed') : ''}
               </span>
             </div>
+            {leader ? (
+              <a className="leader-bar" href="#ranking-title">
+                <span className="min-w-0 truncate">
+                  <span className="sr-only">{t('rank.leader')} </span>
+                  <strong>1. {leader.city.name}</strong>
+                </span>
+                <span className="tabular flex-none font-bold">
+                  {t('rank.scoreShort', { score: formatNumber(lang, leader.score, 0) })}
+                </span>
+                <Icon name="chevron" className="h-4 w-4 flex-none" />
+              </a>
+            ) : null}
           </div>
-          <div aria-busy={europe.status === 'loading'}>
+          <div className="min-w-0" aria-busy={europe.status === 'loading'}>
             <p role="status" className="sr-only">
               {ranked.length
                 ? t('rank.announce', {
@@ -144,13 +163,18 @@ export default function Home({ loaderData }: Route.ComponentProps) {
               <p className="card bg-p-housing p-4">{t('data.notConnected')}</p>
             ) : null}
             <Podium ranked={ranked} />
-            <RankList ranked={ranked} scope={state.scope} />
+            <RankList
+              key={state.scope}
+              ranked={ranked}
+              scope={state.scope}
+              weights={state.weights}
+            />
             <Freshness iso={loaderData.hero.asOf} />
             <SourceNote keys={state.scope === 'pl' ? ['gus', 'gios', 'eurostat'] : ['eurostat']} />
           </div>
         </div>
       </div>
-      <HomeSections />
+      <HomeSections onFocusOn={focusOn} />
     </>
   );
 }

@@ -5,6 +5,7 @@
  * compliant on its own.
  */
 
+import { Chapter } from '../components/Chapter';
 import { PageHead } from '../components/PageHead';
 import { pageTrail } from '../lib/breadcrumbs';
 import { translator } from '../lib/i18n';
@@ -27,34 +28,37 @@ export const meta: Route.MetaFunction = ({ location }) => {
 export default function Accessibility() {
   const { lang, t } = useLang();
   return (
-    <div className="max-w-3xl">
+    <>
       <PageHead
         trail={pageTrail(lang, 'accessibility')}
-        eyebrow={t('a11y.eyebrow')}
         title={t('a11y.title')}
         lead={t('a11y.lead')}
         seed="access-ramp"
       />
-      <h2 className="section-title mt-8 text-2xl font-extrabold">{t('a11y.doneTitle')}</h2>
-      <ul className="mt-2 list-disc space-y-2 pl-6">
-        {[1, 2, 3, 4, 5, 6].map((n) => (
-          <li key={n}>{t(`a11y.done${n}`)}</li>
-        ))}
-      </ul>
-      <h2 className="section-title mt-8 text-2xl font-extrabold">{t('a11y.panelTitle')}</h2>
-      <p className="mt-2">{t('a11y.panel')}</p>
-      <h2 className="section-title mt-8 text-2xl font-extrabold">{t('a11y.gapsTitle')}</h2>
-      <ul className="mt-2 list-disc space-y-2 pl-6">
-        <li>{t('a11y.gap1')}</li>
-        <li>{t('a11y.gap2')}</li>
-      </ul>
-      <h2 className="section-title mt-8 text-2xl font-extrabold">{t('a11y.reportTitle')}</h2>
-      <p className="mt-2">
-        {t('a11y.report')}{' '}
-        <a className="underline" href={`${REPO_URL}/issues`} rel="noopener noreferrer">
-          {t('a11y.reportLink')}
-        </a>
-      </p>
-    </div>
+      <Chapter id="done-title" title={t('a11y.doneTitle')}>
+        <ul className="list-disc space-y-2 pl-6">
+          {[1, 2, 3, 4, 5, 6].map((n) => (
+            <li key={n}>{t(`a11y.done${n}`)}</li>
+          ))}
+        </ul>
+      </Chapter>
+      <Chapter id="panel-title" title={t('a11y.panelTitle')}>
+        <p>{t('a11y.panel')}</p>
+      </Chapter>
+      <Chapter id="gaps-title" title={t('a11y.gapsTitle')}>
+        <ul className="list-disc space-y-2 pl-6">
+          <li>{t('a11y.gap1')}</li>
+          <li>{t('a11y.gap2')}</li>
+        </ul>
+      </Chapter>
+      <Chapter id="report-title" title={t('a11y.reportTitle')}>
+        <p>
+          {t('a11y.report')}{' '}
+          <a className="underline" href={`${REPO_URL}/issues`} rel="noopener noreferrer">
+            {t('a11y.reportLink')}
+          </a>
+        </p>
+      </Chapter>
+    </>
   );
 }

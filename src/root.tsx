@@ -4,9 +4,11 @@
  * the shared accessibility panel loaded from /a11y/, the shared floating
  * support button from /support/ and the installable-app helper /pwa.js. Each
  * page links the web app manifest of its own language, and the link follows
- * the language on client navigation.
+ * the language on client navigation. The Base UI components add no inline
+ * style elements, so the Content-Security-Policy needs no exception for them.
  */
 
+import { CSPProvider } from '@base-ui/react/csp-provider';
 import {
   isRouteErrorResponse,
   Links,
@@ -74,18 +76,20 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <Links />
       </head>
       <body>
-        <a className="skip-link" href="#main">
-          {t('nav.skip')}
-        </a>
-        <Header />
-        <main
-          id="main"
-          tabIndex={-1}
-          className={isHome ? 'w-full' : 'mx-auto w-full max-w-6xl px-4 pb-16 pt-6 sm:px-6'}
-        >
-          {children}
-        </main>
-        <Footer />
+        <CSPProvider disableStyleElements>
+          <a className="skip-link" href="#main">
+            {t('nav.skip')}
+          </a>
+          <Header />
+          <main
+            id="main"
+            tabIndex={-1}
+            className={isHome ? 'w-full' : 'mx-auto w-full max-w-6xl px-4 pb-16 pt-6 sm:px-6'}
+          >
+            {children}
+          </main>
+          <Footer />
+        </CSPProvider>
         <ScrollRestoration />
         <Scripts />
         <script src="/a11y/a11y-panel.js" data-accent="#0b6b66" data-position="right" defer />

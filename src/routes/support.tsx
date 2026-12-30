@@ -33,16 +33,15 @@ export const meta: Route.MetaFunction = ({ location }) => {
 export default function Support() {
   const { lang, t } = useLang();
   return (
-    <div className="max-w-3xl">
+    <>
       <PageHead
         trail={pageTrail(lang, 'support')}
-        eyebrow={t('support.eyebrow')}
         title={t('support.title')}
         lead={t('support.lead')}
         seed="support-project"
       />
-      <div className="mt-8 grid gap-4 sm:grid-cols-2">
-        <section aria-labelledby="sponsors-title" className="card flex flex-col items-start p-5">
+      <div className="stat-sheet card mt-8">
+        <section aria-labelledby="sponsors-title" className="flex flex-col items-start p-5">
           <h2 id="sponsors-title" className="text-xl font-extrabold">
             GitHub Sponsors
           </h2>
@@ -55,7 +54,7 @@ export default function Support() {
             {t('support.sponsorsCta')}
           </a>
         </section>
-        <section aria-labelledby="coffee-title" className="card flex flex-col items-start p-5">
+        <section aria-labelledby="coffee-title" className="flex flex-col items-start p-5">
           <h2 id="coffee-title" className="text-xl font-extrabold">
             Buy Coffee
           </h2>
@@ -65,7 +64,7 @@ export default function Support() {
           </a>
         </section>
         {PATRONITE_URL ? (
-          <section aria-labelledby="patronite-title" className="card flex flex-col items-start p-5">
+          <section aria-labelledby="patronite-title" className="flex flex-col items-start p-5">
             <h2 id="patronite-title" className="text-xl font-extrabold">
               Patronite
             </h2>
@@ -75,7 +74,7 @@ export default function Support() {
             </a>
           </section>
         ) : null}
-        <section aria-labelledby="other-title" className="card flex flex-col items-start p-5">
+        <section aria-labelledby="other-title" className="flex flex-col items-start p-5">
           <h2 id="other-title" className="text-xl font-extrabold">
             {t('support.otherTitle')}
           </h2>
@@ -85,6 +84,6 @@ export default function Support() {
           </a>
         </section>
       </div>
-    </div>
+    </>
   );
 }

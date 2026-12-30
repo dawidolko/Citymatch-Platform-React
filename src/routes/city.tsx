@@ -2,19 +2,22 @@
  * City card: the key numbers of one city, each with its source and year.
  *
  * A Polish city shows the GUS, GIOŚ and NBP numbers and, when Eurostat's
- * Urban Audit covers it, its climate and median age. A European city shows its
+ * Urban Audit covers it, its climate and median age, and a second tab (Base UI)
+ * with the same criteria on the European measures. A European city shows its
  * Urban Audit numbers. A Polish city also shows its voivodeship's living
  * costs, labelled as the voivodeship's values. Prices over time are drawn
  * with ECharts next to a table holding the same values.
  */
 
+import { Tabs } from '@base-ui/react/tabs';
 import { data, Link } from 'react-router';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { Chart } from '../components/Chart';
 import { JsonLd } from '../components/JsonLd';
 import { Skyline } from '../components/Skyline';
 import { SourceNote } from '../components/SourceNote';
-import { StatCard } from '../components/StatCard';
+import { StatCard, StatSheet } from '../components/StatCard';
+import { Disclosure } from '../components/ui/Disclosure';
 import { pastelClass } from '../components/WeightPanel';
 import { cityTrail } from '../lib/breadcrumbs';
 import { criteriaFor } from '../lib/criteria';
@@ -102,7 +105,7 @@ const SOURCE: Record<string, string> = {
 function Criteria({ scope, city }: { scope: Scope; city: PlCity | EuCity }) {
   const { lang, t } = useLang();
   return (
-    <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+    <StatSheet>
       {criteriaFor(scope).map((criterion) => {
         const value = city.values[criterion.key];
         return (
@@ -117,7 +120,7 @@ function Criteria({ scope, city }: { scope: Scope; city: PlCity | EuCity }) {
           />
         );
       })}
-    </div>
+    </StatSheet>
   );
 }
 
@@ -138,10 +141,10 @@ function PolishExtras({ city }: { city: PlCity }) {
   return (
     <>
       <section aria-labelledby="more-title" className="mt-10">
-        <h2 id="more-title" className="section-title text-2xl font-extrabold">
+        <h2 id="more-title" className="text-2xl font-extrabold">
           {t('city.more')}
         </h2>
-        <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <StatSheet>
           {wageThen && priceThen ? (
             <StatCard
               title={t('sqm.short')}
@@ -210,7 +213,7 @@ function PolishExtras({ city }: { city: PlCity }) {
             period={d.coldest?.[1] ?? null}
             pastel="bg-p-climate"
           />
-        </div>
+        </StatSheet>
         {!wage || !price ? <p className="mt-3 text-sm text-ink-soft">{t('sqm.missing')}</p> : null}
       </section>
       <PolishCosts city={city} />
@@ -225,13 +228,13 @@ function PolishCosts({ city }: { city: PlCity }) {
   const spending = city.values.cost;
   return (
     <section aria-labelledby="costs-title" className="mt-10">
-      <h2 id="costs-title" className="section-title text-2xl font-extrabold">
+      <h2 id="costs-title" className="text-2xl font-extrabold">
         {t('costs.title')}
       </h2>
       <p className="mt-1 max-w-prose text-ink-soft">
         {t('costs.leadPl', { voivodeship: d.voivodeship ?? '' })}
       </p>
-      <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      <StatSheet>
         <StatCard
           title={t('costs.spending.name')}
           measure={t('costs.spending.measure')}
@@ -260,7 +263,7 @@ function PolishCosts({ city }: { city: PlCity }) {
           period={d.busTicket?.[1] ?? null}
           pastel="bg-p-cost"
         />
-      </div>
+      </StatSheet>
       <p className="mt-3 max-w-prose text-sm text-ink-soft">{t('costs.fuelNote')}</p>
     </section>
   );
@@ -278,13 +281,13 @@ function NbpSection({ city }: { city: PlCity }) {
   const quarters = nbp.history.map((h) => formatQuarter(lang, h[1]));
   return (
     <section aria-labelledby="nbp-title" className="mt-10">
-      <h2 id="nbp-title" className="section-title text-2xl font-extrabold">
+      <h2 id="nbp-title" className="text-2xl font-extrabold">
         {t('nbp.title')}
       </h2>
       <p className="mt-1 max-w-prose text-ink-soft">{t('nbp.lead')}</p>
-      <div className="mt-4 grid gap-6 lg:grid-cols-2">
+      <div className="mt-4 grid items-start gap-6 lg:grid-cols-2">
         <div className="card overflow-x-auto p-4">
-          <table className="h-full w-full text-left">
+          <table className="w-full text-left">
             <caption className="text-left font-semibold">
               {t('nbp.tableCaption', { city: city.name })}
             </caption>
@@ -303,7 +306,7 @@ function NbpSection({ city }: { city: PlCity }) {
             </thead>
             <tbody>
               {rows.map(([label, value]) => (
-                <tr key={label} className="border-b border-rule">
+                <tr key={label} className="border-b border-rule last:border-b-0">
                   <th scope="row" className="py-2 pr-3 font-normal">
                     {label}
                   </th>
@@ -335,8 +338,7 @@ function NbpSection({ city }: { city: PlCity }) {
             })}
             height={260}
           />
-          <details className="mt-2">
-            <summary className="cursor-pointer font-semibold">{t('chart.table')}</summary>
+          <Disclosure className="mt-2" label={t('chart.table')}>
             <table className="mt-2 w-full text-left text-sm">
               <thead>
                 <tr>
@@ -359,7 +361,7 @@ function NbpSection({ city }: { city: PlCity }) {
                 ))}
               </tbody>
             </table>
-          </details>
+          </Disclosure>
         </div>
       </div>
     </section>
@@ -371,10 +373,10 @@ function EuropeanExtras({ city }: { city: EuCity }) {
   const d = city.details;
   return (
     <section aria-labelledby="more-title" className="mt-10">
-      <h2 id="more-title" className="section-title text-2xl font-extrabold">
+      <h2 id="more-title" className="text-2xl font-extrabold">
         {t('city.more')}
       </h2>
-      <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      <StatSheet>
         <StatCard
           title={t('extra.no2.name')}
           measure={t('extra.no2.measure')}
@@ -399,7 +401,7 @@ function EuropeanExtras({ city }: { city: EuCity }) {
           period={d.coldest?.[1] ?? null}
           pastel="bg-p-climate"
         />
-      </div>
+      </StatSheet>
     </section>
   );
 }
@@ -414,9 +416,9 @@ export default function City({ loaderData }: Route.ComponentProps) {
       <JsonLd data={placeData(lang, kind, city)} />
       <div className="page-head city-head">
         <div className="min-w-0 pb-6 md:pb-8">
-          <p className="postmark">{countryName(lang, country)}</p>
-          <h1 className="mt-3 text-5xl font-extrabold sm:text-6xl">{city.name}</h1>
+          <h1 className="text-5xl font-extrabold sm:text-6xl">{city.name}</h1>
           <p className="mt-3 max-w-prose text-lg text-ink-soft">
+            <strong className="text-ink">{countryName(lang, country)}.</strong>{' '}
             {kind === 'pl' ? t('city.leadPl') : t('city.leadEu')}
           </p>
           <div className="mt-4 flex flex-wrap gap-3">
@@ -432,10 +434,38 @@ export default function City({ loaderData }: Route.ComponentProps) {
       </div>
 
       <section aria-labelledby="key-title" className="mt-10">
-        <h2 id="key-title" className="section-title text-2xl font-extrabold">
-          {t(kind === 'pl' ? 'city.keyPl' : 'city.keyEu')}
-        </h2>
-        <Criteria scope={kind} city={city} />
+        {kind === 'pl' && eu ? (
+          <Tabs.Root defaultValue="pl">
+            <div className="flex flex-wrap items-center justify-between gap-4">
+              <h2 id="key-title" className="text-2xl font-extrabold">
+                {t('city.key')}
+              </h2>
+              <Tabs.List className="segments" aria-label={t('city.scale')}>
+                <Tabs.Tab value="pl" className="segment">
+                  {t('scope.pl')}
+                </Tabs.Tab>
+                <Tabs.Tab value="eu" className="segment">
+                  {t('scope.eu')}
+                </Tabs.Tab>
+              </Tabs.List>
+            </div>
+            <Tabs.Panel value="pl" keepMounted>
+              <p className="mt-2 max-w-prose text-ink-soft">{t('city.polishViewLead')}</p>
+              <Criteria scope="pl" city={city} />
+            </Tabs.Panel>
+            <Tabs.Panel value="eu" keepMounted>
+              <p className="mt-2 max-w-prose text-ink-soft">{t('city.europeViewLead')}</p>
+              <Criteria scope="eu" city={eu} />
+            </Tabs.Panel>
+          </Tabs.Root>
+        ) : (
+          <>
+            <h2 id="key-title" className="text-2xl font-extrabold">
+              {t('city.key')}
+            </h2>
+            <Criteria scope={kind} city={city} />
+          </>
+        )}
       </section>
 
       {kind === 'pl' ? (
@@ -443,16 +473,6 @@ export default function City({ loaderData }: Route.ComponentProps) {
       ) : (
         <EuropeanExtras city={city as EuCity} />
       )}
-
-      {kind === 'pl' && eu ? (
-        <section aria-labelledby="eu-title" className="mt-10">
-          <h2 id="eu-title" className="section-title text-2xl font-extrabold">
-            {t('city.europeView')}
-          </h2>
-          <p className="mt-1 max-w-prose text-ink-soft">{t('city.europeViewLead')}</p>
-          <Criteria scope="eu" city={eu} />
-        </section>
-      ) : null}
 
       <SourceNote keys={kind === 'pl' ? ['gus', 'gios', 'nbp', 'eurostat'] : ['eurostat']} />
     </article>
