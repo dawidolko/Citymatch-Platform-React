@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.1 (2026-12-31)
+
+- On phones the support and accessibility buttons slide away while the page is scrolled down, so they no longer cover the text. They come back on scrolling up, at the top, at the end and on keyboard focus. The last row of the footer stands beside them, so the footer is shorter. On wider screens nothing changes.
+
 ## 1.3.0 (2026-12-30)
 
 Better controls on every page, a score you can check, and shorter pages. The colours, fonts and content stay as they were.

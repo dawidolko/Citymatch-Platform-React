@@ -2,8 +2,8 @@
  * The document shell shared by every page: head tags, the theme script that
  * runs before the first paint, the skip link, header, main landmark and footer,
  * the shared accessibility panel loaded from /a11y/, the shared floating
- * support button from /support/ and the installable-app helper /pwa.js. Each
- * page links the web app manifest of its own language, and the link follows
+ * support button from /support/, /float-tuck.js that moves both buttons off the
+ * text on phones, and the installable-app helper /pwa.js. Each page links the web app manifest of its own language, and the link follows
  * the language on client navigation. The Base UI components add no inline
  * style elements, so the Content-Security-Policy needs no exception for them.
  */
@@ -94,6 +94,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <Scripts />
         <script src="/a11y/a11y-panel.js" data-accent="#0b6b66" data-position="right" defer />
         <script src="/support/support-button.js" data-position="right" defer />
+        <script src="/float-tuck.js" defer />
         <script src="/pwa.js" defer />
       </body>
     </html>
