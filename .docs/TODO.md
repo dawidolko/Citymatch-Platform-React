@@ -2,9 +2,21 @@
 
 Work list for any coding agent or person. Read `AGENTS.md`, the README, [architecture](architecture.md), [data sources](data-sources.md) and [roadmap](roadmap.md) first. Tick a task only after its check passes.
 
-## State (2026-12-30)
+## State (2026-12-31)
 
-v1.3.0 puts the controls on Base UI. v1.2.2 is published on GitHub Pages; v1.3.0 follows once it is merged to `main`. Open items are the unticked boxes below.
+Version 1.3.0, live at https://citymatch.dawidolko.pl. The data job runs on the 4th of each month; its run of 2026-12-04 passed and the last snapshot is from 2026-12-10.
+
+Progress: 76% (13 of 17 tasks of this list are done, each counts as one).
+
+## Who can take what
+
+| Who                              | Open tasks | Start with                                                                 |
+| -------------------------------- | ---------- | -------------------------------------------------------------------------- |
+| An agent alone                   | 3          | Floating buttons on phones (1.3.1).<br>Terms of the sources.<br>npm audit. |
+| An agent, then a person reads it | 0          | nothing                                                                    |
+| Any person                       | 0          | nothing                                                                    |
+| The owner                        | 1          | Patronite.                                                                 |
+| The lawyer                       | 0          | nothing                                                                    |
 
 ## Rules
 
@@ -39,7 +51,7 @@ v1.3.0 puts the controls on Base UI. v1.2.2 is published on GitHub Pages; v1.3.0
 ### 3. Support
 
 - [x] **GitHub Sponsors** link in the footer and in a Support section, PL and EN.
-- [ ] **Patronite.** Read from one `PATRONITE_URL` constant, hidden while empty. The owner gives the address; then add the `custom:` entry to `.github/FUNDING.yml`.
+- [ ] **Patronite.** The owner gives the profile address, or decides that GitHub Sponsors and Buy Coffee are enough. Then set `PATRONITE_URL` in `src/lib/site.ts` and add the `custom:` entry to `.github/FUNDING.yml`, or remove the constant. Who: person (the owner).
 
 ### 4. Publication
 
@@ -47,3 +59,9 @@ v1.3.0 puts the controls on Base UI. v1.2.2 is published on GitHub Pages; v1.3.0
 - [x] **Go live.** Pages with the workflow source, custom domain `citymatch.dawidolko.pl`, HTTPS enforced, the live site checked.
 - [x] **README** in the ZbudujKompa shape with a banner and real screenshots; `.docs/` and `CHANGELOG.md` up to date.
 - [x] **Release.** Version bump, tag and GitHub release with user-facing notes.
+
+### Found on 2026-12-31
+
+- [ ] **Floating buttons on phones (1.3.1).** The branch `fix/float-buttons` (commit `1821363`, marked as work in progress) puts them in the right corner and slides them away; it has its test and no pull request. Run the gates, look at a phone width, merge. Who: agent.
+- [ ] **Terms of the sources.** `.docs/data-sources.md` asks for a check before each minor release; the last one is from 2026-12-09 and 1.3.0 came out on 2026-12-30. Who: agent.
+- [ ] **npm audit.** On 2026-12-31 it reports high or critical advisories in js-yaml. They belong to the build and test tools; `npm audit --omit=dev` is clean. Who: agent.
