@@ -1,15 +1,14 @@
 /*
  * Site footer: where the numbers come from and when they were last fetched,
- * the project links (Patronite only once its URL is set in PATRONITE_URL, the
- * support page, the accessibility statement, the code and the author), the
- * support block with GitHub Sponsors and Buy Coffee, and the back-to-top and
- * install buttons. The install button stays hidden until public/pwa.js marks
- * the page installable in <html data-pwa>.
+ * the project links (the support page, the accessibility statement, the code
+ * and the author), the support block with GitHub Sponsors and Buy Coffee, and
+ * the back-to-top and install buttons. The install button stays hidden until
+ * public/pwa.js marks the page installable in <html data-pwa>.
  */
 
 import { Link, useLocation, useRouteLoaderData } from 'react-router';
 import { formatDate } from '../lib/format';
-import { AUTHOR_URL, PAGES, PATRONITE_URL, REPO_URL, type Lang } from '../lib/site';
+import { AUTHOR_URL, PAGES, REPO_URL, type Lang } from '../lib/site';
 import type { SourceMeta } from '../lib/types';
 import { useLang } from '../lib/use-lang';
 import { counterpartPath } from '../lib/paths';
@@ -71,13 +70,6 @@ export function Footer() {
         <div>
           <h2 className="font-display text-base font-bold">{t('footer.project')}</h2>
           <ul className="mt-2 space-y-1 text-sm">
-            {PATRONITE_URL ? (
-              <li>
-                <a href={PATRONITE_URL} rel="noopener noreferrer">
-                  Patronite
-                </a>
-              </li>
-            ) : null}
             <li>
               <Link to={PAGES.support[lang]}>{t('footer.supportPage')}</Link>
             </li>

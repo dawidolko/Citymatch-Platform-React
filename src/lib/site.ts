@@ -1,16 +1,14 @@
 /*
  * Site-wide constants and the map of every page in both languages.
  *
- * PATRONITE_URL stays empty until the Patronite profile exists; while it is
- * empty the Patronite link is not rendered anywhere. Paths end with a slash
- * because GitHub Pages serves each prerendered page as a folder index.
+ * Paths end with a slash because GitHub Pages serves each prerendered page as
+ * a folder index.
  */
 
 export const SITE_URL = 'https://citymatch.dawidolko.pl';
 export const REPO_URL = 'https://github.com/dawidolko/Citymatch-Platform-React';
 export const GITHUB_SPONSORS_URL = 'https://github.com/sponsors/dawidolko';
 export const BUYCOFFEE_URL = 'https://buycoffee.to/dawidolko';
-export const PATRONITE_URL = '';
 export const AUTHOR_URL = 'https://dawidolko.pl';
 
 export type Lang = 'pl' | 'en';

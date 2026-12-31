@@ -33,5 +33,5 @@ A monthly job gathers the indicators, aligns them to one city list and one year,
 
 - Footer: the support block (`SupportLinks.tsx`) with GitHub Sponsors and Buy Coffee as two equal buttons, opening in a new tab.
 - Header: a heart pill (`NavSupport.tsx`) before the language switch, with a panel of the same two options; heart only from 1024 to 1199 px. Below 1024 px the links fold into the menu drawer, which ends with the support section.
-- Support page: a Buy Coffee card next to GitHub Sponsors. Patronite shows only once `PATRONITE_URL` is set.
+- Support page: a Buy Coffee card next to GitHub Sponsors.
 - Floating button: the shared copy in `public/support/` (master in the dawidolko profile repository, kept byte-identical, so it is excluded from Prettier and ESLint). It sits above the accessibility button on the right; the footer keeps 8rem of bottom room up to 1360 px so neither covers a footer control.

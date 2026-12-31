@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Support has two choices, GitHub Sponsors and Buy Coffee. The empty place kept for a Patronite link is gone, together with its texts.
+
 ## 1.3.0 (2026-12-30)
 
 Better controls on every page, a score you can check, and shorter pages. The colours, fonts and content stay as they were.
