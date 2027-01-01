@@ -1,9 +1,10 @@
 /*
  * Site footer: where the numbers come from and when they were last fetched,
- * the project links (the support page, the accessibility statement, the code
- * and the author), the support block with GitHub Sponsors and Buy Coffee, and
- * the back-to-top and install buttons. The install button stays hidden until
- * public/pwa.js marks the page installable in <html data-pwa>.
+ * the project links (the support page, the accessibility statement, the code and the author), the
+ * support block with GitHub Sponsors and Buy Coffee, and the back-to-top and
+ * install buttons. The install button stays hidden until public/pwa.js marks
+ * the page installable in <html data-pwa>. On phones the last row leaves the
+ * right corner to the floating buttons.
  */
 
 import { Link, useLocation, useRouteLoaderData } from 'react-router';
@@ -94,7 +95,7 @@ export function Footer() {
         <SupportLinks />
       </div>
       <div className="border-t border-rule">
-        <div className="mx-auto flex w-full max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-4 sm:px-6">
+        <div className="footer-last mx-auto flex w-full max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-4 sm:px-6">
           <p className="text-sm text-ink-soft">
             {t('footer.language')}:{' '}
             <a href={counterpartPath(pathname, search, other)} hrefLang={other} lang={other}>

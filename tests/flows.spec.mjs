@@ -3,7 +3,8 @@
  * weights re-rank and land in the URL (also from the keyboard), a score opens
  * its explanation, a city is found without its accents, tables sort from their
  * headers, the chart has its table, the mobile menu opens, traps focus and
- * closes on Escape, no page scrolls sideways at six widths in either theme,
+ * closes on Escape, the floating buttons slide away on a phone and cover nothing
+ * at the end of the page, no page scrolls sideways at six widths in either theme,
  * and nothing positioned absolutely or fixed sits outside the viewport.
  */
 
@@ -120,6 +121,64 @@ await page.waitForURL(/\/en\/cities\//);
 await menu.waitFor({ state: 'detached' });
 check((await menu.count()) === 0, 'menu closes on navigation');
 await phone.close();
+
+for (const reducedMotion of ['no-preference', 'reduce']) {
+  const size = { width: 390, height: 800 };
+  const ctx = await browser.newContext({ viewport: size, reducedMotion });
+  const p = await ctx.newPage();
+  await p.goto(BASE + '/en/compare/', { waitUntil: 'networkidle' });
+  const boxes = () =>
+    p.$$eval('.supb__toggle, .a11yp__toggle', (nodes) =>
+      nodes.map((node) => {
+        const { left, right, top, bottom } = node.getBoundingClientRect();
+        return { left, right, top, bottom };
+      }),
+    );
+  const scrollTo = async (top) => {
+    await p.evaluate((y) => window.scrollTo({ top: y, behavior: 'instant' }), top);
+    await p.waitForTimeout(400);
+  };
+  const shown = async () => (await boxes()).every((box) => box.top < size.height);
+  const start = await boxes();
+  check(
+    start.length === 2 && start.every((box) => box.left > 300 && box.right <= size.width),
+    `floating buttons stand in the right corner of a phone (${reducedMotion})`,
+  );
+  await scrollTo(900);
+  check(
+    (await boxes()).every((box) => box.top >= size.height),
+    `floating buttons leave the screen while the page is read (${reducedMotion})`,
+  );
+  await scrollTo(700);
+  check(await shown(), `floating buttons come back on the way up (${reducedMotion})`);
+  await scrollTo(1100);
+  await p.focus('.a11yp__toggle');
+  await p.waitForTimeout(400);
+  check(await shown(), `floating buttons come back for the keyboard (${reducedMotion})`);
+  await p.evaluate(() => document.activeElement.blur());
+  await scrollTo(1e6);
+  check(await shown(), `floating buttons are back at the end of the page (${reducedMotion})`);
+  const covered = await p.$$eval(
+    '.site-footer :is(p, a, button)',
+    (nodes, buttons) =>
+      nodes
+        .filter((node) => {
+          const box = node.getBoundingClientRect();
+          return buttons.some(
+            (button) =>
+              box.width > 0 &&
+              box.right > button.left &&
+              box.left < button.right &&
+              box.bottom > button.top &&
+              box.top < button.bottom,
+          );
+        })
+        .map((node) => node.textContent.trim().slice(0, 30)),
+    await boxes(),
+  );
+  check(covered.length === 0, `floating buttons cover the footer: ${covered.join(', ')}`);
+  await ctx.close();
+}
 
 for (const scheme of ['light', 'dark']) {
   for (const width of [320, 360, 390, 768, 1024, 1440]) {

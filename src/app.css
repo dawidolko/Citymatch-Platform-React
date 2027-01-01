@@ -23,7 +23,8 @@
  * section at the end of the menu drawer, the footer support block and install button, and the update notice
  * of public/pwa.js. They reuse the outlined buttons, the hairline rules and the civic teal. The floating
  * support and accessibility buttons sit in the bottom-right corner, so the footer keeps room for them up to
- * 1360 px and the notice leaves that corner free.
+ * 1360 px and the notice leaves that corner free. On a phone the last row of the footer stands beside them
+ * instead of above them.
  * .popup-layer, .menu-viewport: The popups and the menu drawer (Base UI) stand above the floating support
  * and accessibility buttons, whose files set their own z-index.
  * .leader-bar: On a phone it leaves the corner of the floating buttons free.
@@ -1750,6 +1751,16 @@ html[data-pwa] .site-footer .footer-install {
 @media (max-width: 1360px) {
   .site-footer {
     padding-bottom: 8rem;
+  }
+}
+
+@media (max-width: 639.98px) {
+  .site-footer {
+    padding-bottom: 1.5rem;
+  }
+
+  .footer-last {
+    padding-right: 5rem;
   }
 }
 
