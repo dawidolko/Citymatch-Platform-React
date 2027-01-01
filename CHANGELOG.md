@@ -1,8 +1,9 @@
 # Changelog
 
-## 1.3.1 (2026-12-31)
+## 1.3.1 (2027-01-01)
 
 - On phones the support and accessibility buttons slide away while the page is scrolled down, so they no longer cover the text. They come back on scrolling up, at the top, at the end and on keyboard focus. The last row of the footer stands beside them, so the footer is shorter. On wider screens nothing changes.
+- Support has two choices, GitHub Sponsors and Buy Coffee. The empty place kept for a Patronite link is gone, together with its texts.
 
 ## 1.3.0 (2026-12-30)
 

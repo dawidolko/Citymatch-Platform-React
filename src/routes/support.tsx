@@ -1,21 +1,13 @@
 /*
  * Support: why the site is free and how to help keep it running. GitHub
- * Sponsors and Buy Coffee always show; Patronite shows only once
- * PATRONITE_URL is set.
+ * Sponsors and Buy Coffee, then the ways that cost nothing.
  */
 
 import { PageHead } from '../components/PageHead';
 import { pageTrail } from '../lib/breadcrumbs';
 import { translator } from '../lib/i18n';
 import { seo } from '../lib/seo';
-import {
-  BUYCOFFEE_URL,
-  GITHUB_SPONSORS_URL,
-  langFromPath,
-  PAGES,
-  PATRONITE_URL,
-  REPO_URL,
-} from '../lib/site';
+import { BUYCOFFEE_URL, GITHUB_SPONSORS_URL, langFromPath, PAGES, REPO_URL } from '../lib/site';
 import { useLang } from '../lib/use-lang';
 import type { Route } from './+types/support';
 
@@ -63,17 +55,6 @@ export default function Support() {
             {t('support.coffeeCta')}
           </a>
         </section>
-        {PATRONITE_URL ? (
-          <section aria-labelledby="patronite-title" className="flex flex-col items-start p-5">
-            <h2 id="patronite-title" className="text-xl font-extrabold">
-              Patronite
-            </h2>
-            <p className="mt-2 mb-4">{t('support.patronite')}</p>
-            <a className="btn btn-primary mt-auto" href={PATRONITE_URL} rel="noopener noreferrer">
-              {t('support.patroniteCta')}
-            </a>
-          </section>
-        ) : null}
         <section aria-labelledby="other-title" className="flex flex-col items-start p-5">
           <h2 id="other-title" className="text-xl font-extrabold">
             {t('support.otherTitle')}

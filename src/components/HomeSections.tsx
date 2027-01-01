@@ -10,7 +10,7 @@ import { Accordion } from '@base-ui/react/accordion';
 import { Link, useRouteLoaderData } from 'react-router';
 import { formatDate } from '../lib/format';
 import { FAQ_ITEMS } from '../lib/seo';
-import { GITHUB_SPONSORS_URL, PAGES, PATRONITE_URL } from '../lib/site';
+import { GITHUB_SPONSORS_URL, PAGES } from '../lib/site';
 import type { CriterionKey, SourceMeta } from '../lib/types';
 import { useLang } from '../lib/use-lang';
 import { Icon, type IconName } from './Icon';
@@ -155,14 +155,6 @@ export function HomeSections({ onFocusOn }: Props) {
             <a href={GITHUB_SPONSORS_URL} rel="noopener noreferrer" className="font-bold underline">
               GitHub Sponsors
             </a>
-            {PATRONITE_URL ? (
-              <>
-                {' · '}
-                <a href={PATRONITE_URL} rel="noopener noreferrer" className="font-bold underline">
-                  Patronite
-                </a>
-              </>
-            ) : null}
           </p>
         </div>
       </section>
